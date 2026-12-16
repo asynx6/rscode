@@ -8,15 +8,15 @@
 	"version": "1.0.0",
 	"contents": {
 		"vs/base/browser/ui/dialog/dialog": {
-			"dialogClose": "Tutup dialog"
+			"dialogClose": "Tutup Dialog"
 		},
 		"vs/base/browser/ui/findinput/findInputToggles": {
-			"caseDescription": "Cocokkan huruf besar/kecil",
-			"regexDescription": "Gunakan ekspresi reguler",
-			"wordsDescription": "Cocokkan seluruh kata"
+			"caseDescription": "Cocokkan Huruf Besar/Kecil",
+			"regexDescription": "Gunakan Ekspresi Reguler",
+			"wordsDescription": "Cocokkan Seluruh Kata"
 		},
 		"vs/base/browser/ui/findinput/replaceInput": {
-			"label.preserveCaseToggle": "Pertahankan huruf besar/kecil"
+			"label.preserveCaseToggle": "Pertahankan Huruf Besar/Kecil"
 		},
 		"vs/base/browser/ui/icons/iconSelectBox": {
 			"iconSelect.placeholder": "Cari ikon",
@@ -27,7 +27,7 @@
 			"history.inputbox.hint.suffix.noparens": " atau {0} untuk riwayat"
 		},
 		"vs/base/browser/ui/toolbar/toolbar": {
-			"moreActions": "Tindakan lainnya..."
+			"moreActions": "Tindakan Lainnya..."
 		},
 		"vs/base/browser/ui/tree/abstractTree": {
 			"not found": "Tidak ada hasil yang ditemukan."
@@ -45,7 +45,7 @@
 			"date.fromNow.hours.singular.ago": "{0} jam yang lalu",
 			"date.fromNow.hours.singular.ago.fullWord": "{0} jam yang lalu",
 			"date.fromNow.hours.singular.fullWord": "{0} jam",
-			"date.fromNow.in": "di {0}",
+			"date.fromNow.in": "dalam {0}",
 			"date.fromNow.minutes.plural": "{0} mnt",
 			"date.fromNow.minutes.plural.ago": "{0} mnt yang lalu",
 			"date.fromNow.minutes.plural.ago.fullWord": "{0} menit yang lalu",
@@ -59,33 +59,33 @@
 			"date.fromNow.months.plural.ago.fullWord": "{0} bulan yang lalu",
 			"date.fromNow.months.plural.fullWord": "{0} bulan",
 			"date.fromNow.months.singular": "{0} bln",
-			"date.fromNow.months.singular.ago": "{0} bln lalu",
-			"date.fromNow.months.singular.ago.fullWord": "{0} bulan lalu",
+			"date.fromNow.months.singular.ago": "{0} bln yang lalu",
+			"date.fromNow.months.singular.ago.fullWord": "{0} bulan yang lalu",
 			"date.fromNow.months.singular.fullWord": "{0} bulan",
 			"date.fromNow.now": "sekarang",
 			"date.fromNow.seconds.plural": "{0} dtk",
-			"date.fromNow.seconds.plural.ago": "{0} detik yang lalu",
-			"date.fromNow.seconds.plural.ago.fullWord": "{0} detik lalu",
+			"date.fromNow.seconds.plural.ago": "{0} dtk yang lalu",
+			"date.fromNow.seconds.plural.ago.fullWord": "{0} detik yang lalu",
 			"date.fromNow.seconds.plural.fullWord": "{0} detik",
 			"date.fromNow.seconds.singular": "{0} dtk",
-			"date.fromNow.seconds.singular.ago": "{0} dtk lalu",
-			"date.fromNow.seconds.singular.ago.fullWord": "{0} detik lalu",
+			"date.fromNow.seconds.singular.ago": "{0} dtk yang lalu",
+			"date.fromNow.seconds.singular.ago.fullWord": "{0} detik yang lalu",
 			"date.fromNow.seconds.singular.fullWord": "{0} detik",
 			"date.fromNow.weeks.plural": "{0} mgg",
-			"date.fromNow.weeks.plural.ago": "{0} mgg lalu",
-			"date.fromNow.weeks.plural.ago.fullWord": "{0} minggu lalu",
+			"date.fromNow.weeks.plural.ago": "{0} mgg yang lalu",
+			"date.fromNow.weeks.plural.ago.fullWord": "{0} minggu yang lalu",
 			"date.fromNow.weeks.plural.fullWord": "{0} minggu",
 			"date.fromNow.weeks.singular": "{0} mgg",
-			"date.fromNow.weeks.singular.ago": "{0} mgg lalu",
-			"date.fromNow.weeks.singular.ago.fullWord": "{0} minggu lalu",
+			"date.fromNow.weeks.singular.ago": "{0} mgg yang lalu",
+			"date.fromNow.weeks.singular.ago.fullWord": "{0} minggu yang lalu",
 			"date.fromNow.weeks.singular.fullWord": "{0} minggu",
 			"date.fromNow.years.plural": "{0} thn",
-			"date.fromNow.years.plural.ago": "{0} thn lalu",
-			"date.fromNow.years.plural.ago.fullWord": "{0} tahun lalu",
+			"date.fromNow.years.plural.ago": "{0} thn yang lalu",
+			"date.fromNow.years.plural.ago.fullWord": "{0} tahun yang lalu",
 			"date.fromNow.years.plural.fullWord": "{0} tahun",
 			"date.fromNow.years.singular": "{0} thn",
-			"date.fromNow.years.singular.ago": "{0} thn lalu",
-			"date.fromNow.years.singular.ago.fullWord": "{0} tahun lalu",
+			"date.fromNow.years.singular.ago": "{0} thn yang lalu",
+			"date.fromNow.years.singular.ago.fullWord": "{0} tahun yang lalu",
 			"date.fromNow.years.singular.fullWord": "{0} tahun",
 			"duration.d": "{0} hari",
 			"duration.h": "{0} jam",
@@ -718,7 +718,7 @@
 			"actions.clipboard.copyLabel": "Salin",
 			"actions.clipboard.cutLabel": "Potong",
 			"actions.clipboard.pasteLabel": "Tempel",
-			"copy as": "Salin Sebagai",
+			"copy as": "Salin sebagai",
 			"miCopy": "&&Salin",
 			"miCut": "Po&&tong",
 			"miPaste": "&&Tempel",
@@ -761,11 +761,11 @@
 			"codeAction.widget.id.convert": "Tulis Ulang",
 			"codeAction.widget.id.extract": "Ekstrak",
 			"codeAction.widget.id.inline": "Inline",
-			"codeAction.widget.id.more": "Tindakan lainnya...",
+			"codeAction.widget.id.more": "Tindakan Lainnya...",
 			"codeAction.widget.id.move": "Pindahkan",
 			"codeAction.widget.id.quickfix": "Perbaikan Cepat",
 			"codeAction.widget.id.source": "Tindakan Sumber",
-			"codeAction.widget.id.surround": "Bungkus Dengan"
+			"codeAction.widget.id.surround": "Bungkus dengan"
 		},
 		"vs/editor/contrib/codeAction/browser/lightBulbWidget": {
 			"codeAction": "Tampilkan Tindakan Kode",
@@ -796,7 +796,7 @@
 		},
 		"vs/editor/contrib/contextmenu/browser/contextmenu": {
 			"context.minimap.minimap": "Minimap",
-			"context.minimap.renderCharacters": "Render karakter",
+			"context.minimap.renderCharacters": "Render Karakter",
 			"context.minimap.side": "Sisi",
 			"context.minimap.side.left": "Kiri",
 			"context.minimap.side.right": "Kanan",
@@ -806,11 +806,11 @@
 			"context.minimap.size.proportional": "Proporsional",
 			"context.minimap.slider": "Penggeser",
 			"context.minimap.slider.always": "Selalu",
-			"context.minimap.slider.mouseover": "Saat mouse di atasnya"
+			"context.minimap.slider.mouseover": "Saat Mouse di Atasnya"
 		},
 		"vs/editor/contrib/cursorUndo/browser/cursorUndo": {
-			"cursor.redo": "Ulangi kursor",
-			"cursor.undo": "Urungkan kursor"
+			"cursor.redo": "Ulangi Kursor",
+			"cursor.undo": "Urungkan Kursor"
 		},
 		"vs/editor/contrib/dropOrPasteInto/browser/copyPasteContribution": {
 			"pasteAs": "Tempel sebagai...",
@@ -819,12 +819,12 @@
 		"vs/editor/contrib/dropOrPasteInto/browser/copyPasteController": {
 			"noPreferences": "kosong",
 			"pasteAsError": "Tidak ditemukan pengeditan tempel untuk '{0}'.",
-			"pasteAsPickerPlaceholder": "Pilih tindakan tempel",
+			"pasteAsPickerPlaceholder": "Pilih Tindakan Tempel",
 			"pasteIntoEditorProgress": "Menjalankan handler tempel. Klik untuk membatalkan dan melakukan tempel dasar.",
 			"postPasteWidgetTitle": "Tampilkan opsi tempel..."
 		},
 		"vs/editor/contrib/dropOrPasteInto/browser/defaultProviders": {
-			"text.label": "Sisipkan teks biasa"
+			"text.label": "Sisipkan Teks Biasa"
 		},
 		"vs/editor/contrib/dropOrPasteInto/browser/dropIntoEditorController": {
 			"dropIntoEditorProgress": "Menjalankan handler drop. Klik untuk membatalkan.",
@@ -895,7 +895,7 @@
 			"EditorFontZoomReset.label": "Atur Ulang Ukuran Font Editor"
 		},
 		"vs/editor/contrib/format/browser/formatActions": {
-			"formatDocument.label": "Format dokumen",
+			"formatDocument.label": "Format Dokumen",
 			"formatSelection.label": "Format Pilihan"
 		},
 		"vs/editor/contrib/gotoError/browser/gotoError": {
@@ -1003,7 +1003,7 @@
 		"vs/editor/contrib/indentation/browser/indentation": {
 			"changeTabDisplaySize": "Ubah Ukuran Tampilan Tab",
 			"configuredTabSize": "Ukuran Tab yang Dikonfigurasi",
-			"currentTabSize": "Ukuran Tab Saat Ini",
+			"currentTabSize": "Ukuran Tab Saat ini",
 			"defaultTabSize": "Ukuran Tab Default",
 			"detectIndentation": "Deteksi Indentasi dari Konten",
 			"editor.reindentlines": "Indentasi Ulang Baris",
@@ -1012,7 +1012,7 @@
 			"indentUsingTabs": "Indentasi Menggunakan Tab",
 			"indentationToSpaces": "Konversi Indentasi ke Spasi",
 			"indentationToTabs": "Konversi Indentasi ke Tab",
-			"selectTabWidth": "Pilih Ukuran Tab untuk Berkas Saat Ini"
+			"selectTabWidth": "Pilih Ukuran Tab untuk Berkas Saat ini"
 		},
 		"vs/editor/contrib/inlineCompletions/browser/controller/commands": {
 			"accept": "Terima",
@@ -1159,7 +1159,7 @@
 			"quotableLabel": "Mengganti nama {0} menjadi {1}.",
 			"rename.failed": "Ganti nama gagal menghitung pengeditan.",
 			"rename.failedApply": "Ganti nama gagal menerapkan pengeditan.",
-			"rename.label": "Ganti nama simbol"
+			"rename.label": "Ganti Nama Simbol"
 		},
 		"vs/editor/contrib/rename/browser/renameWidget": {
 			"label": "{0} untuk mengganti nama, {1} untuk pratinjau"
@@ -1219,73 +1219,73 @@
 			"unicodeHighlighting.thisDocumentHasManyNonBasicAsciiUnicodeCharacters": "Dokumen ini berisi banyak karakter Unicode yang bukan ASCII dasar."
 		},
 		"vs/platform/accessibilitySignal/browser/accessibilitySignalService": {
-			"accessibility.signals.chatEditModifiedFile": "Berkas dimodifikasi oleh suntingan chat",
-			"accessibility.signals.chatRequestSent": "Permintaan chat terkirim",
-			"accessibility.signals.chatUserActionRequired": "Tindakan pengguna chat diperlukan",
+			"accessibility.signals.chatEditModifiedFile": "Berkas Dimodifikasi oleh Suntingan Chat",
+			"accessibility.signals.chatRequestSent": "Permintaan Chat Terkirim",
+			"accessibility.signals.chatUserActionRequired": "Tindakan Pengguna Chat Diperlukan",
 			"accessibility.signals.clear": "Bersihkan",
-			"accessibility.signals.codeActionRequestTriggered": "Permintaan tindakan kode dipicu",
-			"accessibility.signals.editsKept": "Suntingan dipertahankan",
-			"accessibility.signals.editsUndone": "Suntingan dibatalkan",
+			"accessibility.signals.codeActionRequestTriggered": "Permintaan Tindakan Kode Dipicu",
+			"accessibility.signals.editsKept": "Suntingan Dipertahankan",
+			"accessibility.signals.editsUndone": "Suntingan Dibatalkan",
 			"accessibility.signals.format": "Format",
 			"accessibility.signals.lineHasBreakpoint": "Breakpoint",
 			"accessibility.signals.lineHasError": "Kesalahan pada baris",
 			"accessibility.signals.lineHasFoldedArea": "Dilipat",
 			"accessibility.signals.lineHasWarning": "Peringatan pada baris",
-			"accessibility.signals.nextEditSuggestion": "Saran suntingan berikutnya",
-			"accessibility.signals.noInlayHints": "Tidak ada Inlay Hints",
-			"accessibility.signals.notebookCellCompleted": "Sel Notebook selesai",
-			"accessibility.signals.notebookCellFailed": "Sel Notebook gagal",
+			"accessibility.signals.nextEditSuggestion": "Saran Suntingan Berikutnya",
+			"accessibility.signals.noInlayHints": "Tidak Ada Inlay Hints",
+			"accessibility.signals.notebookCellCompleted": "Sel Notebook Selesai",
+			"accessibility.signals.notebookCellFailed": "Sel Notebook Gagal",
 			"accessibility.signals.onDebugBreak": "Breakpoint",
 			"accessibility.signals.positionHasError": "Kesalahan",
 			"accessibility.signals.positionHasWarning": "Peringatan",
 			"accessibility.signals.progress": "Progres",
 			"accessibility.signals.save": "Simpan",
-			"accessibility.signals.taskCompleted": "Tugas selesai",
-			"accessibility.signals.taskFailed": "Tugas gagal",
+			"accessibility.signals.taskCompleted": "Tugas Selesai",
+			"accessibility.signals.taskFailed": "Tugas Gagal",
 			"accessibility.signals.terminalBell": "Bel Terminal",
-			"accessibility.signals.terminalCommandFailed": "Perintah gagal",
-			"accessibility.signals.terminalCommandSucceeded": "Perintah berhasil",
+			"accessibility.signals.terminalCommandFailed": "Perintah Gagal",
+			"accessibility.signals.terminalCommandSucceeded": "Perintah Berhasil",
 			"accessibility.signals.terminalQuickFix": "Perbaikan Cepat",
-			"accessibility.signals.voiceModeStarted": "Mode suara dimulai",
-			"accessibility.signals.voiceModeStopped": "Mode suara dihentikan",
-			"accessibilitySignals.chatEditModifiedFile": "Suntingan chat memodifikasi berkas",
-			"accessibilitySignals.chatRequestSent": "Permintaan chat terkirim",
-			"accessibilitySignals.chatResponseReceived": "Respons chat diterima",
-			"accessibilitySignals.chatUserActionRequired": "Tindakan pengguna chat diperlukan",
+			"accessibility.signals.voiceModeStarted": "Mode Suara Dimulai",
+			"accessibility.signals.voiceModeStopped": "Mode Suara Dihentikan",
+			"accessibilitySignals.chatEditModifiedFile": "Suntingan Chat Memodifikasi Berkas",
+			"accessibilitySignals.chatRequestSent": "Permintaan Chat Terkirim",
+			"accessibilitySignals.chatResponseReceived": "Respons Chat Diterima",
+			"accessibilitySignals.chatUserActionRequired": "Tindakan Pengguna Chat Diperlukan",
 			"accessibilitySignals.clear": "Bersihkan",
-			"accessibilitySignals.codeActionApplied": "Tindakan kode diterapkan",
-			"accessibilitySignals.codeActionRequestTriggered": "Permintaan tindakan kode dipicu",
+			"accessibilitySignals.codeActionApplied": "Tindakan Kode Diterapkan",
+			"accessibilitySignals.codeActionRequestTriggered": "Permintaan Tindakan Kode Dipicu",
 			"accessibilitySignals.confetti": "Confetti",
-			"accessibilitySignals.diffLineDeleted": "Baris diff dihapus",
-			"accessibilitySignals.diffLineInserted": "Baris diff disisipkan",
-			"accessibilitySignals.diffLineModified": "Baris diff dimodifikasi",
-			"accessibilitySignals.editsKept": "Suntingan dipertahankan",
-			"accessibilitySignals.editsUndone": "Batalkan suntingan",
+			"accessibilitySignals.diffLineDeleted": "Baris Diff Dihapus",
+			"accessibilitySignals.diffLineInserted": "Baris Diff Disisipkan",
+			"accessibilitySignals.diffLineModified": "Baris Diff Dimodifikasi",
+			"accessibilitySignals.editsKept": "Suntingan Dipertahankan",
+			"accessibilitySignals.editsUndone": "Batalkan Suntingan",
 			"accessibilitySignals.format": "Format",
 			"accessibilitySignals.lineHasBreakpoint.name": "Breakpoint pada baris",
 			"accessibilitySignals.lineHasError.name": "Kesalahan pada baris",
-			"accessibilitySignals.lineHasFoldedArea.name": "Area terlipat pada baris",
-			"accessibilitySignals.lineHasInlineSuggestion.name": "Saran inline pada baris",
+			"accessibilitySignals.lineHasFoldedArea.name": "Area Terlipat pada Baris",
+			"accessibilitySignals.lineHasInlineSuggestion.name": "Saran Inline pada Baris",
 			"accessibilitySignals.lineHasWarning.name": "Peringatan pada baris",
-			"accessibilitySignals.nextEditSuggestion.name": "Saran edit berikutnya pada baris",
-			"accessibilitySignals.noInlayHints": "Tidak ada Inlay Hints pada baris",
-			"accessibilitySignals.notebookCellCompleted": "Sel Notebook selesai",
-			"accessibilitySignals.notebookCellFailed": "Sel Notebook gagal",
-			"accessibilitySignals.onDebugBreak.name": "Debugger berhenti pada breakpoint",
+			"accessibilitySignals.nextEditSuggestion.name": "Saran Edit Berikutnya pada Baris",
+			"accessibilitySignals.noInlayHints": "Tidak Ada Inlay Hints pada Baris",
+			"accessibilitySignals.notebookCellCompleted": "Sel Notebook Selesai",
+			"accessibilitySignals.notebookCellFailed": "Sel Notebook Gagal",
+			"accessibilitySignals.onDebugBreak.name": "Debugger Berhenti pada Breakpoint",
 			"accessibilitySignals.positionHasError.name": "Error pada posisi",
 			"accessibilitySignals.positionHasWarning.name": "Peringatan pada posisi",
 			"accessibilitySignals.progress": "Progres",
 			"accessibilitySignals.save": "Simpan",
-			"accessibilitySignals.taskCompleted": "Tugas selesai",
-			"accessibilitySignals.taskFailed": "Tugas gagal",
+			"accessibilitySignals.taskCompleted": "Tugas Selesai",
+			"accessibilitySignals.taskFailed": "Tugas Gagal",
 			"accessibilitySignals.terminalBell": "Bel Terminal",
-			"accessibilitySignals.terminalCommandFailed": "Perintah Terminal gagal",
-			"accessibilitySignals.terminalCommandSucceeded": "Perintah Terminal berhasil",
-			"accessibilitySignals.terminalQuickFix.name": "Perbaikan cepat Terminal",
-			"accessibilitySignals.voiceModeStarted": "Mode suara dimulai",
-			"accessibilitySignals.voiceModeStopped": "Mode suara dihentikan",
-			"accessibilitySignals.voiceRecordingStarted": "Perekaman suara dimulai",
-			"accessibilitySignals.voiceRecordingStopped": "Perekaman suara dihentikan"
+			"accessibilitySignals.terminalCommandFailed": "Perintah Terminal Gagal",
+			"accessibilitySignals.terminalCommandSucceeded": "Perintah Terminal Berhasil",
+			"accessibilitySignals.terminalQuickFix.name": "Perbaikan Cepat Terminal",
+			"accessibilitySignals.voiceModeStarted": "Mode Suara Dimulai",
+			"accessibilitySignals.voiceModeStopped": "Mode Suara Dihentikan",
+			"accessibilitySignals.voiceRecordingStarted": "Perekaman Suara Dimulai",
+			"accessibilitySignals.voiceRecordingStopped": "Perekaman Suara Dihentikan"
 		},
 		"vs/platform/action/common/actionCommonCategories": {
 			"developer": "Pengembang",
@@ -1296,13 +1296,13 @@
 			"view": "Tampilan"
 		},
 		"vs/platform/actions/common/menuResetAction": {
-			"title": "Atur ulang semua menu"
+			"title": "Atur Ulang Semua Menu"
 		},
 		"vs/platform/actions/common/menuService": {
-			"configure keybinding": "Konfigurasikan pengikatan tombol"
+			"configure keybinding": "Konfigurasikan Pengikatan Tombol"
 		},
 		"vs/platform/chat/common/sessionArchiveActions": {
-			"chatSession.markAllAsDone": "Tandai semua sebagai selesai"
+			"chatSession.markAllAsDone": "Tandai Semua sebagai Selesai"
 		},
 		"vs/platform/contextkey/common/contextkey": {
 			"contextkey.parser.error.closingParenthesis": "tanda kurung tutup ')'",
@@ -1334,10 +1334,10 @@
 		},
 		"vs/platform/dialogs/electron-main/dialogMainService": {
 			"open": "Buka",
-			"openFile": "Buka berkas",
-			"openFolder": "Buka folder",
+			"openFile": "Buka Berkas",
+			"openFolder": "Buka Folder",
 			"openWorkspace": "&&Buka",
-			"openWorkspaceTitle": "Buka ruang kerja dari berkas"
+			"openWorkspaceTitle": "Buka Ruang Kerja dari Berkas"
 		},
 		"vs/platform/environment/node/argv": {
 			"deprecated.useInstead": "Gunakan {0} sebagai gantinya."
@@ -1440,31 +1440,31 @@
 		"vs/platform/menubar/electron-main/menubar": {
 			"mAbout": "Tentang {0}",
 			"mAlwaysOnTop": "Selalu di atas",
-			"mBringToFront": "Bawa semua ke depan",
+			"mBringToFront": "Bawa Semua ke Depan",
 			"mEdit": "&&Edit",
 			"mFile": "&&Berkas",
 			"mGoto": "&&Buka",
 			"mHelp": "&&Bantuan",
 			"mHide": "Sembunyikan {0}",
-			"mHideOthers": "Sembunyikan lainnya",
+			"mHideOthers": "Sembunyikan Lainnya",
 			"mMinimize": "Minimalkan",
 			"mRun": "&&Jalankan",
 			"mSelection": "&&Seleksi",
 			"mServices": "Layanan",
-			"mShowAll": "Tampilkan semua",
+			"mShowAll": "Tampilkan Semua",
 			"mTerminal": "&&Terminal",
 			"mView": "&&Tampilan",
 			"mWindow": "Jendela",
 			"mZoom": "Zoom",
 			"miCheckForUpdates": "Periksa &&pembaruan...",
 			"miCheckingForUpdates": "Memeriksa pembaruan...",
-			"miDownloadUpdate": "&&Unduh pembaruan yang tersedia",
-			"miDownloadingUpdate": "Mengunduh pembaruan...",
-			"miNewWindow": "&&Jendela baru",
+			"miDownloadUpdate": "&&Unduh Pembaruan yang Tersedia",
+			"miDownloadingUpdate": "Mengunduh Pembaruan...",
+			"miNewWindow": "&&Jendela Baru",
 			"miPreferences": "&&Preferensi",
 			"miQuit": "Keluar dari {0}",
 			"miRestartToUpdate": "Mulai ulang untuk &&memperbarui",
-			"miSwitchWindow": "Ganti &&jendela...",
+			"miSwitchWindow": "Ganti &&Jendela...",
 			"quit": "&&Keluar",
 			"quitMessageMac": "Apakah Anda yakin ingin keluar?"
 		},
@@ -1607,13 +1607,13 @@
 			"confirmOpenDetail": "Jalur '{0}' menggunakan host yang tidak diizinkan. Kecuali Anda memercayai host tersebut, Anda sebaiknya menekan 'Batal'",
 			"confirmOpenMessage": "Host '{0}' tidak ditemukan dalam daftar host yang diizinkan. Apakah Anda tetap ingin mengizinkannya?",
 			"doNotAskAgain": "Izinkan host '{0}' secara permanen",
-			"learnMore": "&&Pelajari selengkapnya",
+			"learnMore": "&&Pelajari Selengkapnya",
 			"ok": "&&OK",
 			"pathNotExistDetail": "Jalur '{0}' tidak ada di komputer ini.",
 			"pathNotExistTitle": "Jalur tidak ada"
 		},
 		"vs/platform/workspace/common/workspace": {
-			"codeWorkspace": "Ruang kerja Code"
+			"codeWorkspace": "Ruang Kerja Code"
 		},
 		"vs/platform/workspaces/electron-main/workspacesHistoryMainService": {
 			"clearButtonLabel": "&&Hapus",
@@ -1628,9 +1628,9 @@
 			"disabledDepNoAction": "Tidak dapat mengaktifkan ekstensi '{0}' karena bergantung pada ekstensi '{1}' yang dinonaktifkan.",
 			"enable dep": "Aktifkan dan muat ulang",
 			"install missing dep": "Pasang dan muat ulang",
-			"manageWorkspaceTrust": "Kelola kepercayaan ruang kerja",
+			"manageWorkspaceTrust": "Kelola Kepercayaan Ruang Kerja",
 			"notSupportedInWorkspace": "Tidak dapat mengaktifkan ekstensi '{0}' karena bergantung pada ekstensi '{1}' yang tidak didukung di ruang kerja saat ini",
-			"reload": "Muat ulang jendela",
+			"reload": "Muat Ulang Jendela",
 			"reload window": "Tidak dapat mengaktifkan ekstensi '{0}' karena bergantung pada ekstensi '{1}' yang tidak dimuat. Apakah Anda ingin memuat ulang jendela untuk memuat ekstensi tersebut?",
 			"restrictedMode": "Tidak dapat mengaktifkan ekstensi '{0}' karena bergantung pada ekstensi '{1}' yang tidak didukung dalam Mode Terbatas",
 			"uninstalledDep": "Tidak dapat mengaktifkan ekstensi '{0}' karena bergantung pada ekstensi '{1}' dari '{2}' yang belum terpasang. Apakah Anda ingin memasang ekstensi tersebut dan memuat ulang jendela?",
@@ -1759,7 +1759,7 @@
 			"customizeLayoutQuickPickTitle": "Sesuaikan Tata Letak",
 			"decreaseEditorHeight": "Kurangi Tinggi Editor",
 			"decreaseEditorWidth": "Kurangi Lebar Editor",
-			"decreaseViewSize": "Kurangi Ukuran Tampilan Saat Ini",
+			"decreaseViewSize": "Kurangi Ukuran Tampilan Saat ini",
 			"editorActionsPosition": "Posisi Tindakan Editor",
 			"fullscreen": "Layar Penuh",
 			"hideEditorActons": "Sembunyikan Tindakan Editor",
@@ -1770,7 +1770,7 @@
 			"hideEditorTabsZenModeDescription": "Sembunyikan Bilah Tab dalam Mode Zen",
 			"increaseEditorHeight": "Tingkatkan Tinggi Editor",
 			"increaseEditorWidth": "Tingkatkan Lebar Editor",
-			"increaseViewSize": "Tingkatkan Ukuran Tampilan Saat Ini",
+			"increaseViewSize": "Tingkatkan Ukuran Tampilan Saat ini",
 			"justifyPanel": "Rata Kanan-Kiri",
 			"layoutDensity": "Kepadatan Tata Letak",
 			"layoutDensityCompact": "Ringkas",
@@ -1874,44 +1874,44 @@
 			"files": "berkas",
 			"folders": "folder",
 			"miAbout": "&&Tentang",
-			"miConfirmClose": "Konfirmasi sebelum menutup",
+			"miConfirmClose": "Konfirmasi Sebelum Menutup",
 			"miMore": "&&Lainnya...",
-			"miNewWindow": "&&Jendela baru",
+			"miNewWindow": "&&Jendela Baru",
 			"miOpenRecent": "Buka &&Terbaru",
 			"miToggleFullScreen": "&&Layar Penuh",
 			"newWindow": "Jendela Baru",
 			"openRecent": "Buka Terbaru...",
 			"openRecentPlaceholderMac": "Pilih untuk membuka (tahan tombol Cmd untuk memaksa jendela baru atau tombol Option untuk jendela yang sama)",
-			"reloadWindow": "Muat ulang jendela",
+			"reloadWindow": "Muat Ulang Jendela",
 			"remove": "Hapus dari yang Baru Dibuka",
 			"toggleFullScreen": "Alihkan Layar Penuh",
 			"workspacesAndFolders": "folder & ruang kerja"
 		},
 		"vs/workbench/browser/actions/workspaceActions": {
 			"closeWorkspace": "Tutup Ruang Kerja",
-			"duplicateWorkspace": "Duplikat ruang kerja",
+			"duplicateWorkspace": "Duplikat Ruang Kerja",
 			"duplicateWorkspaceInNewWindow": "Duplikat sebagai Ruang Kerja di Jendela Baru",
-			"globalRemoveFolderFromWorkspace": "Hapus folder dari ruang kerja...",
-			"miAddFolderToWorkspace": "T&&ambahkan folder ke ruang kerja...",
-			"miCloseFolder": "Tutup &&folder",
-			"miCloseWorkspace": "Tutup &&ruang kerja",
+			"globalRemoveFolderFromWorkspace": "Hapus Folder dari Ruang Kerja...",
+			"miAddFolderToWorkspace": "T&&ambahkan Folder ke Ruang Kerja...",
+			"miCloseFolder": "Tutup &&Folder",
+			"miCloseWorkspace": "Tutup &&Ruang Kerja",
 			"miOpen": "&&Buka...",
-			"miOpenFile": "&&Buka berkas...",
-			"miOpenFolder": "Buka &&folder...",
-			"miOpenWorkspace": "Buka &&ruang kerja dari berkas...",
-			"miSaveWorkspaceAs": "Simpan ruang kerja sebagai...",
-			"openFile": "Buka berkas...",
+			"miOpenFile": "&&Buka Berkas...",
+			"miOpenFolder": "Buka &&Folder...",
+			"miOpenWorkspace": "Buka &&Ruang Kerja dari Berkas...",
+			"miSaveWorkspaceAs": "Simpan Ruang Kerja sebagai...",
+			"openFile": "Buka Berkas...",
 			"openFileFolder": "Buka...",
-			"openFolder": "Buka folder...",
+			"openFolder": "Buka Folder...",
 			"openWorkspaceAction": "Buka Ruang Kerja dari Berkas...",
-			"openWorkspaceConfigFile": "Buka berkas konfigurasi ruang kerja",
-			"saveWorkspaceAsAction": "Simpan ruang kerja sebagai...",
+			"openWorkspaceConfigFile": "Buka Berkas Konfigurasi Ruang Kerja",
+			"saveWorkspaceAsAction": "Simpan Ruang Kerja sebagai...",
 			"workspaces": "Ruang kerja"
 		},
 		"vs/workbench/browser/actions/workspaceCommands": {
 			"add": "&&Tambahkan",
-			"addFolderToWorkspace": "Tambahkan folder ke ruang kerja...",
-			"addFolderToWorkspaceTitle": "Tambahkan folder ke ruang kerja",
+			"addFolderToWorkspace": "Tambahkan Folder ke Ruang Kerja...",
+			"addFolderToWorkspaceTitle": "Tambahkan Folder ke Ruang Kerja",
 			"workspaceFolderPickerPlaceholder": "Pilih folder ruang kerja"
 		},
 		"vs/workbench/browser/appearanceCustomization/appearanceCustomization": {
@@ -1920,7 +1920,7 @@
 		"vs/workbench/browser/appearanceCustomization/appearanceCustomizationWidget": {
 			"color": "Warna",
 			"icon": "Ikon",
-			"moreIcons": "Ikon lainnya"
+			"moreIcons": "Ikon Lainnya"
 		},
 		"vs/workbench/browser/appearanceCustomization/appearanceEditor": {
 			"appearanceEditor.save": "Simpan"
@@ -1931,21 +1931,21 @@
 			"resetToDefault": "Atur ulang ke default"
 		},
 		"vs/workbench/browser/parts/activitybar/activitybarPart": {
-			"activity bar position": "Posisi bilah aktivitas",
-			"activity bar size": "Ukuran bilah aktivitas",
+			"activity bar position": "Posisi Bilah Aktivitas",
+			"activity bar size": "Ukuran Bilah Aktivitas",
 			"activityBarSizeCompact": "Ringkas",
 			"activityBarSizeDefault": "Bawaan",
-			"focusActivityBar": "Fokuskan bilah aktivitas",
-			"hideActivityBar": "Sembunyikan bilah aktivitas",
+			"focusActivityBar": "Fokuskan Bilah Aktivitas",
+			"hideActivityBar": "Sembunyikan Bilah Aktivitas",
 			"miBottomActivityBar": "&&Bawah",
 			"miDefaultActivityBar": "&&Default",
 			"miHideActivityBar": "&&Tersembunyi",
 			"miTopActivityBar": "&&Atas",
-			"nextSideBarView": "Tampilan bilah sisi utama berikutnya",
-			"positionActivituBar": "Posisi bilah aktivitas",
-			"positionActivityBarBottom": "Pindahkan bilah aktivitas ke bawah",
-			"positionActivityBarDefault": "Pindahkan bilah aktivitas ke sisi",
-			"positionActivityBarTop": "Pindahkan bilah aktivitas ke atas",
+			"nextSideBarView": "Tampilan Bilah Sisi Utama Berikutnya",
+			"positionActivituBar": "Posisi Bilah Aktivitas",
+			"positionActivityBarBottom": "Pindahkan Bilah Aktivitas ke Bawah",
+			"positionActivityBarDefault": "Pindahkan Bilah Aktivitas ke Sisi",
+			"positionActivityBarTop": "Pindahkan Bilah Aktivitas ke Atas",
 			"previousSideBarView": "Tampilan Bilah Sisi Utama Sebelumnya"
 		},
 		"vs/workbench/browser/parts/auxiliarybar/auxiliaryBarActions": {
@@ -1963,7 +1963,7 @@
 			"toggleSecondarySideBar": "Alihkan Bilah Sisi Sekunder"
 		},
 		"vs/workbench/browser/parts/auxiliarybar/auxiliaryBarPart": {
-			"activity bar position": "Posisi bilah aktivitas",
+			"activity bar position": "Posisi Bilah Aktivitas",
 			"hide second side bar": "Sembunyikan Bilah Sisi Sekunder",
 			"move second side bar left": "Pindahkan Bilah Sisi Sekunder ke Kiri",
 			"move second side bar right": "Pindahkan Bilah Sisi Sekunder ke Kanan",
@@ -2038,7 +2038,7 @@
 			"symbolpath.last": "Hanya tampilkan simbol saat ini di tampilan breadcrumb.",
 			"symbolpath.off": "Jangan tampilkan simbol di tampilan breadcrumb.",
 			"symbolpath.on": "Tampilkan semua simbol di tampilan breadcrumb.",
-			"title": "Navigasi breadcrumb"
+			"title": "Navigasi Breadcrumb"
 		},
 		"vs/workbench/browser/parts/editor/breadcrumbsControl": {
 			"cmd.copyPath": "Salin Jalur Breadcrumb",
@@ -2058,9 +2058,9 @@
 			"toggleInlineView": "Alihkan Tampilan Inline"
 		},
 		"vs/workbench/browser/parts/editor/editor.contribution": {
-			"activeGroupEditorsByMostRecentlyUsedQuickAccess": "Tampilkan Editor di Grup Aktif berdasarkan Terakhir Digunakan",
-			"allEditorsByAppearanceQuickAccess": "Tampilkan Semua Editor yang Terbuka berdasarkan Tampilan",
-			"allEditorsByMostRecentlyUsedQuickAccess": "Tampilkan Semua Editor yang Terbuka berdasarkan Terakhir Digunakan",
+			"activeGroupEditorsByMostRecentlyUsedQuickAccess": "Tampilkan Editor di Grup Aktif Berdasarkan Terakhir Digunakan",
+			"allEditorsByAppearanceQuickAccess": "Tampilkan Semua Editor yang Terbuka Berdasarkan Tampilan",
+			"allEditorsByMostRecentlyUsedQuickAccess": "Tampilkan Semua Editor yang Terbuka Berdasarkan Terakhir Digunakan",
 			"close": "Tutup",
 			"closeAll": "Tutup Semua",
 			"closeAllSaved": "Tutup yang Disimpan",
@@ -2080,8 +2080,8 @@
 			"copyEditorToNewWindow": "Salin Editor ke Jendela Baru",
 			"copyToNewWindow": "Salin ke Jendela Baru",
 			"diffView": "Tampilan Diff",
-			"diffView.automaticInline": "Otomatis (Saat Ini Inline)",
-			"diffView.automaticSideBySide": "Otomatis (Saat Ini Berdampingan)",
+			"diffView.automaticInline": "Otomatis (Saat ini Inline)",
+			"diffView.automaticSideBySide": "Otomatis (Saat ini Berdampingan)",
 			"diffView.inline": "Inline",
 			"diffView.sideBySide": "Berdampingan",
 			"editorActionsPosition": "Posisi Tindakan Editor",
@@ -2166,7 +2166,7 @@
 			"pin": "Sematkan",
 			"pinEditor": "Sematkan Editor",
 			"reopenAsText": "Buka Kembali sebagai Teks",
-			"reopenWith": "Buka Kembali Editor Dengan...",
+			"reopenWith": "Buka Kembali Editor dengan...",
 			"share": "Bagikan",
 			"showOpenedEditors": "Tampilkan Editor yang Terbuka",
 			"singleTab": "Tab Tunggal",
@@ -2338,11 +2338,11 @@
 		"vs/workbench/browser/parts/editor/editorGroupView": {
 			"groupLabel": "Grup {0}",
 			"groupLabelLong": "{0}: Grup {1}",
-			"reopenWith": "Buka Ulang Editor Dengan"
+			"reopenWith": "Buka Ulang Editor dengan"
 		},
 		"vs/workbench/browser/parts/editor/editorGroupWatermark": {
 			"watermark.findInFiles": "Temukan di Berkas",
-			"watermark.newUntitledFile": "Berkas Teks Tanpa Judul Baru",
+			"watermark.newUntitledFile": "Berkas Teks tanpa Judul Baru",
 			"watermark.openChat": "Buka Obrolan",
 			"watermark.openFileFolder": "Buka Berkas atau Folder",
 			"watermark.openRecent": "Buka Terkini",
@@ -2377,7 +2377,7 @@
 			"columnSelectionModeEnabled": "Pemilihan Kolom",
 			"configureAssociationsExt": "Konfigurasikan Asosiasi Berkas untuk '{0}'...",
 			"configureModeSettings": "Konfigurasikan pengaturan berbasis bahasa '{0}'...",
-			"currentAssociation": "Asosiasi Saat Ini",
+			"currentAssociation": "Asosiasi Saat ini",
 			"disableColumnSelectionMode": "Nonaktifkan Mode Pemilihan Kolom",
 			"disableTabMode": "Nonaktifkan Mode Aksesibilitas",
 			"endOfLineCarriageReturnLineFeed": "CRLF",
@@ -2446,7 +2446,7 @@
 			"clearNotifications": "Hapus Semua Notifikasi",
 			"collapseNotification": "Ciutkan Notifikasi",
 			"configureDoNotDisturbMode": "Konfigurasi Jangan Ganggu...",
-			"configureNotification": "Tindakan lainnya...",
+			"configureNotification": "Tindakan Lainnya...",
 			"configureNotificationsPosition": "Konfigurasi Posisi Notifikasi...",
 			"copyNotification": "Salin Teks",
 			"expandNotification": "Perluas Notifikasi",
@@ -2501,7 +2501,7 @@
 		},
 		"vs/workbench/browser/parts/paneCompositeBar": {
 			"auxiliarybar": "Bilah Sisi Sekunder",
-			"moveToMenu": "Pindahkan Ke",
+			"moveToMenu": "Pindahkan ke",
 			"panel": "Panel",
 			"resetLocation": "Atur Ulang Lokasi",
 			"sidebar": "Bilah Sisi Utama"
@@ -2964,7 +2964,7 @@
 		},
 		"vs/workbench/contrib/accessibility/browser/accessibilityStatus": {
 			"screenReaderDetected": "Dioptimalkan untuk Pembaca Layar",
-			"screenReaderDetectedExplanation.answerLearnMore": "Pelajari selengkapnya",
+			"screenReaderDetectedExplanation.answerLearnMore": "Pelajari Selengkapnya",
 			"screenReaderDetectedExplanation.answerNo": "Tidak",
 			"screenReaderDetectedExplanation.answerYes": "Ya",
 			"screenReaderDetectedExplanation.question": "Penggunaan pembaca layar terdeteksi. Apakah Anda ingin mengaktifkan {0} untuk mengoptimalkan editor bagi penggunaan pembaca layar?",
@@ -3105,37 +3105,37 @@
 			"browser.showHistory": "Riwayat"
 		},
 		"vs/workbench/contrib/browserView/electron-browser/features/browserNavigationFeatures": {
-			"browser.focusUrlInputAction": "Fokuskan input URL",
+			"browser.focusUrlInputAction": "Fokuskan Input URL",
 			"browser.goBackAction": "Kembali",
 			"browser.goForwardAction": "Maju",
-			"browser.hardReloadAction": "Muat ulang paksa",
-			"browser.openExternalAction": "Buka di peramban eksternal",
+			"browser.hardReloadAction": "Muat Ulang Paksa",
+			"browser.openExternalAction": "Buka di Peramban Eksternal",
 			"browser.reloadAction": "Muat ulang"
 		},
 		"vs/workbench/contrib/browserView/electron-browser/features/browserPermissionsFeature": {
-			"browser.managePermissions": "Izin situs"
+			"browser.managePermissions": "Izin Situs"
 		},
 		"vs/workbench/contrib/browserView/electron-browser/features/browserTabManagementFeatures": {
-			"browser.closeAll": "Tutup semua tab peramban",
-			"browser.closeAllInGroup": "Tutup semua tab peramban dalam grup",
-			"browser.newTabAction": "Tab baru",
-			"browser.openAction": "Buka peramban terintegrasi",
-			"browser.openFileAction": "Buka di peramban terintegrasi",
-			"browser.quickOpenAction": "Buka cepat tab peramban...",
+			"browser.closeAll": "Tutup Semua Tab Peramban",
+			"browser.closeAllInGroup": "Tutup Semua Tab Peramban dalam Grup",
+			"browser.newTabAction": "Tab Baru",
+			"browser.openAction": "Buka Peramban Terintegrasi",
+			"browser.openFileAction": "Buka di Peramban Terintegrasi",
+			"browser.quickOpenAction": "Buka Cepat Tab Peramban...",
 			"miOpenBrowser": "&&Peramban"
 		},
 		"vs/workbench/contrib/bulkEdit/browser/bulkEditService": {
 			"refactoring.autoSave": "Mengontrol apakah berkas yang menjadi bagian dari refactoring disimpan secara otomatis.",
-			"workspaceEdit": "Edit ruang kerja"
+			"workspaceEdit": "Edit Ruang Kerja"
 		},
 		"vs/workbench/contrib/bulkEdit/browser/preview/bulkEdit.contribution": {
-			"Discard": "Buang refactoring",
-			"apply": "Terapkan refactoring",
+			"Discard": "Buang Refactoring",
+			"apply": "Terapkan Refactoring",
 			"continue": "&&Lanjutkan",
 			"detail": "Tekan 'Lanjutkan' untuk membuang refactoring sebelumnya dan melanjutkan dengan refactoring saat ini.",
-			"groupByType": "Kelompokkan perubahan berdasarkan jenis",
+			"groupByType": "Kelompokkan Perubahan Berdasarkan Jenis",
 			"overlap": "Refactoring lain sedang dipratinjau.",
-			"panel": "Pratinjau refactoring"
+			"panel": "Pratinjau Refactoring"
 		},
 		"vs/workbench/contrib/bulkEdit/browser/preview/bulkEditPane": {
 			"cancel": "Buang",
@@ -3153,9 +3153,9 @@
 		"vs/workbench/contrib/callHierarchy/browser/callHierarchy.contribution": {
 			"error": "Gagal menampilkan hierarki panggilan",
 			"no.item": "Tidak ada hasil",
-			"title": "Intip hierarki panggilan",
-			"title.incoming": "Tampilkan panggilan masuk",
-			"title.outgoing": "Tampilkan panggilan keluar"
+			"title": "Intip Hierarki Panggilan",
+			"title.incoming": "Tampilkan Panggilan Masuk",
+			"title.outgoing": "Tampilkan Panggilan Keluar"
 		},
 		"vs/workbench/contrib/callHierarchy/browser/callHierarchyPeek": {
 			"callFrom": "Panggilan dari '{0}'",
@@ -3197,7 +3197,7 @@
 			"openChatFeatureSettings": "Pengaturan Chat",
 			"openChatMode": "Buka Chat ({0})",
 			"resetTrustedTools": "Atur Ulang Konfirmasi Alat",
-			"showCopilotUsageExtensions": "Tampilkan Ekstensi yang menggunakan Copilot",
+			"showCopilotUsageExtensions": "Tampilkan Ekstensi yang Menggunakan Copilot",
 			"toggleChat": "Alihkan Chat"
 		},
 		"vs/workbench/contrib/chat/browser/actions/chatCodeblockActions": {
@@ -3415,7 +3415,7 @@
 			"commands.new.instructions.local.title": "Berkas Instruksi Baru...",
 			"commands.new.prompt.local.title": "Berkas Prompt Baru...",
 			"commands.new.skill.local.title": "Berkas Skill Baru...",
-			"commands.new.untitled.prompt.title": "Berkas Prompt Tanpa Judul Baru"
+			"commands.new.untitled.prompt.title": "Berkas Prompt tanpa Judul Baru"
 		},
 		"vs/workbench/contrib/chat/browser/promptSyntax/runPromptAction": {
 			"configure-prompts": "Konfigurasikan Berkas Prompt...",
@@ -3528,7 +3528,7 @@
 		"vs/workbench/contrib/codeEditor/browser/emptyTextEditorHint/emptyEditorHintActions": {
 			"emptyEditorHintActions.dismiss": "tutup",
 			"emptyEditorHintActions.dismissHover": "Sembunyikan untuk editor ini",
-			"emptyEditorHintActions.dontShowAgain": "Jangan tampilkan lagi",
+			"emptyEditorHintActions.dontShowAgain": "Jangan Tampilkan Lagi",
 			"emptyEditorHintActions.dontShowAgainHover": "Nonaktifkan petunjuk editor kosong",
 			"emptyEditorHintActions.entryAriaLabel": "{0} ({1})",
 			"emptyEditorHintActions.hintAriaLabel": "Tindakan editor kosong: {0}. Mulai mengetik untuk menutup. Alihkan {1} di pengaturan untuk menonaktifkan petunjuk ini.",
@@ -3670,12 +3670,12 @@
 		},
 		"vs/workbench/contrib/comments/browser/commentsEditorContribution": {
 			"comments.NextCommentedRange": "Buka Rentang Berkomentar Berikutnya",
-			"comments.addCommand": "Tambahkan Komentar pada Pilihan Saat Ini",
+			"comments.addCommand": "Tambahkan Komentar pada Pilihan Saat ini",
 			"comments.collapseAll": "Ciutkan Semua Komentar",
 			"comments.expandAll": "Perluas Semua Komentar",
 			"comments.expandUnresolved": "Perluas Komentar yang Belum Diselesaikan",
 			"comments.focusCommand.error": "Kursor harus berada di baris yang memiliki komentar agar komentar dapat difokuskan.",
-			"comments.focusCommentOnCurrentLine": "Fokuskan Komentar di Baris Saat Ini",
+			"comments.focusCommentOnCurrentLine": "Fokuskan Komentar di Baris Saat ini",
 			"comments.nextCommentingRange": "Buka Rentang Komentar Berikutnya",
 			"comments.previousCommentedRange": "Buka Rentang yang Berkomentar Sebelumnya",
 			"comments.previousCommentingRange": "Buka Rentang Komentar Sebelumnya",
@@ -3800,16 +3800,16 @@
 			"showMoreStackFrames": "Tampilkan {0} Stack Frame Lainnya"
 		},
 		"vs/workbench/contrib/debug/browser/callStackWidget": {
-			"goToFile": "Buka berkas",
+			"goToFile": "Buka Berkas",
 			"stackFrameLocation": "Baris {0} kolom {1}"
 		},
 		"vs/workbench/contrib/debug/browser/debug.contribution": {
 			"SetNextStatement": "Setel Pernyataan Berikutnya",
 			"allowBreakpointsEverywhere": "Izinkan menyetel breakpoint di berkas apa pun.",
 			"always": "Selalu tampilkan item debug di bilah status",
-			"breakWhenValueChanges": "Berhenti saat nilai berubah",
-			"breakWhenValueIsAccessed": "Berhenti saat nilai diakses",
-			"breakWhenValueIsRead": "Berhenti saat nilai dibaca",
+			"breakWhenValueChanges": "Berhenti Saat Nilai Berubah",
+			"breakWhenValueIsAccessed": "Berhenti Saat Nilai Diakses",
+			"breakWhenValueIsRead": "Berhenti Saat Nilai Dibaca",
 			"breakpoints": "Breakpoint",
 			"callStack": "Tumpukan Panggilan",
 			"cancel": "Batalkan debugging.",
@@ -3856,9 +3856,9 @@
 			"debugToolBar.docked": "Tampilkan toolbar debug hanya di tampilan debug.",
 			"debugToolBar.floating": "Tampilkan toolbar debug di semua tampilan.",
 			"debugToolBar.hidden": "Jangan tampilkan toolbar debug.",
-			"editWatchExpression": "Edit ekspresi",
+			"editWatchExpression": "Edit Ekspresi",
 			"gutterMiddleClickAction": "Mengontrol tindakan yang dilakukan saat mengklik gutter editor dengan tombol tengah mouse.",
-			"inlineBreakpoint": "Breakpoint inline",
+			"inlineBreakpoint": "Breakpoint Inline",
 			"inlineValues": "Tampilkan nilai variabel secara inline di editor saat debugging.",
 			"inlineValues.focusNoScroll": "Tampilkan nilai variabel secara inline di editor saat debugging ketika bahasa mendukung lokasi nilai inline.",
 			"inlineValues.off": "Jangan pernah tampilkan nilai variabel secara inline di editor saat debugging.",
@@ -3872,7 +3872,7 @@
 			"miInstallAdditionalDebuggers": "&&Pasang Debugger Tambahan...",
 			"miNewBreakpoint": "&&Breakpoint Baru",
 			"miRestart Debugging": "&&Mulai Ulang Debugging",
-			"miRun": "Jalankan &&Tanpa Debugging",
+			"miRun": "Jalankan &&tanpa Debugging",
 			"miStartDebugging": "&&Mulai Debugging",
 			"miStepInto": "Melangkah &&Masuk",
 			"miStepOut": "Melangkah &&Keluar",
@@ -3919,34 +3919,34 @@
 			"suggestedDebuggers": "Disarankan"
 		},
 		"vs/workbench/contrib/debug/browser/debugCommands": {
-			"addConfiguration": "Tambah konfigurasi...",
+			"addConfiguration": "Tambah Konfigurasi...",
 			"addToWatchExpressions": "Tambah ke Watch",
 			"callStackBottom": "Navigasi ke bagian bawah Call Stack",
-			"callStackDown": "Navigasi turun di Call Stack",
+			"callStackDown": "Navigasi Turun di Call Stack",
 			"callStackTop": "Navigasi ke bagian atas Call Stack",
-			"callStackUp": "Navigasi naik di Call Stack",
+			"callStackUp": "Navigasi Naik di Call Stack",
 			"continueDebug": "Lanjutkan",
 			"copyAsExpression": "Salin sebagai ekspresi",
 			"copyValue": "Salin Nilai",
 			"debug": "Debug",
 			"disconnect": "Putuskan sambungan",
 			"disconnectSuspend": "Putuskan sambungan dan tangguhkan",
-			"focusSession": "Fokus ke sesi",
-			"nextDebugConsole": "Fokus ke konsol debug berikutnya",
+			"focusSession": "Fokus ke Sesi",
+			"nextDebugConsole": "Fokus ke Konsol Debug Berikutnya",
 			"openLaunchJson": "Buka '{0}'",
-			"openLoadedScript": "Buka skrip yang dimuat...",
+			"openLoadedScript": "Buka Skrip yang Dimuat...",
 			"pauseDebug": "Jeda",
-			"prevDebugConsole": "Fokus ke konsol debug sebelumnya",
+			"prevDebugConsole": "Fokus ke Konsol Debug Sebelumnya",
 			"restartDebug": "Mulai ulang",
-			"selectAndStartDebugging": "Pilih dan mulai debugging",
-			"selectDebugConsole": "Pilih konsol debug",
-			"selectDebugSession": "Pilih sesi debug",
+			"selectAndStartDebugging": "Pilih dan Mulai Debugging",
+			"selectDebugConsole": "Pilih Konsol Debug",
+			"selectDebugSession": "Pilih Sesi Debug",
 			"startDebug": "Mulai Debugging",
-			"startWithoutDebugging": "Mulai tanpa debugging",
-			"stepIntoDebug": "Melangkah masuk",
-			"stepIntoTargetDebug": "Melangkah masuk ke target",
-			"stepOutDebug": "Melangkah keluar",
-			"stepOverDebug": "Melangkah melewati",
+			"startWithoutDebugging": "Mulai tanpa Debugging",
+			"stepIntoDebug": "Melangkah Masuk",
+			"stepIntoTargetDebug": "Melangkah Masuk ke Target",
+			"stepOutDebug": "Melangkah Keluar",
+			"stepOverDebug": "Melangkah Melewati",
 			"stop": "Hentikan",
 			"toggleExceptionBreakpoints": "Alihkan Breakpoints Pengecualian"
 		},
@@ -3976,7 +3976,7 @@
 		},
 		"vs/workbench/contrib/debug/browser/debugQuickAccess": {
 			"addConfigTo": "Tambah Konfigurasi ({0})...",
-			"addConfiguration": "Tambah konfigurasi...",
+			"addConfiguration": "Tambah Konfigurasi...",
 			"configure": "konfigurasi",
 			"contributed": "disumbangkan",
 			"customizeLaunchConfig": "Konfigurasikan Konfigurasi Peluncuran",
@@ -4010,7 +4010,7 @@
 			"DebugTaskNotFound": "Tidak dapat menemukan tugas yang ditentukan.",
 			"DebugTaskNotFoundWithTaskId": "Tidak dapat menemukan tugas '{0}'.",
 			"abort": "Batalkan",
-			"configureTask": "Konfigurasi tugas",
+			"configureTask": "Konfigurasi Tugas",
 			"debugAnyway": "&&Tetap Debug",
 			"debugAnywayNoMemo": "Tetap Debug",
 			"preLaunchTaskError": "Ada error setelah menjalankan preLaunchTask '{0}'.",
@@ -4026,22 +4026,22 @@
 		"vs/workbench/contrib/debug/browser/debugToolBar": {
 			"notebook.moreRunActionsLabel": "Lainnya...",
 			"reverseContinue": "Balikkan",
-			"stepBackDebug": "Mundur satu langkah"
+			"stepBackDebug": "Mundur Satu Langkah"
 		},
 		"vs/workbench/contrib/debug/browser/debugViewlet": {
 			"miOpenConfigurations": "Buka &&Konfigurasi",
 			"openLaunchConfigDescription": "Membuka berkas yang digunakan untuk mengonfigurasi cara program Anda di-debug.",
-			"startAdditionalSession": "Mulai sesi tambahan"
+			"startAdditionalSession": "Mulai Sesi Tambahan"
 		},
 		"vs/workbench/contrib/debug/browser/disassemblyView": {
 			"instructionNotAvailable": "Disassembly tidak tersedia."
 		},
 		"vs/workbench/contrib/debug/browser/repl": {
-			"clearRepl": "Bersihkan konsol",
+			"clearRepl": "Bersihkan Konsol",
 			"clearRepl.descriotion": "Menghapus semua keluaran program dari REPL debug Anda.",
-			"collapse": "Ciutkan semua",
+			"collapse": "Ciutkan Semua",
 			"copy": "Salin",
-			"copyAll": "Salin semua",
+			"copyAll": "Salin Semua",
 			"debugFocusConsole": "Fokus ke Tampilan Konsol Debug",
 			"paste": "Tempel",
 			"repl.action.find": "Konsol Debug: Fokus Temukan",
@@ -4049,15 +4049,15 @@
 			"workbench.debug.filter.placeholder": "Filter (mis. teks, !exclude, \\\\escape)"
 		},
 		"vs/workbench/contrib/debug/browser/variablesView": {
-			"removeVisualizer": "Hapus visualizer",
-			"useVisualizer": "Visualisasikan variabel...",
+			"removeVisualizer": "Hapus Visualizer",
+			"useVisualizer": "Visualisasikan Variabel...",
 			"viewMemory.prompt": "Memeriksa data biner memerlukan ekstensi ini."
 		},
 		"vs/workbench/contrib/debug/browser/watchExpressionsView": {
-			"addWatchExpression": "Tambahkan ekspresi",
-			"copyAllWatchExpressions": "Salin semua",
-			"copyWatchExpression": "Salin ekspresi",
-			"removeAllWatchExpressions": "Hapus semua ekspresi"
+			"addWatchExpression": "Tambahkan Ekspresi",
+			"copyAllWatchExpressions": "Salin Semua",
+			"copyWatchExpression": "Salin Ekspresi",
+			"removeAllWatchExpressions": "Hapus Semua Ekspresi"
 		},
 		"vs/workbench/contrib/debug/browser/welcomeView": {
 			"customizeRunAndDebug2": "Untuk menyesuaikan Jalankan dan Debug, [buat berkas launch.json]({0}).",
@@ -4272,10 +4272,10 @@
 			"install": "Pasang",
 			"install another version": "Pasang Versi Tertentu...",
 			"install anyway": "Tetap Pasang",
-			"install pre-release": "Pasang pra-rilis",
-			"install pre-release version": "Pasang versi pra-rilis",
-			"install previous version": "Pasang versi ekstensi tertentu...",
-			"install release version": "Pasang versi rilis",
+			"install pre-release": "Pasang Pra-rilis",
+			"install pre-release version": "Pasang Versi Pra-rilis",
+			"install previous version": "Pasang Versi Ekstensi Tertentu...",
+			"install release version": "Pasang Versi Rilis",
 			"installing": "Memasang",
 			"no versions": "Ekstensi ini tidak memiliki versi lain.",
 			"not signed": "'{0}' adalah ekstensi dari sumber yang tidak dikenal. Apakah Anda yakin ingin memasangnya?",
@@ -4326,12 +4326,12 @@
 			"extensionsToUpdate": "{0} memerlukan pembaruan",
 			"installed": "Terpasang",
 			"marketPlace": "Marketplace",
-			"otherRecommendedExtensions": "Rekomendasi lain",
+			"otherRecommendedExtensions": "Rekomendasi Lain",
 			"popularExtensions": "Populer",
-			"recently updated": "Baru diperbarui",
+			"recently updated": "Baru Diperbarui",
 			"recommendedExtensions": "Direkomendasikan",
-			"restart required": "Mulai ulang diperlukan",
-			"searchExtensions": "Cari ekstensi di Marketplace",
+			"restart required": "Mulai Ulang Diperlukan",
+			"searchExtensions": "Cari Ekstensi di Marketplace",
 			"untrustedPartiallySupportedExtensions": "Dibatasi dalam Mode Terbatas",
 			"untrustedUnsupportedExtensions": "Dinonaktifkan dalam Mode Terbatas",
 			"virtualPartiallySupportedExtensions": "Dibatasi dalam Ruang Kerja Virtual",
@@ -4345,7 +4345,7 @@
 			"offline error": "Tidak dapat mencari di Marketplace saat offline, silakan periksa koneksi jaringan Anda."
 		},
 		"vs/workbench/contrib/extensions/browser/extensionsWorkbenchService": {
-			"allplatforms": "Semua platform",
+			"allplatforms": "Semua Platform",
 			"download": "Unduh",
 			"download title": "Pilih folder untuk mengunduh VSIX",
 			"download.completed": "VSIX berhasil diunduh",
@@ -4360,7 +4360,7 @@
 			"not found version": "Ekstensi '{0}' tidak dapat dipasang karena versi '{1}' yang diminta tidak ditemukan.",
 			"platform placeholder": "Silakan pilih platform untuk mengunduh VSIX",
 			"pre-release": "pra-rilis",
-			"selectVersion": "Pilih versi untuk diunduh"
+			"selectVersion": "Pilih Versi untuk Diunduh"
 		},
 		"vs/workbench/contrib/extensions/common/extensions": {
 			"extensions": "Ekstensi"
@@ -4369,25 +4369,25 @@
 			"extensionsInputName": "Ekstensi: {0}"
 		},
 		"vs/workbench/contrib/extensions/electron-browser/debugExtensionHostAction": {
-			"debugExtensionHost": "Debug Extension Host di jendela baru",
-			"debugExtensionHostAndRenderer": "Debug Extension Host dan Renderer di jendela baru",
-			"debugRenderer": "Debug Renderer di jendela baru",
+			"debugExtensionHost": "Debug Extension Host di Jendela Baru",
+			"debugExtensionHostAndRenderer": "Debug Extension Host dan Renderer di Jendela Baru",
+			"debugRenderer": "Debug Renderer di Jendela Baru",
 			"openDevToolsForExtensionHost": "Debug Extension Host di Dev Tools"
 		},
 		"vs/workbench/contrib/extensions/electron-browser/extensionsActions": {
-			"cleanUpExtensionsFolder": "Bersihkan folder ekstensi",
-			"openExtensionsFolder": "Buka folder ekstensi"
+			"cleanUpExtensionsFolder": "Bersihkan Folder Ekstensi",
+			"openExtensionsFolder": "Buka Folder Ekstensi"
 		},
 		"vs/workbench/contrib/extensions/electron-browser/extensionsAutoProfiler": {
-			"show": "Tampilkan ekstensi"
+			"show": "Tampilkan Ekstensi"
 		},
 		"vs/workbench/contrib/externalTerminal/browser/externalTerminal.contribution": {
-			"scopedConsoleAction.Integrated": "Buka di terminal terintegrasi",
-			"scopedConsoleAction.external": "Buka di terminal eksternal"
+			"scopedConsoleAction.Integrated": "Buka di Terminal Terintegrasi",
+			"scopedConsoleAction.external": "Buka di Terminal Eksternal"
 		},
 		"vs/workbench/contrib/externalTerminal/electron-browser/externalTerminal.contribution": {
 			"explorer.openInTerminalKind": "Menentukan jenis terminal yang akan diluncurkan saat membuka berkas dari Penjelajah di terminal.",
-			"globalConsoleAction": "Buka terminal eksternal baru",
+			"globalConsoleAction": "Buka Terminal Eksternal Baru",
 			"selectWorkspace": "Pilih folder ruang kerja",
 			"sourceControlRepositories.openInTerminalKind": "Menentukan jenis terminal yang akan diluncurkan saat membuka repositori dari tampilan Repositori Kontrol Sumber di terminal.",
 			"terminal.external.linuxExec": "Mengatur terminal yang akan dijalankan di Linux.",
@@ -4396,27 +4396,27 @@
 			"terminal.kind.both": "Tampilkan tindakan terminal terintegrasi dan eksternal.",
 			"terminal.kind.external": "Tampilkan tindakan terminal eksternal.",
 			"terminal.kind.integrated": "Tampilkan tindakan terminal terintegrasi.",
-			"terminalConfigurationTitle": "Terminal eksternal"
+			"terminalConfigurationTitle": "Terminal Eksternal"
 		},
 		"vs/workbench/contrib/externalUriOpener/common/configuration": {
 			"externalUriOpeners": "Mengatur pembuka yang digunakan untuk URI eksternal (http, https)."
 		},
 		"vs/workbench/contrib/externalUriOpener/common/externalUriOpenerService": {
 			"selectOpenerConfigureTitle": "Konfigurasikan pembuka bawaan...",
-			"selectOpenerDefaultLabel": "Buka di peramban bawaan",
+			"selectOpenerDefaultLabel": "Buka di Peramban Bawaan",
 			"selectOpenerPlaceHolder": "Bagaimana Anda ingin membuka: {0}"
 		},
 		"vs/workbench/contrib/files/browser/editors/textFileEditor": {
-			"createFile": "Buat berkas",
+			"createFile": "Buat Berkas",
 			"fileTooLargeForHeapErrorWithSize": "Berkas tidak ditampilkan di editor teks karena ukurannya sangat besar ({0}).",
 			"unavailableResourceErrorEditorText": "Editor tidak dapat dibuka karena berkas tidak ditemukan."
 		},
 		"vs/workbench/contrib/files/browser/editors/textFileSaveErrorHandler": {
 			"compareChanges": "Bandingkan",
 			"configure": "Konfigurasikan",
-			"dontShowAgain": "Jangan tampilkan lagi",
+			"dontShowAgain": "Jangan Tampilkan Lagi",
 			"genericSaveError": "Gagal menyimpan '{0}': {1}",
-			"learnMore": "Pelajari selengkapnya",
+			"learnMore": "Pelajari Selengkapnya",
 			"overwrite": "Timpa",
 			"overwriteElevatedSudo": "Timpa sebagai Sudo...",
 			"permissionDeniedSaveErrorSudo": "Gagal menyimpan '{0}': Izin tidak cukup. Pilih 'Coba lagi sebagai Sudo' untuk mencoba lagi sebagai superuser.",
@@ -4438,15 +4438,15 @@
 			"noFolderHelp": "Anda belum membuka folder.\n{0}",
 			"noFolderHelpWeb": "Anda belum membuka folder.\n{0}\n{1}",
 			"noWorkspaceHelp": "Anda belum menambahkan folder ke Ruang Kerja.\n{0}",
-			"openFolder": "Buka folder",
+			"openFolder": "Buka Folder",
 			"openRecent": "Buka Terkini"
 		},
 		"vs/workbench/contrib/files/browser/fileActions": {
 			"clipboardComparisonLabel": "Papan Klip ↔ {0}",
 			"compareFileWithMeta": "Membuka pemilih untuk memilih berkas yang akan dibandingkan dengan editor aktif.",
-			"compareNewUntitledTextFiles": "Bandingkan berkas teks tanpa judul baru",
+			"compareNewUntitledTextFiles": "Bandingkan Berkas Teks tanpa Judul Baru",
 			"compareNewUntitledTextFilesMeta": "Membuka editor diff baru dengan dua berkas tanpa judul.",
-			"compareWithClipboard": "Bandingkan berkas aktif dengan papan klip",
+			"compareWithClipboard": "Bandingkan Berkas Aktif dengan Papan Klip",
 			"compareWithClipboardMeta": "Membuka editor diff baru untuk membandingkan berkas aktif dengan isi papan klip.",
 			"confirmDeleteMessageFile": "Apakah Anda yakin ingin menghapus '{0}' secara permanen?",
 			"confirmDeleteMessageFilesAndDirectories": "Apakah Anda yakin ingin menghapus {0} berkas/direktori berikut beserta isinya secara permanen?",
@@ -4484,7 +4484,7 @@
 			"fileNameWhitespaceWarning": "Terdeteksi spasi di awal atau di akhir nama berkas atau folder.",
 			"focusFilesExplorer": "Fokus ke Penjelajah Berkas",
 			"focusFilesExplorerMetadata": "Memindahkan fokus ke kontainer tampilan penjelajah berkas.",
-			"globalCompareFile": "Bandingkan Berkas Aktif Dengan...",
+			"globalCompareFile": "Bandingkan Berkas Aktif dengan...",
 			"invalidFileNameError": "Nama **{0}** tidak valid sebagai nama berkas atau folder. Silakan pilih nama lain.",
 			"irreversible": "Tindakan ini tidak dapat dibatalkan!",
 			"moveBulkEdit": "Pindahkan {0} berkas",
@@ -4499,13 +4499,13 @@
 			"rename": "Ganti nama...",
 			"renameBulkEdit": "Ubah nama {0} menjadi {1}",
 			"replaceButtonLabel": "&&Ganti",
-			"resetActiveEditorReadonlyInSession": "Atur Ulang Editor Aktif menjadi Hanya Baca dalam Sesi",
+			"resetActiveEditorReadonlyInSession": "Atur Ulang Editor Aktif Menjadi Hanya Baca dalam Sesi",
 			"restore": "Anda dapat memulihkan berkas ini menggunakan perintah Urungkan.",
 			"restorePlural": "Anda dapat memulihkan berkas-berkas ini menggunakan perintah Urungkan.",
 			"retry": "Coba lagi",
 			"retryButtonLabel": "&&Coba Lagi",
-			"setActiveEditorReadonlyInSession": "Atur Editor Aktif menjadi Hanya Baca dalam Sesi",
-			"setActiveEditorWriteableInSession": "Atur Editor Aktif menjadi Dapat Ditulis dalam Sesi",
+			"setActiveEditorReadonlyInSession": "Atur Editor Aktif Menjadi Hanya Baca dalam Sesi",
+			"setActiveEditorWriteableInSession": "Atur Editor Aktif Menjadi Dapat Ditulis dalam Sesi",
 			"showInExplorer": "Tampilkan Berkas Aktif di Tampilan Penjelajah",
 			"showInExplorerMetadata": "Menampilkan dan memilih berkas aktif dalam tampilan penjelajah.",
 			"toggleActiveEditorReadonlyInSession": "Alihkan Editor Aktif Hanya Baca dalam Sesi",
@@ -4541,12 +4541,12 @@
 			"miRevert": "&&Kembalikan Berkas",
 			"miSave": "&&Simpan",
 			"miSaveAll": "Simpan &&Semua",
-			"miSaveAs": "Simpan &&Sebagai...",
+			"miSaveAs": "Simpan &&sebagai...",
 			"newFile": "Berkas Teks Baru",
 			"newFolderDescription": "Buat folder atau direktori baru.",
-			"openFile": "Buka berkas...",
+			"openFile": "Buka Berkas...",
 			"openToSide": "Buka ke Samping",
-			"reopenWith": "Buka Kembali Editor Dengan...",
+			"reopenWith": "Buka Kembali Editor dengan...",
 			"revealInSideBar": "Tampilkan di Tampilan Penjelajah",
 			"revert": "Kembalikan Berkas",
 			"revertLocalChanges": "Buang perubahan Anda dan kembalikan ke isi berkas.",
@@ -4556,14 +4556,14 @@
 		},
 		"vs/workbench/contrib/files/browser/fileCommands": {
 			"modifiedLabel": "{0} (di berkas) ↔ {1}",
-			"newFileCommand.saveLabel": "Buat berkas"
+			"newFileCommand.saveLabel": "Buat Berkas"
 		},
 		"vs/workbench/contrib/files/browser/fileConstants": {
-			"newUntitledFile": "Berkas Teks Tanpa Judul Baru",
+			"newUntitledFile": "Berkas Teks tanpa Judul Baru",
 			"removeFolderFromWorkspace": "Hapus Folder dari Ruang Kerja",
 			"save": "Simpan",
 			"saveAll": "Simpan Semua",
-			"saveAs": "Simpan Sebagai...",
+			"saveAs": "Simpan sebagai...",
 			"saveWithoutFormatting": "Simpan tanpa Pemformatan"
 		},
 		"vs/workbench/contrib/files/browser/fileImportExport": {
@@ -4694,10 +4694,10 @@
 		},
 		"vs/workbench/contrib/files/browser/newTabButtonActions": {
 			"newTabButton.markdown": "Dokumen Markdown Baru",
-			"newTabButton.untitledFile": "Berkas Teks Tanpa Judul Baru"
+			"newTabButton.untitledFile": "Berkas Teks tanpa Judul Baru"
 		},
 		"vs/workbench/contrib/files/browser/views/emptyView": {
-			"noWorkspace": "Tidak ada folder yang terbuka"
+			"noWorkspace": "Tidak Ada Folder yang Terbuka"
 		},
 		"vs/workbench/contrib/files/browser/views/explorerDecorationsProvider": {
 			"canNotResolve": "Tidak dapat menyelesaikan folder ruang kerja ({0})"
@@ -4729,7 +4729,7 @@
 			"flipLayout": "Alihkan Tata Letak Editor Vertikal/Horizontal",
 			"miToggleEditorLayout": "Balikkan &&Tata Letak",
 			"miToggleEditorLayoutWithoutMnemonic": "Balikkan Tata Letak",
-			"newUntitledFile": "Berkas Teks Tanpa Judul Baru",
+			"newUntitledFile": "Berkas Teks tanpa Judul Baru",
 			"openEditors": "Editor Terbuka",
 			"openUnsavedEditor": "Buka Editor yang Belum Disimpan"
 		},
@@ -4759,18 +4759,18 @@
 			"do.config.command": "Konfigurasikan...",
 			"do.config.notification": "Konfigurasikan...",
 			"format.placeHolder": "Pilih pemformat",
-			"formatDocument.label.multiple": "Format Dokumen Dengan...",
-			"formatSelection.label.multiple": "Format Seleksi Dengan...",
+			"formatDocument.label.multiple": "Format Dokumen dengan...",
+			"formatSelection.label.multiple": "Format Seleksi dengan...",
 			"formatter": "Pemformatan",
 			"formatter.default": "Menentukan pemformat bawaan yang diutamakan daripada semua pengaturan pemformat lainnya. Harus berupa pengidentifikasi ekstensi yang menyediakan pemformat.",
-			"miss": "Konfigurasi formatter bawaan",
+			"miss": "Konfigurasi Formatter Bawaan",
 			"miss.1": "Ekstensi '{0}' dikonfigurasi sebagai pemformat tetapi tidak dapat memformat berkas '{1}'",
 			"miss.2": "Ekstensi '{0}' dikonfigurasi sebagai pemformat tetapi hanya dapat memformat berkas '{1}' secara keseluruhan, bukan seleksi atau bagian darinya.",
 			"select": "Pilih pemformat bawaan untuk berkas '{0}'",
 			"summary": "Konflik Pemformat"
 		},
 		"vs/workbench/contrib/format/browser/formatActionsNone": {
-			"formatDocument.label.multiple": "Format dokumen",
+			"formatDocument.label.multiple": "Format Dokumen",
 			"install.formatter": "&&Pasang Formatter...",
 			"no.provider": "Tidak ada pemformat yang terpasang untuk berkas '{0}'."
 		},
@@ -4873,28 +4873,28 @@
 			"confirmDeleteMultipleMessage": "Apakah Anda ingin menghapus {0} entri riwayat lokal?",
 			"confirmRestoreDetail": "Memulihkan akan membuang perubahan yang belum disimpan.",
 			"confirmRestoreMessage": "Apakah Anda ingin memulihkan isi '{0}'?",
-			"createLocalHistoryEntryTitle": "Buat entri riwayat lokal",
+			"createLocalHistoryEntryTitle": "Buat Entri Riwayat Lokal",
 			"createLocalHistoryPlaceholder": "Masukkan nama baru entri riwayat lokal untuk '{0}'",
-			"deleteAllButtonLabel": "&&Hapus semua",
+			"deleteAllButtonLabel": "&&Hapus Semua",
 			"deleteButtonLabel": "&&Hapus",
 			"localHistory.category": "Riwayat Lokal",
 			"localHistory.compareWithFile": "Bandingkan dengan berkas",
 			"localHistory.compareWithPrevious": "Bandingkan dengan sebelumnya",
 			"localHistory.compareWithSelected": "Bandingkan dengan yang Dipilih",
-			"localHistory.create": "Buat entri",
+			"localHistory.create": "Buat Entri",
 			"localHistory.delete": "Hapus",
-			"localHistory.deleteAll": "Hapus semua",
-			"localHistory.open": "Tampilkan isi",
+			"localHistory.deleteAll": "Hapus Semua",
+			"localHistory.open": "Tampilkan Isi",
 			"localHistory.rename": "Ganti nama",
-			"localHistory.restore": "Pulihkan isi",
-			"localHistory.restoreViaPicker": "Temukan entri untuk dipulihkan",
-			"localHistory.restoreViaPickerMenu": "Riwayat Lokal: Temukan entri untuk dipulihkan...",
+			"localHistory.restore": "Pulihkan Isi",
+			"localHistory.restoreViaPicker": "Temukan Entri untuk Dipulihkan",
+			"localHistory.restoreViaPickerMenu": "Riwayat Lokal: Temukan Entri untuk Dipulihkan...",
 			"localHistory.selectForCompare": "Pilih untuk Membandingkan",
 			"localHistoryCompareToFileEditorLabel": "{0} ({1} • {2}) ↔ {3}",
 			"localHistoryCompareToPreviousEditorLabel": "{0} ({1} • {2}) ↔ {3} ({4} • {5})",
 			"localHistoryEditorLabel": "{0} ({1} • {2})",
-			"localHistoryRestore.source": "Berkas dipulihkan",
-			"renameLocalHistoryEntryTitle": "Ganti nama entri riwayat lokal",
+			"localHistoryRestore.source": "Berkas Dipulihkan",
+			"renameLocalHistoryEntryTitle": "Ganti Nama Entri Riwayat Lokal",
 			"renameLocalHistoryPlaceholder": "Masukkan nama baru entri riwayat lokal",
 			"restoreButtonLabel": "&&Pulihkan",
 			"restoreViaPicker.entryPlaceholder": "Pilih entri riwayat lokal yang akan dibuka",
@@ -4905,53 +4905,53 @@
 			"localHistory": "Riwayat Lokal"
 		},
 		"vs/workbench/contrib/localHistory/electron-browser/localHistoryCommands": {
-			"openContainer": "Buka folder yang memuatnya",
+			"openContainer": "Buka Folder yang Memuatnya",
 			"revealInMac": "Tampilkan di Finder",
 			"revealInWindows": "Tampilkan di File Explorer"
 		},
 		"vs/workbench/contrib/localization/common/localization.contribution": {
-			"language id": "ID bahasa",
-			"localizations": "Paket bahasa",
-			"localizations language name": "Nama bahasa",
-			"localizations localized language name": "Nama bahasa (dilokalkan)"
+			"language id": "ID Bahasa",
+			"localizations": "Paket Bahasa",
+			"localizations language name": "Nama Bahasa",
+			"localizations localized language name": "Nama Bahasa (dilokalkan)"
 		},
 		"vs/workbench/contrib/localization/common/localizationsActions": {
 			"available": "Tersedia",
-			"chooseLocale": "Pilih bahasa tampilan",
-			"clearDisplayLanguage": "Hapus preferensi bahasa tampilan",
-			"configureLocale": "Konfigurasikan bahasa tampilan",
+			"chooseLocale": "Pilih Bahasa Tampilan",
+			"clearDisplayLanguage": "Hapus Preferensi Bahasa Tampilan",
+			"configureLocale": "Konfigurasikan Bahasa Tampilan",
 			"configureLocaleDescription": "Mengubah lokal VS Code berdasarkan paket bahasa yang terpasang. Bahasa yang umum mencakup Prancis, Mandarin, Spanyol, Jepang, Jerman, Korea, dan banyak lagi.",
 			"installed": "Terpasang",
-			"moreInfo": "Info selengkapnya"
+			"moreInfo": "Info Selengkapnya"
 		},
 		"vs/workbench/contrib/logs/common/logs.contribution": {
-			"show window log": "Tampilkan log jendela"
+			"show window log": "Tampilkan Log Jendela"
 		},
 		"vs/workbench/contrib/logs/common/logsActions": {
 			"all": "Semua",
 			"default": "Bawaan",
-			"extensionLogs": "Log ekstensi",
+			"extensionLogs": "Log Ekstensi",
 			"loggers": "Log",
-			"resetLogLevel": "Tetapkan sebagai tingkat log bawaan",
+			"resetLogLevel": "Tetapkan sebagai Tingkat Log Bawaan",
 			"selectLogLevelFor": " {0}: Pilih tingkat log",
-			"selectlog": "Tetapkan tingkat log",
-			"setLogLevel": "Tetapkan tingkat log..."
+			"selectlog": "Tetapkan Tingkat Log",
+			"setLogLevel": "Tetapkan Tingkat Log..."
 		},
 		"vs/workbench/contrib/logs/electron-browser/logsActions": {
-			"openExtensionLogsFolder": "Buka folder log ekstensi",
+			"openExtensionLogsFolder": "Buka Folder Log Ekstensi",
 			"openLogsFolder": "Buka Folder Log"
 		},
 		"vs/workbench/contrib/markers/browser/markers.contribution": {
 			"miMarker": "&&Masalah",
-			"noProblems": "Tidak ada masalah",
+			"noProblems": "Tidak Ada Masalah",
 			"problems": "Masalah",
-			"show active file": "Tampilkan hanya berkas aktif",
-			"show errors": "Tampilkan kesalahan",
-			"show excluded files": "Tampilkan berkas yang dikecualikan",
-			"show infos": "Tampilkan info",
+			"show active file": "Tampilkan Hanya Berkas Aktif",
+			"show errors": "Tampilkan Kesalahan",
+			"show excluded files": "Tampilkan Berkas yang Dikecualikan",
+			"show infos": "Tampilkan Info",
 			"show multiline": "Tampilkan pesan dalam beberapa baris",
 			"show singleline": "Tampilkan pesan dalam satu baris",
-			"show warnings": "Tampilkan peringatan",
+			"show warnings": "Tampilkan Peringatan",
 			"status.problems": "Masalah",
 			"totalErrors": "Kesalahan: {0}",
 			"totalInfos": "Info: {0}",
@@ -4970,7 +4970,7 @@
 			"sourceColumnLabel": "Sumber"
 		},
 		"vs/workbench/contrib/markers/browser/markersView": {
-			"clearFilter": "Hapus filter",
+			"clearFilter": "Hapus Filter",
 			"showing filtered problems": "Menampilkan {0} dari {1}"
 		},
 		"vs/workbench/contrib/markers/browser/messages": {
@@ -4986,12 +4986,12 @@
 			"problems.panel.configuration.compareOrder.severity": "Menavigasi masalah diurutkan berdasarkan tingkat keparahan",
 			"problems.panel.configuration.showCurrentInStatus": "Jika diaktifkan, menampilkan masalah saat ini di bilah status.",
 			"problems.panel.configuration.viewMode": "Mengontrol mode tampilan bawaan dari tampilan Masalah.",
-			"problems.view.focus.label": "Fokus masalah (kesalahan, peringatan, info)"
+			"problems.view.focus.label": "Fokus Masalah (kesalahan, Peringatan, Info)"
 		},
 		"vs/workbench/contrib/mcp/browser/mcpCommands": {
-			"mcp.addConfiguration": "Tambahkan server...",
+			"mcp.addConfiguration": "Tambahkan Server...",
 			"mcp.addConfiguration.description": "Memasang Model Context Protocol baru ke pengaturan mcp.json",
-			"mcp.browseResources": "Telusuri sumber daya...",
+			"mcp.browseResources": "Telusuri Sumber Daya...",
 			"mcp.command.browse.mcp": "Jelajahi Server MCP",
 			"mcp.command.openRemoteUserMcp": "Buka Konfigurasi Pengguna Jarak Jauh",
 			"mcp.command.openUserMcp": "Buka Konfigurasi Pengguna",
@@ -5019,7 +5019,7 @@
 			"audioPreview.loadError": "Terjadi kesalahan saat memuat berkas audio.",
 			"audioPreview.unsupportedCodec": "Berkas audio ini menggunakan codec {0}, yang tidak dapat diputar di pratinjau audio.",
 			"audioPreview.unsupportedUnknownCodec": "Berkas audio ini menggunakan codec yang tidak dapat diputar di pratinjau audio.",
-			"mediaPreview.openExternally": "Buka berkas",
+			"mediaPreview.openExternally": "Buka Berkas",
 			"mediaPreview.openInTextEditor": "Buka di Editor Teks",
 			"videoPreview.fullscreenDescription": "Gunakan kontrol layar penuh pada pemutar untuk melihat video dalam dialog mengambang. Tekan Escape untuk kembali ke pemutar sebaris.",
 			"videoPreview.gitLfs": "Berkas video disimpan dengan Git LFS dan tidak tersedia untuk pratinjau.",
@@ -5040,53 +5040,53 @@
 		"vs/workbench/contrib/mediaPreview/browser/mediaPreviewActions": {
 			"imagePreview": "Pratinjau Gambar",
 			"imagePreview.reopenAsPreview": "Buka Kembali sebagai Pratinjau Gambar",
-			"imagePreview.reopenAsText": "Buka kembali sebagai teks sumber",
-			"imagePreview.selectZoomLevel": "Pilih tingkat zoom",
+			"imagePreview.reopenAsText": "Buka Kembali sebagai Teks Sumber",
+			"imagePreview.selectZoomLevel": "Pilih Tingkat Zoom",
 			"imagePreview.selectZoomLevelPlaceholder": "Pilih tingkat zoom",
 			"imagePreview.zoomIn": "Perbesar",
 			"imagePreview.zoomOut": "Perkecil"
 		},
 		"vs/workbench/contrib/mediaPreview/browser/mediaPreviewStatusBar": {
-			"imagePreview.dimensionsStatus": "Dimensi gambar",
-			"imagePreview.selectZoomLevel": "Pilih tingkat zoom",
-			"imagePreview.zoomFit": "Seluruh gambar",
+			"imagePreview.dimensionsStatus": "Dimensi Gambar",
+			"imagePreview.selectZoomLevel": "Pilih Tingkat Zoom",
+			"imagePreview.zoomFit": "Seluruh Gambar",
 			"imagePreview.zoomPercent": "{0}%",
-			"imagePreview.zoomStatus": "Zoom gambar",
-			"mediaPreview.fileSizeStatus": "Ukuran berkas media"
+			"imagePreview.zoomStatus": "Zoom Gambar",
+			"mediaPreview.fileSizeStatus": "Ukuran Berkas Media"
 		},
 		"vs/workbench/contrib/mergeEditor/browser/commands/commands": {
-			"layout.column": "Tata letak kolom",
-			"layout.mixed": "Tata letak campuran",
-			"layout.showBase": "Tampilkan dasar",
-			"layout.showBaseCenter": "Tampilkan dasar di tengah",
-			"layout.showBaseTop": "Tampilkan dasar di atas",
-			"merge.acceptAllInput1": "Terima semua perubahan masuk dari kiri",
-			"merge.acceptAllInput2": "Terima semua perubahan saat ini dari kanan",
-			"merge.goToNextUnhandledConflict": "Buka konflik berikutnya yang belum ditangani",
-			"merge.goToPreviousUnhandledConflict": "Buka konflik sebelumnya yang belum ditangani",
-			"merge.openBaseEditor": "Buka berkas dasar",
-			"merge.toggleCurrentConflictFromLeft": "Alihkan konflik saat ini dari kiri",
-			"merge.toggleCurrentConflictFromRight": "Alihkan konflik saat ini dari kanan",
+			"layout.column": "Tata Letak Kolom",
+			"layout.mixed": "Tata Letak Campuran",
+			"layout.showBase": "Tampilkan Dasar",
+			"layout.showBaseCenter": "Tampilkan Dasar di Tengah",
+			"layout.showBaseTop": "Tampilkan Dasar di Atas",
+			"merge.acceptAllInput1": "Terima Semua Perubahan Masuk dari Kiri",
+			"merge.acceptAllInput2": "Terima Semua Perubahan Saat ini dari Kanan",
+			"merge.goToNextUnhandledConflict": "Buka Konflik Berikutnya yang Belum Ditangani",
+			"merge.goToPreviousUnhandledConflict": "Buka Konflik Sebelumnya yang Belum Ditangani",
+			"merge.openBaseEditor": "Buka Berkas Dasar",
+			"merge.toggleCurrentConflictFromLeft": "Alihkan Konflik Saat ini dari Kiri",
+			"merge.toggleCurrentConflictFromRight": "Alihkan Konflik Saat ini dari Kanan",
 			"mergeEditor": "Editor Gabungan",
-			"mergeEditor.acceptAllCombination": "Terima semua kombinasi",
-			"mergeEditor.acceptMerge": "Selesaikan penggabungan",
+			"mergeEditor.acceptAllCombination": "Terima Semua Kombinasi",
+			"mergeEditor.acceptMerge": "Selesaikan Penggabungan",
 			"mergeEditor.acceptMerge.unhandledConflicts.accept": "&&Selesaikan dengan konflik",
 			"mergeEditor.acceptMerge.unhandledConflicts.detail": "Berkas berisi konflik yang belum ditangani.",
 			"mergeEditor.acceptMerge.unhandledConflicts.message": "Apakah Anda ingin menyelesaikan penggabungan {0}?",
-			"mergeEditor.compareInput1WithBase": "Bandingkan Input 1 dengan dasar",
-			"mergeEditor.compareInput2WithBase": "Bandingkan Input 2 dengan dasar",
-			"mergeEditor.compareWithBase": "Bandingkan dengan dasar",
+			"mergeEditor.compareInput1WithBase": "Bandingkan Input 1 dengan Dasar",
+			"mergeEditor.compareInput2WithBase": "Bandingkan Input 2 dengan Dasar",
+			"mergeEditor.compareWithBase": "Bandingkan dengan Dasar",
 			"mergeEditor.resetChoice": "Atur ulang pilihan untuk 'Tutup dengan konflik'",
-			"mergeEditor.resetResultToBaseAndAutoMerge": "Atur ulang hasil",
-			"mergeEditor.toggleBetweenInputs": "Beralih antara input Editor Gabungan",
-			"openfile": "Buka berkas",
-			"showNonConflictingChanges": "Tampilkan perubahan yang tidak berkonflik"
+			"mergeEditor.resetResultToBaseAndAutoMerge": "Atur Ulang Hasil",
+			"mergeEditor.toggleBetweenInputs": "Beralih antara Input Editor Gabungan",
+			"openfile": "Buka Berkas",
+			"showNonConflictingChanges": "Tampilkan Perubahan yang Tidak Berkonflik"
 		},
 		"vs/workbench/contrib/mergeEditor/browser/commands/devCommands": {
-			"merge.dev.copyState": "Salin status Editor Gabungan sebagai JSON",
-			"merge.dev.loadContentsFromFolder": "Muat status Editor Gabungan dari folder",
-			"merge.dev.saveContentsToFolder": "Simpan status editor penggabungan ke folder",
-			"mergeEditor": "Editor penggabungan (Dev)",
+			"merge.dev.copyState": "Salin Status Editor Gabungan sebagai JSON",
+			"merge.dev.loadContentsFromFolder": "Muat Status Editor Gabungan dari Folder",
+			"merge.dev.saveContentsToFolder": "Simpan Status Editor Penggabungan ke Folder",
+			"mergeEditor": "Editor Penggabungan (Dev)",
 			"mergeEditor.noActiveMergeEditor": "Tidak ada editor penggabungan yang aktif.",
 			"mergeEditor.selectFolderToSaveTo": "Pilih folder untuk menyimpan",
 			"mergeEditor.successfullyCopiedMergeEditorContents": "Berhasil menyalin status editor penggabungan.",
@@ -5102,15 +5102,15 @@
 			"name": "Menggabungkan: {0}"
 		},
 		"vs/workbench/contrib/mergeEditor/browser/model/mergeEditorModel": {
-			"setInputHandled": "Tandai input sebagai ditangani"
+			"setInputHandled": "Tandai Input sebagai Ditangani"
 		},
 		"vs/workbench/contrib/mergeEditor/browser/view/conflictActions": {
 			"accept": "Terima {0}",
-			"acceptBoth": "Terima kombinasi",
+			"acceptBoth": "Terima Kombinasi",
 			"acceptBoth0First": "Terima kombinasi ({0} lebih dulu)",
 			"ignore": "Abaikan",
-			"manualResolution": "Resolusi manual",
-			"noChangesAccepted": "Tidak ada perubahan yang diterima",
+			"manualResolution": "Resolusi Manual",
+			"noChangesAccepted": "Tidak Ada Perubahan yang Diterima",
 			"remove": "Hapus {0}",
 			"resetToBase": "Atur ulang ke basis"
 		},
@@ -5134,23 +5134,23 @@
 			"noConflictMessage": "Saat ini tidak ada konflik yang difokuskan yang dapat dialihkan."
 		},
 		"vs/workbench/contrib/mergeEditor/electron-browser/devCommands": {
-			"merge.dev.openSelectionInTemporaryMergeEditor": "Buka pilihan di editor penggabungan sementara",
-			"merge.dev.openState": "Buka status editor penggabungan dari JSON",
-			"mergeEditor": "Editor penggabungan (Dev)",
+			"merge.dev.openSelectionInTemporaryMergeEditor": "Buka Pilihan di Editor Penggabungan Sementara",
+			"merge.dev.openState": "Buka Status Editor Penggabungan dari JSON",
+			"mergeEditor": "Editor Penggabungan (Dev)",
 			"mergeEditor.enterJSON": "Masukkan JSON"
 		},
 		"vs/workbench/contrib/meteredConnection/browser/meteredConnection.contribution": {
-			"configureMeteredConnection": "Konfigurasi koneksi terukur",
+			"configureMeteredConnection": "Konfigurasi Koneksi Terukur",
 			"meteredConnection.auto": "Otomatis",
 			"meteredConnection.auto.description": "Deteksi koneksi terukur secara otomatis.",
 			"meteredConnection.off": "Nonaktif",
 			"meteredConnection.off.description": "Jangan pernah perlakukan koneksi sebagai terukur.",
 			"meteredConnection.on": "Aktif",
 			"meteredConnection.on.description": "Selalu perlakukan koneksi sebagai terukur.",
-			"meteredConnection.placeholder": "Pilih mode koneksi terukur"
+			"meteredConnection.placeholder": "Pilih Mode Koneksi Terukur"
 		},
 		"vs/workbench/contrib/meteredConnection/browser/meteredConnectionStatus": {
-			"status.meteredConnection": "Koneksi terbatas",
+			"status.meteredConnection": "Koneksi Terbatas",
 			"status.meteredConnection.configure": "Konfigurasikan",
 			"status.meteredConnection.tooltip": "Koneksi terbatas diaktifkan. Beberapa aktivitas jaringan latar belakang, termasuk pembaruan, Sinkronisasi Pengaturan, penyelesaian sebaris, telemetri, dan operasi Git otomatis, dijeda untuk mengurangi penggunaan data."
 		},
@@ -5158,18 +5158,18 @@
 			"layoutDensity": "Kepadatan Tata Letak"
 		},
 		"vs/workbench/contrib/multiDiffEditor/browser/actions": {
-			"ExpandAllDiffs": "Perluas semua diff",
-			"collapseAllDiffs": "Ciutkan semua diff",
-			"filesViewAndPosition": "Tampilan & posisi berkas",
-			"focusFileList": "Fokus ke daftar berkas",
-			"goToFile": "Buka berkas",
+			"ExpandAllDiffs": "Perluas Semua Diff",
+			"collapseAllDiffs": "Ciutkan Semua Diff",
+			"filesViewAndPosition": "Tampilan & Posisi Berkas",
+			"focusFileList": "Fokus ke Daftar Berkas",
+			"goToFile": "Buka Berkas",
 			"goToNextChange": "Buka Perubahan Berikutnya",
 			"goToPreviousChange": "Buka Perubahan Sebelumnya",
-			"openMultiDiffEditorLayoutDebug": "Buka status debug tata letak Multi Diff Editor",
+			"openMultiDiffEditorLayoutDebug": "Buka Status Debug Tata Letak Multi Diff Editor",
 			"positionFileListLeft": "Kiri",
 			"positionFileListRight": "Kanan",
-			"resizeAllDiffsTogether": "Ubah ukuran semua diff bersamaan",
-			"toggleFileList": "Alihkan berkas",
+			"resizeAllDiffsTogether": "Ubah Ukuran Semua Diff Bersamaan",
+			"toggleFileList": "Alihkan Berkas",
 			"viewFileListAsList": "Tampilkan sebagai daftar",
 			"viewFileListAsTree": "Tampilkan sebagai pohon"
 		},
@@ -5192,7 +5192,7 @@
 			"activeLayoutControl": "Tata letak: {0}",
 			"createdLayout": "Tata letak {0} dibuat dan dialihkan ke sana.",
 			"deleteActiveLayoutDetail": "Ini adalah tata letak yang aktif, jadi jendela beralih ke tata letak bawaan.",
-			"deleteLayout": "Hapus tata letak...",
+			"deleteLayout": "Hapus Tata Letak...",
 			"deleteLayoutButton": "&&Hapus",
 			"deleteLayoutConfirmation": "Apakah Anda ingin menghapus tata letak {0}?",
 			"deleteLayoutPlaceholder": "Pilih tata letak yang akan dihapus",
@@ -5204,19 +5204,19 @@
 			"layoutNameIcon": "Nama tata letak tidak boleh berisi sintaks ikon seperti {0}.",
 			"layoutNoLongerExists": "Tata letak {0} sudah tidak ada.",
 			"namedLayouts.enabled": "Mengontrol apakah tata letak jendela dapat disimpan sebagai tata letak bernama, dan apakah jendela dapat beralih antara tata letak bernama. Tata letak bernama berisi susunan bilah sisi, panel, dan grup editor, tampilan yang disematkan ke sana, serta pengaturan tata letak yang diubahnya, seperti apakah editor menampilkan tab. Perubahan yang dilakukan saat tata letak bernama aktif akan disimpan ke dalam tata letak tersebut. Saat diaktifkan, kontrol tata letak di bilah judul menjadi satu tombol dengan menu tata letak, menggantikan apa yang dikonfigurasi oleh `#workbench.layoutControl.type#`.",
-			"newLayout": "Tata letak baru...",
+			"newLayout": "Tata Letak Baru...",
 			"newLayout.description": "Membuat tata letak bernama dari tata letak jendela saat ini dan menjadikannya tata letak aktif.",
 			"newLayoutPrompt": "Nama tata letak baru, dibuat dari tata letak jendela saat ini.",
-			"renameLayout": "Ganti nama tata letak...",
+			"renameLayout": "Ganti Nama Tata Letak...",
 			"renameLayoutPlaceholder": "Pilih tata letak yang ingin diganti namanya.",
 			"renameLayoutPrompt": "Nama baru untuk tata letak {0}.",
 			"renamedLayout": "Telah mengganti nama tata letak {0} menjadi {1}.",
-			"saveLayout": "Simpan tata letak",
+			"saveLayout": "Simpan Tata Letak",
 			"saveLayout.description": "Menyimpan perubahan pada tata letak aktif seketika. Perubahan juga disimpan secara berkala, serta saat jendela beralih ke tata letak lain atau ditutup.",
 			"savedLayout": "Telah menyimpan tata letak {0}.",
-			"switchLayout": "Beralih tata letak...",
+			"switchLayout": "Beralih Tata Letak...",
 			"switchLayoutPlaceholder": "Pilih tata letak untuk beralih.",
-			"switchToDefaultLayout": "Beralih ke tata letak bawaan",
+			"switchToDefaultLayout": "Beralih ke Tata Letak Bawaan",
 			"switchedLayout": "Telah beralih ke tata letak {0}.",
 			"switchedToDefaultLayout": "Telah beralih ke tata letak {0}."
 		},
@@ -5225,31 +5225,31 @@
 			"unknownLayoutSettings": "Tata letak tidak ada."
 		},
 		"vs/workbench/contrib/notebook/browser/contrib/cellCommands/cellCommands": {
-			"notebookActions.changeCellToCode": "Ubah sel menjadi kode",
-			"notebookActions.changeCellToMarkdown": "Ubah sel menjadi Markdown",
-			"notebookActions.collapseAllCellInput": "Ciutkan semua input sel",
-			"notebookActions.collapseAllCellOutput": "Ciutkan semua keluaran sel",
-			"notebookActions.collapseCellInput": "Ciutkan input sel",
-			"notebookActions.collapseCellOutput": "Ciutkan keluaran sel",
-			"notebookActions.copyCellDown": "Salin sel ke bawah",
-			"notebookActions.copyCellUp": "Salin sel ke atas",
-			"notebookActions.expandAllCellInput": "Perluas semua input sel",
-			"notebookActions.expandAllCellOutput": "Perluas semua keluaran sel",
-			"notebookActions.expandCellInput": "Perluas input sel",
-			"notebookActions.expandCellOutput": "Perluas keluaran sel",
-			"notebookActions.joinCellAbove": "Gabungkan dengan sel sebelumnya",
-			"notebookActions.joinCellBelow": "Gabungkan dengan sel berikutnya",
-			"notebookActions.joinSelectedCells": "Gabungkan sel terpilih",
-			"notebookActions.moveCellDown": "Pindahkan sel ke bawah",
-			"notebookActions.moveCellUp": "Pindahkan sel ke atas",
-			"notebookActions.splitCell": "Pisahkan sel",
-			"notebookActions.toggleOutputs": "Alihkan keluaran",
-			"notebookActions.toggleScrolling": "Alihkan pengguliran keluaran sel"
+			"notebookActions.changeCellToCode": "Ubah Sel Menjadi Kode",
+			"notebookActions.changeCellToMarkdown": "Ubah Sel Menjadi Markdown",
+			"notebookActions.collapseAllCellInput": "Ciutkan Semua Input Sel",
+			"notebookActions.collapseAllCellOutput": "Ciutkan Semua Keluaran Sel",
+			"notebookActions.collapseCellInput": "Ciutkan Input Sel",
+			"notebookActions.collapseCellOutput": "Ciutkan Keluaran Sel",
+			"notebookActions.copyCellDown": "Salin Sel ke Bawah",
+			"notebookActions.copyCellUp": "Salin Sel ke Atas",
+			"notebookActions.expandAllCellInput": "Perluas Semua Input Sel",
+			"notebookActions.expandAllCellOutput": "Perluas Semua Keluaran Sel",
+			"notebookActions.expandCellInput": "Perluas Input Sel",
+			"notebookActions.expandCellOutput": "Perluas Keluaran Sel",
+			"notebookActions.joinCellAbove": "Gabungkan dengan Sel Sebelumnya",
+			"notebookActions.joinCellBelow": "Gabungkan dengan Sel Berikutnya",
+			"notebookActions.joinSelectedCells": "Gabungkan Sel Terpilih",
+			"notebookActions.moveCellDown": "Pindahkan Sel ke Bawah",
+			"notebookActions.moveCellUp": "Pindahkan Sel ke Atas",
+			"notebookActions.splitCell": "Pisahkan Sel",
+			"notebookActions.toggleOutputs": "Alihkan Keluaran",
+			"notebookActions.toggleScrolling": "Alihkan Pengguliran Keluaran Sel"
 		},
 		"vs/workbench/contrib/notebook/browser/contrib/cellDiagnostics/cellDiagnosticsActions": {
-			"notebookActions.cellFailureActions": "Tampilkan tindakan kegagalan sel",
-			"notebookActions.chatExplainCellError": "Jelaskan error sel",
-			"notebookActions.chatFixCellError": "Perbaiki error sel"
+			"notebookActions.cellFailureActions": "Tampilkan Tindakan Kegagalan Sel",
+			"notebookActions.chatExplainCellError": "Jelaskan Error Sel",
+			"notebookActions.chatFixCellError": "Perbaiki Error Sel"
 		},
 		"vs/workbench/contrib/notebook/browser/contrib/cellStatusBar/executionStatusBarItemController": {
 			"notebook.cell.status.executing": "Menjalankan",
@@ -5258,60 +5258,60 @@
 			"notebook.cell.status.success": "Berhasil"
 		},
 		"vs/workbench/contrib/notebook/browser/contrib/cellStatusBar/statusBarProviders": {
-			"notebook.cell.status.language": "Pilih mode bahasa sel",
+			"notebook.cell.status.language": "Pilih Mode Bahasa Sel",
 			"notebook.cell.status.searchLanguageExtensions": "Bahasa sel tidak dikenal. Klik untuk mencari ekstensi '{0}'"
 		},
 		"vs/workbench/contrib/notebook/browser/contrib/clipboard/notebookClipboard": {
 			"notebook.cell.output.selectAll": "Pilih Semua",
-			"notebookActions.copy": "Salin sel",
-			"notebookActions.cut": "Potong sel",
-			"notebookActions.paste": "Tempel sel",
-			"notebookActions.pasteAbove": "Tempel sel di atas",
-			"toggleNotebookClipboardLog": "Alihkan pemecahan masalah papan klip notebook"
+			"notebookActions.copy": "Salin Sel",
+			"notebookActions.cut": "Potong Sel",
+			"notebookActions.paste": "Tempel Sel",
+			"notebookActions.pasteAbove": "Tempel Sel di Atas",
+			"toggleNotebookClipboardLog": "Alihkan Pemecahan Masalah Papan Klip Notebook"
 		},
 		"vs/workbench/contrib/notebook/browser/contrib/editorStatusBar/editorStatusBar": {
-			"notebook.activeCellStatusName": "Seleksi editor notebook",
-			"notebook.indentation": "Indentasi notebook",
+			"notebook.activeCellStatusName": "Seleksi Editor Notebook",
+			"notebook.indentation": "Indentasi Notebook",
 			"notebook.singleActiveCellIndicator": "Sel {0} dari {1}"
 		},
 		"vs/workbench/contrib/notebook/browser/contrib/find/notebookFind": {
 			"notebookActions.findInNotebook": "Temukan di notebook"
 		},
 		"vs/workbench/contrib/notebook/browser/contrib/find/notebookFindReplaceWidget": {
-			"notebook.find.filter.filterAction": "Filter temukan",
-			"notebook.find.filter.findInCodeInput": "Sumber sel kode",
-			"notebook.find.filter.findInCodeOutput": "Keluaran sel kode",
+			"notebook.find.filter.filterAction": "Filter Temukan",
+			"notebook.find.filter.findInCodeInput": "Sumber Sel Kode",
+			"notebook.find.filter.findInCodeOutput": "Keluaran Sel Kode",
 			"notebook.find.filter.findInMarkupInput": "Sumber Markdown",
-			"notebook.find.filter.findInMarkupPreview": "Markdown yang dirender",
+			"notebook.find.filter.findInMarkupPreview": "Markdown yang Dirender",
 			"placeholder.find": "Temukan",
 			"placeholder.replace": "Ganti"
 		},
 		"vs/workbench/contrib/notebook/browser/contrib/format/formatting": {
-			"format.title": "Format notebook"
+			"format.title": "Format Notebook"
 		},
 		"vs/workbench/contrib/notebook/browser/contrib/gettingStarted/notebookGettingStarted": {
 			"workbench.notebook.layout.gettingStarted.label": "Atur ulang panduan memulai notebook"
 		},
 		"vs/workbench/contrib/notebook/browser/contrib/layout/layoutActions": {
-			"notebook.toggleCellToolbarPosition": "Alihkan posisi bilah alat sel"
+			"notebook.toggleCellToolbarPosition": "Alihkan Posisi Bilah Alat Sel"
 		},
 		"vs/workbench/contrib/notebook/browser/contrib/multicursor/notebookMulticursor": {
 			"addFindMatchToSelection": "Tambahkan Seleksi ke Kecocokan Pencarian Berikutnya",
-			"deleteLeftMultiSelection": "Hapus ke kiri",
-			"deleteRightMultiSelection": "Hapus ke kanan",
-			"exitMultiSelection": "Keluar dari mode multi kursor",
+			"deleteLeftMultiSelection": "Hapus ke Kiri",
+			"deleteRightMultiSelection": "Hapus ke Kanan",
+			"exitMultiSelection": "Keluar dari Mode Multi Kursor",
 			"selectAllFindMatches": "Pilih Semua Kemunculan Kecocokan Pencarian"
 		},
 		"vs/workbench/contrib/notebook/browser/contrib/navigation/arrow": {
-			"cursorMoveDown": "Fokus ke editor sel berikutnya",
-			"cursorMoveUp": "Fokus ke editor sel sebelumnya",
-			"cursorPageDown": "Kursor sel Page Down",
-			"cursorPageDownSelect": "Kursor sel Page Down dengan seleksi",
-			"cursorPageUp": "Kursor sel Page Up",
-			"cursorPageUpSelect": "Kursor sel Page Up dengan seleksi",
-			"focusFirstCell": "Fokus ke sel pertama",
-			"focusLastCell": "Fokus ke sel terakhir",
-			"focusOutput": "Fokus ke keluaran sel aktif",
+			"cursorMoveDown": "Fokus ke Editor Sel Berikutnya",
+			"cursorMoveUp": "Fokus ke Editor Sel Sebelumnya",
+			"cursorPageDown": "Kursor Sel Page Down",
+			"cursorPageDownSelect": "Kursor Sel Page Down dengan Seleksi",
+			"cursorPageUp": "Kursor Sel Page Up",
+			"cursorPageUpSelect": "Kursor Sel Page Up dengan Seleksi",
+			"focusFirstCell": "Fokus ke Sel Pertama",
+			"focusLastCell": "Fokus ke Sel Terakhir",
+			"focusOutput": "Fokus ke Keluaran Sel Aktif",
 			"focusOutputOut": "Alihkan Fokus dari Keluaran Sel Aktif",
 			"notebook.navigation.allowNavigateToSurroundingCells": "Jika diaktifkan, kursor dapat berpindah ke sel berikutnya/sebelumnya saat kursor saat ini di editor sel berada di baris pertama/terakhir.",
 			"notebookActions.centerActiveCell": "Pusatkan Sel Aktif"
@@ -5422,7 +5422,7 @@
 			"customizeNotebook": "Kustomisasi Buku Catatan...",
 			"notebook.saveMimeTypeOrder": "Simpan Urutan Tampilan Mimetype",
 			"notebook.showLineNumbers": "Nomor Baris",
-			"notebook.toggleCellToolbarPosition": "Alihkan posisi bilah alat sel",
+			"notebook.toggleCellToolbarPosition": "Alihkan Posisi Bilah Alat Sel",
 			"notebook.toggleLineNumbers": "Aktifkan/Nonaktifkan Nomor Baris Buku Catatan",
 			"toggleStickyScroll": "Aktifkan/Nonaktifkan Sticky Scroll Buku Catatan",
 			"workbench.notebook.layout.configure.label": "Kustomisasi Tata Letak Buku Catatan",
@@ -5436,7 +5436,7 @@
 		},
 		"vs/workbench/contrib/notebook/browser/diff/notebookDiffActions": {
 			"notebook.diff.ignoreMetadata": "Sembunyikan Perbedaan Metadata",
-			"notebook.diff.ignoreOutputs": "Sembunyikan perbedaan keluaran",
+			"notebook.diff.ignoreOutputs": "Sembunyikan Perbedaan Keluaran",
 			"notebook.diff.toggleInline": "Aktifkan perintah untuk mengalihkan editor diff inline notebook yang eksperimental."
 		},
 		"vs/workbench/contrib/notebook/browser/notebook.contribution": {
@@ -5616,13 +5616,13 @@
 			"outlineConfigurationTitle": "Kerangka"
 		},
 		"vs/workbench/contrib/outline/browser/outlineActions": {
-			"collapse": "Ciutkan semua",
-			"expand": "Perluas semua",
+			"collapse": "Ciutkan Semua",
+			"expand": "Perluas Semua",
 			"filterOnType": "Filter saat mengetik",
-			"followCur": "Ikuti kursor",
-			"sortByKind": "Urutkan berdasarkan: Kategori",
-			"sortByName": "Urutkan berdasarkan: Nama",
-			"sortByPosition": "Urutkan berdasarkan: Posisi"
+			"followCur": "Ikuti Kursor",
+			"sortByKind": "Urutkan Berdasarkan: Kategori",
+			"sortByName": "Urutkan Berdasarkan: Nama",
+			"sortByPosition": "Urutkan Berdasarkan: Posisi"
 		},
 		"vs/workbench/contrib/outline/browser/outlinePane": {
 			"loading": "Memuat simbol dokumen untuk '{0}'...",
@@ -5630,40 +5630,40 @@
 			"no-symbols": "Tidak ada simbol yang ditemukan di dokumen '{0}'."
 		},
 		"vs/workbench/contrib/output/browser/output.contribution": {
-			"addCompoundLog": "Tambahkan log gabungan...",
-			"clearOutput.label": "Bersihkan keluaran",
-			"exportLogs": "Ekspor log...",
-			"extensionLogs": "Log ekstensi",
-			"importLog": "Impor log...",
-			"importLogFile": "Impor berkas log",
-			"logFiles": "Berkas log",
-			"logLevelDefault.label": "Atur sebagai default",
+			"addCompoundLog": "Tambahkan Log Gabungan...",
+			"clearOutput.label": "Bersihkan Keluaran",
+			"exportLogs": "Ekspor Log...",
+			"extensionLogs": "Log Ekstensi",
+			"importLog": "Impor Log...",
+			"importLogFile": "Impor Berkas Log",
+			"logFiles": "Berkas Log",
+			"logLevelDefault.label": "Atur sebagai Default",
 			"miToggleOutput": "&&Keluaran",
 			"nocustumoutput": "Tidak ada keluaran kustom untuk dihapus.",
 			"openLogFile": "Buka Log...",
 			"output": "Keluaran",
 			"output.smartScroll.enabled": "Aktifkan/nonaktifkan kemampuan pengguliran pintar di tampilan keluaran. Pengguliran pintar memungkinkan Anda mengunci pengguliran secara otomatis saat Anda mengklik di tampilan keluaran dan membukanya saat Anda mengklik di baris terakhir.",
-			"removeLog": "Hapus keluaran...",
-			"saveActiveOutputAs": "Simpan keluaran sebagai...",
-			"selectOutput": "Pilih saluran keluaran",
-			"selectlog": "Pilih log",
+			"removeLog": "Hapus Keluaran...",
+			"saveActiveOutputAs": "Simpan Keluaran sebagai...",
+			"selectOutput": "Pilih Saluran Keluaran",
+			"selectlog": "Pilih Log",
 			"selectlogFile": "Pilih Berkas Log",
-			"showLogs": "Tampilkan log...",
-			"showOutputChannels": "Tampilkan saluran keluaran...",
-			"userLogs": "Log pengguna"
+			"showLogs": "Tampilkan Log...",
+			"showOutputChannels": "Tampilkan Saluran Keluaran...",
+			"userLogs": "Log Pengguna"
 		},
 		"vs/workbench/contrib/output/browser/outputServices": {
-			"saveLog.dialogTitle": "Simpan keluaran sebagai"
+			"saveLog.dialogTitle": "Simpan Keluaran sebagai"
 		},
 		"vs/workbench/contrib/output/browser/outputView": {
 			"outputView.filter.placeholder": "Filter (misalnya teks, !excludeText, teks1,teks2)"
 		},
 		"vs/workbench/contrib/performance/browser/performance.contribution": {
-			"cycles": "Cetak siklus layanan",
-			"emitter": "Cetak profil emitter",
-			"insta.trace": "Cetak jejak layanan",
+			"cycles": "Cetak Siklus Layanan",
+			"emitter": "Cetak Profil Emitter",
+			"insta.trace": "Cetak Jejak Layanan",
 			"performanceConfigurationTitle": "Performa",
-			"show.label": "Performa startup",
+			"show.label": "Performa Startup",
 			"telemetry.performance.inputLatencySamplingProbability": "Peluang (0 sampai 1) telemetri latensi input dilaporkan untuk sesi ini. Atur ke 0 untuk menonaktifkan, 1 untuk selalu melaporkan."
 		},
 		"vs/workbench/contrib/performance/electron-browser/performance.contribution": {
@@ -5678,24 +5678,24 @@
 		"vs/workbench/contrib/preferences/browser/keybindingsEditor": {
 			"SearchKeybindings.FullTextSearchPlaceholder": "Ketik untuk mencari di keybinding",
 			"SearchKeybindings.KeybindingsSearchPlaceholder": "Merekam tombol. Tekan Escape untuk keluar",
-			"addKeybindingLabel": "Tambah keybinding",
+			"addKeybindingLabel": "Tambah Keybinding",
 			"addLabel": "Tambahkan Pengikatan Tombol...",
 			"changeLabel": "Ubah Pengikatan Tombol...",
-			"clearInput": "Bersihkan input pencarian keybinding",
+			"clearInput": "Bersihkan Input Pencarian Keybinding",
 			"command": "Perintah",
-			"copyCommandLabel": "Salin ID perintah",
-			"copyCommandTitleLabel": "Salin judul perintah",
+			"copyCommandLabel": "Salin ID Perintah",
+			"copyCommandTitleLabel": "Salin Judul Perintah",
 			"copyLabel": "Salin",
-			"editKeybindingLabel": "Ubah keybinding",
-			"editWhen": "Ubah ekspresi When",
+			"editKeybindingLabel": "Ubah Keybinding",
+			"editWhen": "Ubah Ekspresi When",
 			"error": "Error '{0}' saat mengedit keybinding. Silakan buka berkas 'keybindings.json' dan periksa errornya.",
 			"keybinding": "Keybinding",
 			"noKeybinding": "Tidak ada pengikatan tombol yang ditetapkan",
-			"recordKeysLabel": "Rekam tombol",
-			"recording": "Merekam tombol",
-			"removeLabel": "Hapus keybinding",
-			"resetLabel": "Atur ulang keybinding",
-			"showSameKeybindings": "Tampilkan keybinding yang sama",
+			"recordKeysLabel": "Rekam Tombol",
+			"recording": "Merekam Tombol",
+			"removeLabel": "Hapus Keybinding",
+			"resetLabel": "Atur Ulang Keybinding",
+			"showSameKeybindings": "Tampilkan Keybinding yang Sama",
 			"sortByPrecedeneLabel": "Urutkan berdasarkan prioritas (tertinggi terlebih dahulu)",
 			"source": "Sumber",
 			"when": "When"
@@ -5705,19 +5705,19 @@
 			"defineKeybinding.kbLayoutLocalMessage": "**{0}** untuk tata letak keyboard Anda saat ini."
 		},
 		"vs/workbench/contrib/preferences/browser/preferences.contribution": {
-			"clearHistory": "Bersihkan riwayat pencarian pintasan keyboard",
-			"defineKeybinding.start": "Tentukan keybinding",
+			"clearHistory": "Bersihkan Riwayat Pencarian Pintasan Keyboard",
+			"defineKeybinding.start": "Tentukan Keybinding",
 			"keyboardShortcuts": "Pintasan Papan Ketik",
-			"miOpenOnlineSettings": "&&Pengaturan layanan daring",
+			"miOpenOnlineSettings": "&&Pengaturan Layanan Daring",
 			"miOpenSettings": "&&Pengaturan",
 			"miPreferences": "&&Preferensi",
-			"openAccessibilitySettings": "Buka pengaturan aksesibilitas",
-			"openApplicationSettingsJson": "Buka pengaturan aplikasi (JSON)",
-			"openDefaultKeybindingsFile": "Buka pintasan keyboard bawaan (JSON)",
-			"openFolderSettings": "Buka pengaturan folder",
-			"openFolderSettingsFile": "Buka pengaturan folder (JSON)",
-			"openGlobalKeybindings": "Buka pintasan keyboard",
-			"openGlobalKeybindingsFile": "Buka pintasan keyboard (JSON)",
+			"openAccessibilitySettings": "Buka Pengaturan Aksesibilitas",
+			"openApplicationSettingsJson": "Buka Pengaturan Aplikasi (JSON)",
+			"openDefaultKeybindingsFile": "Buka Pintasan Keyboard Bawaan (JSON)",
+			"openFolderSettings": "Buka Pengaturan Folder",
+			"openFolderSettingsFile": "Buka Pengaturan Folder (JSON)",
+			"openGlobalKeybindings": "Buka Pintasan Keyboard",
+			"openGlobalKeybindingsFile": "Buka Pintasan Keyboard (JSON)",
 			"openGlobalSettings": "Buka Pengaturan Pengguna",
 			"openRawDefaultSettings": "Buka Pengaturan Bawaan (JSON)",
 			"openRemoteSettings": "Buka Pengaturan Jarak Jauh ({0})",
@@ -5744,7 +5744,7 @@
 			"allProfileSettingWhileInNonDefaultProfileSetting": "Pengaturan ini tidak dapat diterapkan karena dikonfigurasi untuk diterapkan di semua profil menggunakan pengaturan {0}. Nilai dari profil bawaan akan digunakan sebagai gantinya.",
 			"defaultProfileSettingWhileNonDefaultActive": "Pengaturan ini tidak dapat diterapkan selama profil non-bawaan aktif. Pengaturan ini akan diterapkan saat profil bawaan aktif.",
 			"editTtile": "Edit",
-			"manage workspace trust": "Kelola kepercayaan ruang kerja",
+			"manage workspace trust": "Kelola Kepercayaan Ruang Kerja",
 			"unknown configuration setting": "Pengaturan Konfigurasi Tidak Dikenal",
 			"unsupportLanguageOverrideSetting": "Pengaturan ini tidak dapat diterapkan karena tidak terdaftar sebagai pengaturan penimpaan bahasa.",
 			"unsupportedApplicationSetting": "Pengaturan ini memiliki cakupan aplikasi dan hanya dapat diatur di berkas pengaturan dari profil Default.",
@@ -5906,14 +5906,14 @@
 		},
 		"vs/workbench/contrib/processExplorer/browser/processExplorerControl": {
 			"copy": "Salin",
-			"copyAll": "Salin semua",
+			"copyAll": "Salin Semua",
 			"debug": "Debug",
 			"forceKillProcess": "Paksa Hentikan Proses",
 			"killProcess": "Hentikan Proses",
 			"processCpu": "CPU (%)",
 			"processExplorer": "Penjelajah Proses",
 			"processMemory": "Memori (MB)",
-			"processName": "Nama proses",
+			"processName": "Nama Proses",
 			"processPid": "PID"
 		},
 		"vs/workbench/contrib/processExplorer/browser/processExplorerEditorInput": {
@@ -5921,9 +5921,9 @@
 		},
 		"vs/workbench/contrib/quickaccess/browser/commandsQuickAccess": {
 			"clearButtonLabel": "&&Hapus",
-			"clearCommandHistory": "Hapus riwayat perintah",
+			"clearCommandHistory": "Hapus Riwayat Perintah",
 			"commandWithCategory": "{0}: {1}",
-			"configure keybinding": "Konfigurasikan pengikatan tombol",
+			"configure keybinding": "Konfigurasikan Pengikatan Tombol",
 			"confirmClearDetail": "Tindakan ini tidak dapat dibatalkan!",
 			"confirmClearMessage": "Apakah Anda ingin menghapus riwayat perintah yang baru saja digunakan?",
 			"noCommandResults": "Tidak ada perintah yang cocok",
@@ -5931,22 +5931,22 @@
 		},
 		"vs/workbench/contrib/quickaccess/browser/quickAccess.contribution": {
 			"commandPalette": "Palet Perintah...",
-			"commandsQuickAccess": "Tampilkan dan jalankan perintah",
+			"commandsQuickAccess": "Tampilkan dan Jalankan Perintah",
 			"commandsQuickAccessPlaceholder": "Ketik nama perintah yang ingin dijalankan.",
 			"helpQuickAccessPlaceholder": "Ketik '{0}' untuk mendapatkan bantuan tentang tindakan yang dapat Anda lakukan dari sini.",
 			"miCommandPalette": "&&Palet Perintah...",
 			"miGotoLine": "Buka &&Baris/Kolom...",
-			"miOpenView": "&&Buka tampilan...",
+			"miOpenView": "&&Buka Tampilan...",
 			"miShowAllCommands": "Tampilkan Semua Perintah",
 			"more": "Lainnya",
-			"viewQuickAccess": "Buka tampilan",
+			"viewQuickAccess": "Buka Tampilan",
 			"viewQuickAccessPlaceholder": "Ketik nama tampilan, saluran keluaran, atau terminal yang ingin dibuka."
 		},
 		"vs/workbench/contrib/quickaccess/browser/viewQuickAccess": {
 			"channels": "Keluaran",
 			"debugConsoles": "Konsol Debug",
 			"noViewResults": "Tidak ada tampilan yang cocok",
-			"openView": "Buka tampilan",
+			"openView": "Buka Tampilan",
 			"panels": "Panel",
 			"secondary side bar": "Bilah Sisi Sekunder",
 			"terminalTitle": "{0}: {1}",
@@ -5967,26 +5967,26 @@
 		},
 		"vs/workbench/contrib/remote/browser/remoteIndicator": {
 			"remote.category": "Jarak Jauh",
-			"remote.close": "Tutup koneksi jarak jauh",
-			"remote.showMenu": "Tampilkan menu jarak jauh"
+			"remote.close": "Tutup Koneksi Jarak Jauh",
+			"remote.showMenu": "Tampilkan Menu Jarak Jauh"
 		},
 		"vs/workbench/contrib/remote/browser/tunnelView": {
 			"remote.tunnel": "Port",
-			"remote.tunnel.close": "Hentikan penerusan port",
-			"remote.tunnel.copyAddressCommandPalette": "Salin alamat port yang diteruskan",
+			"remote.tunnel.close": "Hentikan Penerusan Port",
+			"remote.tunnel.copyAddressCommandPalette": "Salin Alamat Port yang Diteruskan",
 			"remote.tunnel.forward": "Teruskan port",
-			"remote.tunnel.openCommandPalette": "Buka port di peramban"
+			"remote.tunnel.openCommandPalette": "Buka Port di Peramban"
 		},
 		"vs/workbench/contrib/remote/common/remote.contribution": {
 			"pauseSocketWriting": "Koneksi: Jeda penulisan soket",
-			"triggerReconnect": "Koneksi: Picu sambung ulang"
+			"triggerReconnect": "Koneksi: Picu Sambung Ulang"
 		},
 		"vs/workbench/contrib/remote/electron-browser/remote.contribution": {
-			"remote.actions.closeUnusedPorts": "Tutup port yang diteruskan yang tidak digunakan",
+			"remote.actions.closeUnusedPorts": "Tutup Port yang Diteruskan yang Tidak Digunakan",
 			"remote.category": "Jarak Jauh"
 		},
 		"vs/workbench/contrib/replNotebook/browser/repl.contribution": {
-			"repl.focusLastReplOutput": "Fokus ke eksekusi REPL terbaru",
+			"repl.focusLastReplOutput": "Fokus ke Eksekusi REPL Terbaru",
 			"repl.input.focus": "Fokuskan Editor Input"
 		},
 		"vs/workbench/contrib/sash/browser/sash.contribution": {
@@ -6024,13 +6024,13 @@
 			"inputFontSize": "Mengatur ukuran font untuk pesan input dalam piksel.",
 			"inputMaxLines": "Mengatur jumlah baris maksimum yang dapat dicapai input saat tumbuh otomatis.",
 			"inputMinLines": "Mengatur jumlah baris minimum tempat input mulai tumbuh otomatis.",
-			"manageWorkspaceTrustAction": "Kelola kepercayaan ruang kerja",
+			"manageWorkspaceTrustAction": "Kelola Kepercayaan Ruang Kerja",
 			"miViewSCM": "Kontrol &&Sumber",
 			"no history items": "Penyedia kontrol sumber yang dipilih tidak memiliki item riwayat kontrol sumber.",
 			"no open repo": "Tidak ada penyedia kontrol sumber yang terdaftar.",
 			"no open repo in an untrusted workspace": "Tidak satu pun penyedia kontrol sumber terdaftar yang berfungsi dalam Mode Terbatas.",
-			"open in external terminal": "Buka di terminal eksternal",
-			"open in integrated terminal": "Buka di terminal terintegrasi",
+			"open in external terminal": "Buka di Terminal Eksternal",
+			"open in integrated terminal": "Buka di Terminal Terintegrasi",
 			"providersVisible": "Mengontrol berapa banyak repositori yang terlihat di bagian Repositori Kontrol Sumber. Atur ke 0 agar dapat mengubah ukuran tampilan secara manual.",
 			"repositoriesSortOrder": "Mengatur urutan sortir repositori di tampilan repositori kontrol sumber.",
 			"scm.compactFolders": "Mengatur apakah tampilan Kontrol Sumber harus merender folder dalam bentuk ringkas. Dalam bentuk tersebut, folder yang hanya memiliki satu anak akan dipadatkan menjadi satu elemen pohon gabungan.",
@@ -6102,12 +6102,12 @@
 			"allHistoryItemRefs": "Semua referensi item riwayat",
 			"auto": "Otomatis",
 			"currentHistoryItemRef": "Referensi item riwayat saat ini",
-			"goToCurrentHistoryItem": "Buka Item Riwayat Saat Ini",
+			"goToCurrentHistoryItem": "Buka Item Riwayat Saat ini",
 			"incomingChanges": "Perubahan Masuk",
 			"items": "{0} Item",
 			"loadMore": "{0} Muat Lebih Banyak...",
 			"openChanges": "Buka Perubahan",
-			"openFile": "Buka berkas",
+			"openFile": "Buka Berkas",
 			"outgoingChanges": "Perubahan Keluar",
 			"referencePicker": "Pemilih Referensi Item Riwayat",
 			"refreshGraph": "Muat ulang",
@@ -6122,16 +6122,16 @@
 			"repositories": "Repositori",
 			"repositoryMultiSelectionMode": "Pilih Beberapa Repositori",
 			"repositorySingleSelectionMode": "Pilih Satu Repositori",
-			"repositorySortByDiscoveryTime": "Urutkan berdasarkan Waktu Penemuan",
+			"repositorySortByDiscoveryTime": "Urutkan Berdasarkan Waktu Penemuan",
 			"repositorySortByName": "Urutkan berdasarkan Nama",
 			"repositorySortByPath": "Urutkan berdasarkan Jalur",
 			"setListViewMode": "Tampilkan sebagai daftar",
 			"setTreeViewMode": "Tampilkan sebagai pohon",
 			"showStructuralDiff": "Tampilkan Diff Struktural",
 			"sortAction": "Tampilan & Pengurutan",
-			"sortChangesByName": "Urutkan Perubahan berdasarkan Nama",
-			"sortChangesByPath": "Urutkan Perubahan berdasarkan Jalur",
-			"sortChangesByStatus": "Urutkan Perubahan berdasarkan Status"
+			"sortChangesByName": "Urutkan Perubahan Berdasarkan Nama",
+			"sortChangesByPath": "Urutkan Perubahan Berdasarkan Jalur",
+			"sortChangesByStatus": "Urutkan Perubahan Berdasarkan Status"
 		},
 		"vs/workbench/contrib/scrollLocking/browser/scrollLocking": {
 			"synchronizeScrolling": "Sinkronkan Pengguliran Editor",
@@ -6207,7 +6207,7 @@
 			"search": "Cari"
 		},
 		"vs/workbench/contrib/search/browser/searchActionsCopy": {
-			"copyAllLabel": "Salin semua",
+			"copyAllLabel": "Salin Semua",
 			"copyMatchLabel": "Salin",
 			"copyPathLabel": "Salin Jalur"
 		},
@@ -6242,15 +6242,15 @@
 			"quickTextSearch": "Pencarian Cepat"
 		},
 		"vs/workbench/contrib/search/browser/searchActionsTopBar": {
-			"CancelSearchAction.label": "Batalkan pencarian",
-			"ClearSearchResultsAction.label": "Hapus hasil pencarian",
-			"CollapseDeepestExpandedLevelAction.label": "Ciutkan semua",
-			"ExpandAllAction.label": "Perluas semua",
+			"CancelSearchAction.label": "Batalkan Pencarian",
+			"ClearSearchResultsAction.label": "Hapus Hasil Pencarian",
+			"CollapseDeepestExpandedLevelAction.label": "Ciutkan Semua",
+			"ExpandAllAction.label": "Perluas Semua",
 			"RefreshAction.label": "Muat ulang",
 			"SearchWithAIAction.label": "Cari dengan AI",
 			"ViewAsListAction.label": "Tampilkan sebagai daftar",
 			"ViewAsTreeAction.label": "Tampilkan sebagai pohon",
-			"clearSearchHistoryLabel": "Hapus riwayat pencarian"
+			"clearSearchHistoryLabel": "Hapus Riwayat Pencarian"
 		},
 		"vs/workbench/contrib/search/browser/searchQuickAccess.contribution": {
 			"anythingQuickAccess": "Buka Berkas",
@@ -6270,7 +6270,7 @@
 			"noResultsIncludesExcludes": "Tidak ditemukan hasil di '{0}', kecuali '{1}' - ",
 			"onlyOpenEditors": "hanya mencari di berkas yang terbuka",
 			"openEditors.disable": "nonaktifkan",
-			"openFolder": "Buka folder",
+			"openFolder": "Buka Folder",
 			"openInEditor.message": "Buka di editor",
 			"openSettings.message": "Buka Pengaturan",
 			"placeholder.excludes": "mis. *.ts, src/**/exclude",
@@ -6327,9 +6327,9 @@
 			"search.action.focusQueryEditorWidget": "Fokus ke Input Editor Pencarian",
 			"search.openNewEditorToSide": "Buka Editor Pencarian Baru di Samping",
 			"search.openNewSearchEditor": "Editor Pencarian Baru",
-			"search.openResultsInEditor": "Buka hasil di Editor",
+			"search.openResultsInEditor": "Buka Hasil di Editor",
 			"search.openSearchEditor": "Buka Editor Pencarian",
-			"search.rerunSearchInEditor": "Cari lagi",
+			"search.rerunSearchInEditor": "Cari Lagi",
 			"search.searchEditor.defaultNumberOfContextLines": "Jumlah default baris konteks di sekitarnya yang digunakan saat membuat Editor Pencarian baru. Jika menggunakan `#search.searchEditor.reusePriorSearchConfiguration#`, ini dapat diatur ke `null` (kosong) untuk menggunakan konfigurasi Editor Pencarian sebelumnya.",
 			"search.searchEditor.doubleClickBehaviour": "Mengatur efek klik dua kali pada hasil di editor pencarian.",
 			"search.searchEditor.doubleClickBehaviour.goToLocation": "Klik dua kali membuka hasil di grup editor aktif.",
@@ -6371,7 +6371,7 @@
 			"chat.agentSessions.setBackground": "Atur Latar Belakang..."
 		},
 		"vs/workbench/contrib/sessions/browser/chatBackgroundTint": {
-			"chat.agentSessions.toggleBackgroundTint": "Warnai Jendela agar Sesuai Latar Belakang"
+			"chat.agentSessions.toggleBackgroundTint": "Warnai Jendela Agar Sesuai Latar Belakang"
 		},
 		"vs/workbench/contrib/sessions/browser/chatView/chatViewShowChatInActions": {
 			"chat.showChatIn.chatArea.command": "Tampilkan Chat di Area Chat",
@@ -6471,7 +6471,7 @@
 			"openSurvey": "Buka Survei"
 		},
 		"vs/workbench/contrib/tasks/browser/abstractTaskService": {
-			"ConfigureTaskRunnerAction.label": "Konfigurasi tugas",
+			"ConfigureTaskRunnerAction.label": "Konfigurasi Tugas",
 			"TaskService.associate": "kaitkan",
 			"TaskService.attachProblemMatcher.continueWithout": "Lanjutkan tanpa memindai keluaran tugas",
 			"TaskService.attachProblemMatcher.learnMoreAbout": "Pelajari selengkapnya tentang pemindaian keluaran tugas",
@@ -6499,8 +6499,8 @@
 			"TaskService.requestTrust": "Menampilkan daftar dan menjalankan tugas mengharuskan beberapa berkas di ruang kerja ini dieksekusi sebagai kode.",
 			"TaskService.taskToRestart": "Pilih tugas yang akan dimulai ulang",
 			"TaskService.taskToTerminate": "Pilih tugas yang akan dihentikan",
-			"TaskService.template": "Pilih templat tugas",
-			"TaskService.terminateAllRunningTasks": "Semua tugas yang sedang berjalan",
+			"TaskService.template": "Pilih Templat Tugas",
+			"TaskService.terminateAllRunningTasks": "Semua Tugas yang Sedang Berjalan",
 			"TaskSystem.InstancePolicy.warn": "Batas instans untuk tugas ini telah tercapai.",
 			"customizeParseErrors": "Konfigurasi tugas saat ini mengandung kesalahan. Perbaiki kesalahannya terlebih dahulu sebelum mengustomisasi tugas.",
 			"selectProblemMatcher": "Pilih jenis kesalahan dan peringatan yang akan digunakan untuk memindai keluaran tugas",
@@ -6512,22 +6512,22 @@
 			"workbench.action.tasks.manageAutomaticRunning": "Kelola Tugas Otomatis"
 		},
 		"vs/workbench/contrib/tasks/browser/task.contribution": {
-			"BuildAction.label": "Jalankan tugas build",
-			"ConfigureDefaultBuildTask.label": "Konfigurasi tugas build bawaan",
-			"ConfigureDefaultTestTask.label": "Konfigurasi tugas pengujian bawaan",
-			"ReRunTaskAction.label": "Jalankan ulang tugas terakhir",
-			"RerunAllRunningTasksAction.label": "Jalankan ulang semua tugas yang sedang berjalan",
-			"RestartTaskAction.label": "Mulai ulang tugas yang sedang berjalan",
-			"RunTaskAction.label": "Jalankan tugas",
-			"ShowLogAction.label": "Tampilkan log tugas",
-			"ShowTasksAction.label": "Tampilkan tugas yang sedang berjalan",
-			"TerminateAction.label": "Hentikan tugas",
-			"TestAction.label": "Jalankan tugas pengujian",
-			"miBuildTask": "Jalankan tugas &&build...",
-			"miConfigureBuildTask": "Konfigurasi tugas build &&bawaan...",
-			"miConfigureTask": "&&Konfigurasi tugas...",
-			"miRestartTask": "M&&ulai ulang tugas yang sedang berjalan...",
-			"miRunTask": "&&Jalankan tugas...",
+			"BuildAction.label": "Jalankan Tugas Build",
+			"ConfigureDefaultBuildTask.label": "Konfigurasi Tugas Build Bawaan",
+			"ConfigureDefaultTestTask.label": "Konfigurasi Tugas Pengujian Bawaan",
+			"ReRunTaskAction.label": "Jalankan Ulang Tugas Terakhir",
+			"RerunAllRunningTasksAction.label": "Jalankan Ulang Semua Tugas yang Sedang Berjalan",
+			"RestartTaskAction.label": "Mulai Ulang Tugas yang Sedang Berjalan",
+			"RunTaskAction.label": "Jalankan Tugas",
+			"ShowLogAction.label": "Tampilkan Log Tugas",
+			"ShowTasksAction.label": "Tampilkan Tugas yang Sedang Berjalan",
+			"TerminateAction.label": "Hentikan Tugas",
+			"TestAction.label": "Jalankan Tugas Pengujian",
+			"miBuildTask": "Jalankan Tugas &&Build...",
+			"miConfigureBuildTask": "Konfigurasi Tugas Build &&Bawaan...",
+			"miConfigureTask": "&&Konfigurasi Tugas...",
+			"miRestartTask": "M&&ulai Ulang Tugas yang Sedang Berjalan...",
+			"miRunTask": "&&Jalankan Tugas...",
 			"miRunningTask": "Tampilkan Tugas yang Sedang &&Berjalan...",
 			"miTerminateTask": "&&Hentikan Tugas...",
 			"task.NotifyWindowOnTaskCompletion": "Mengatur durasi minimum tugas berjalan dalam milidetik sebelum menampilkan notifikasi OS saat tugas selesai ketika jendela tidak dalam fokus. Atur ke -1 untuk menonaktifkan notifikasi. Atur ke 0 untuk selalu menampilkan notifikasi. Ini mencakup lencana jendela serta toast notifikasi.",
@@ -6549,8 +6549,8 @@
 			"task.verboseLogging": "Aktifkan pengelogan verbose untuk tugas.",
 			"tasks": "Tugas",
 			"tasksConfigurationTitle": "Tugas",
-			"workbench.action.tasks.openUserTasks": "Buka tugas pengguna",
-			"workbench.action.tasks.openWorkspaceFileTasks": "Buka tugas ruang kerja"
+			"workbench.action.tasks.openUserTasks": "Buka Tugas Pengguna",
+			"workbench.action.tasks.openWorkspaceFileTasks": "Buka Tugas Ruang Kerja"
 		},
 		"vs/workbench/contrib/tasks/browser/taskQuickPick": {
 			"TaskQuickPick.changeSettingDetails": "Deteksi tugas untuk tugas {0} menyebabkan berkas di ruang kerja mana pun yang Anda buka dijalankan sebagai kode. Mengaktifkan deteksi tugas {0} adalah pengaturan pengguna dan akan berlaku untuk ruang kerja mana pun yang Anda buka. \n\n Apakah Anda ingin mengaktifkan deteksi tugas {0} untuk semua ruang kerja?",
@@ -6559,13 +6559,13 @@
 			"TaskQuickPick.goBack": "Kembali ↩",
 			"TaskQuickPick.noTasksForType": "Tidak ada tugas {0} yang ditemukan. Kembali ↩",
 			"TaskService.pickRunTask": "Pilih tugas yang akan dijalankan",
-			"configureTask": "Konfigurasi tugas",
+			"configureTask": "Konfigurasi Tugas",
 			"configured": "terkonfigurasi",
 			"contributedTasks": "disumbangkan",
 			"noProviderForTask": "Tidak ada penyedia tugas yang terdaftar untuk tugas bertipe \"{0}\".",
 			"recentlyUsed": "baru digunakan",
-			"removeRecent": "Hapus tugas yang baru digunakan",
-			"taskQuickPick.showAll": "Tampilkan semua tugas..."
+			"removeRecent": "Hapus Tugas yang Baru Digunakan",
+			"taskQuickPick.showAll": "Tampilkan Semua Tugas..."
 		},
 		"vs/workbench/contrib/tasks/browser/taskTerminalStatus": {
 			"taskTerminalStatus.active": "Tugas sedang berjalan",
@@ -6654,7 +6654,7 @@
 			"workbench.action.terminal.kill": "Hentikan Instansi Terminal Aktif",
 			"workbench.action.terminal.killAll": "Hentikan Semua Terminal",
 			"workbench.action.terminal.killEditor": "Hentikan Terminal Aktif di Area Editor",
-			"workbench.action.terminal.new": "Buat terminal baru",
+			"workbench.action.terminal.new": "Buat Terminal Baru",
 			"workbench.action.terminal.newInActiveWorkspace": "Buat Terminal Baru (Di Ruang Kerja Aktif)",
 			"workbench.action.terminal.newWithProfile": "Buat Terminal Baru (Dengan Profil)",
 			"workbench.action.terminal.newWorkspacePlaceholder": "Pilih direktori kerja saat ini untuk terminal baru",
@@ -6676,7 +6676,7 @@
 			"workbench.action.terminal.scrollUp": "Gulir ke Atas (Baris)",
 			"workbench.action.terminal.scrollUpPage": "Gulir ke Atas (Halaman)",
 			"workbench.action.terminal.selectAll": "Pilih Semua",
-			"workbench.action.terminal.selectDefaultShell": "Pilih profil bawaan",
+			"workbench.action.terminal.selectDefaultShell": "Pilih Profil Bawaan",
 			"workbench.action.terminal.selectToNextCommand": "Pilih hingga Perintah Berikutnya",
 			"workbench.action.terminal.selectToNextLine": "Pilih hingga Baris Berikutnya",
 			"workbench.action.terminal.selectToPreviousCommand": "Pilih hingga Perintah Sebelumnya",
@@ -6694,26 +6694,26 @@
 			"terminated.exitCodeOnly": "Proses terminal berakhir dengan kode keluar: {0}."
 		},
 		"vs/workbench/contrib/terminal/browser/terminalMenus": {
-			"miNewInNewWindow": "Jendela terminal &&baru",
-			"miNewTerminal": "&&Terminal baru",
-			"miRunActiveFile": "Jalankan berkas &&aktif",
-			"miRunSelectedText": "Jalankan teks &&terpilih",
-			"miSplitTerminal": "&&Pisahkan terminal",
-			"workbench.action.terminal.changeColor": "Ubah warna...",
-			"workbench.action.terminal.changeIcon": "Ubah ikon...",
+			"miNewInNewWindow": "Jendela Terminal &&Baru",
+			"miNewTerminal": "&&Terminal Baru",
+			"miRunActiveFile": "Jalankan Berkas &&Aktif",
+			"miRunSelectedText": "Jalankan Teks &&Terpilih",
+			"miSplitTerminal": "&&Pisahkan Terminal",
+			"workbench.action.terminal.changeColor": "Ubah Warna...",
+			"workbench.action.terminal.changeIcon": "Ubah Ikon...",
 			"workbench.action.terminal.clear": "Bersihkan",
-			"workbench.action.terminal.clearLong": "Bersihkan terminal",
+			"workbench.action.terminal.clearLong": "Bersihkan Terminal",
 			"workbench.action.terminal.copySelection.short": "Salin",
 			"workbench.action.terminal.copySelectionAsHtml": "Salin sebagai HTML",
 			"workbench.action.terminal.paste.short": "Tempel",
 			"workbench.action.terminal.renameInstance": "Ganti nama...",
-			"workbench.action.terminal.runActiveFile": "Jalankan berkas aktif",
-			"workbench.action.terminal.runSelectedText": "Jalankan teks terpilih",
+			"workbench.action.terminal.runActiveFile": "Jalankan Berkas Aktif",
+			"workbench.action.terminal.runSelectedText": "Jalankan Teks Terpilih",
 			"workbench.action.terminal.selectAll": "Pilih Semua"
 		},
 		"vs/workbench/contrib/terminal/browser/terminalProfileQuickpick": {
 			"ICreateContributedTerminalProfileOptions": "disumbangkan",
-			"createQuickLaunchProfile": "Konfigurasikan profil terminal",
+			"createQuickLaunchProfile": "Konfigurasikan Profil Terminal",
 			"enterTerminalProfileName": "Masukkan nama profil terminal",
 			"terminal.integrated.chooseDefaultProfile": "Pilih profil terminal bawaan Anda",
 			"terminal.integrated.selectProfileToCreate": "Pilih profil terminal yang akan dibuat",
@@ -6726,23 +6726,23 @@
 			"no": "Tidak",
 			"overviewRuler": "Dekorasi perintah penggaris ikhtisar",
 			"rerun": "Apakah Anda ingin menjalankan perintah: {0}?",
-			"terminal.copyCommand": "Salin perintah",
-			"terminal.copyCommandAndOutput": "Salin perintah dan keluaran",
-			"terminal.copyOutput": "Salin keluaran",
-			"terminal.copyOutputAsHtml": "Salin keluaran sebagai HTML",
-			"terminal.learnShellIntegration": "Pelajari tentang integrasi shell",
-			"terminal.rerunCommand": "Jalankan ulang perintah",
+			"terminal.copyCommand": "Salin Perintah",
+			"terminal.copyCommandAndOutput": "Salin Perintah dan Keluaran",
+			"terminal.copyOutput": "Salin Keluaran",
+			"terminal.copyOutputAsHtml": "Salin Keluaran sebagai HTML",
+			"terminal.learnShellIntegration": "Pelajari Tentang Integrasi Shell",
+			"terminal.rerunCommand": "Jalankan Ulang Perintah",
 			"toggleVisibility": "Alihkan visibilitas",
-			"workbench.action.terminal.goToRecentDirectory": "Buka direktori terbaru",
-			"workbench.action.terminal.runRecentCommand": "Jalankan perintah terbaru",
-			"workbench.action.terminal.toggleVisibility": "Alihkan visibilitas",
+			"workbench.action.terminal.goToRecentDirectory": "Buka Direktori Terbaru",
+			"workbench.action.terminal.runRecentCommand": "Jalankan Perintah Terbaru",
+			"workbench.action.terminal.toggleVisibility": "Alihkan Visibilitas",
 			"yes": "Ya"
 		},
 		"vs/workbench/contrib/terminal/browser/xterm/decorationStyles": {
 			"terminalPromptCommandFailed.duration": "Perintah dijalankan {0}, memakan waktu {1} dan gagal",
 			"terminalPromptCommandFailedWithExitCode.duration": "Perintah dijalankan {0}, memakan waktu {1} dan gagal (Kode Keluar {2})",
 			"terminalPromptCommandSuccess.duration": "Perintah dijalankan {0} dan memakan waktu {1}",
-			"terminalPromptContextMenu": "Tampilkan tindakan perintah"
+			"terminalPromptContextMenu": "Tampilkan Tindakan Perintah"
 		},
 		"vs/workbench/contrib/terminal/browser/xterm/xtermTerminal": {
 			"terminal.integrated.copySelection.noSelection": "Terminal tidak memiliki seleksi untuk disalin"
@@ -6908,26 +6908,26 @@
 			"terminal.integrated.windowsUseConptyDll": "Menentukan apakah menggunakan conpty.dll (v1.25.260303002) yang disertakan bersama VS Code, bukan yang dibundel dengan Windows.",
 			"terminal.integrated.wordSeparators": "String yang berisi semua karakter yang dianggap pemisah kata saat mengklik dua kali untuk memilih kata dan dalam deteksi tautan 'word' sebagai cadangan. Karena ini digunakan untuk deteksi tautan, menyertakan karakter seperti `:` yang dipakai saat mendeteksi tautan akan menyebabkan bagian baris dan kolom dari tautan seperti `file:10:5` diabaikan.",
 			"terminalDescription": "Mengatur deskripsi terminal, yang muncul di sebelah kanan judul. Variabel diganti berdasarkan konteks:",
-			"terminalIntegratedConfigurationTitle": "Terminal terintegrasi",
+			"terminalIntegratedConfigurationTitle": "Terminal Terintegrasi",
 			"terminalTitle": "Mengatur judul terminal. Variabel diganti berdasarkan konteks:",
 			"workspaceFolder": "ruang kerja tempat terminal diluncurkan.",
 			"workspaceFolderName": "`name` dari ruang kerja tempat terminal diluncurkan."
 		},
 		"vs/workbench/contrib/terminal/common/terminalStrings": {
 			"currentSessionCategory": "sesi saat ini",
-			"killTerminal": "Hentikan terminal",
-			"moveIntoNewWindow": "Pindahkan terminal ke jendela baru",
-			"moveToEditor": "Pindahkan terminal ke area editor",
-			"newInNewWindow": "Jendela terminal baru",
+			"killTerminal": "Hentikan Terminal",
+			"moveIntoNewWindow": "Pindahkan Terminal ke Jendela Baru",
+			"moveToEditor": "Pindahkan Terminal ke Area Editor",
+			"newInNewWindow": "Jendela Terminal Baru",
 			"previousSessionCategory": "sesi sebelumnya",
-			"splitTerminal": "Pisah terminal",
+			"splitTerminal": "Pisah Terminal",
 			"task": "Tugas",
-			"terminal.new": "Terminal baru",
+			"terminal.new": "Terminal Baru",
 			"terminalCategory": "Terminal",
-			"unsplitTerminal": "Batalkan pisah terminal",
-			"workbench.action.terminal.changeColor": "Ubah warna...",
-			"workbench.action.terminal.changeIcon": "Ubah ikon...",
-			"workbench.action.terminal.focus": "Fokus ke terminal",
+			"unsplitTerminal": "Batalkan Pisah Terminal",
+			"workbench.action.terminal.changeColor": "Ubah Warna...",
+			"workbench.action.terminal.changeIcon": "Ubah Ikon...",
+			"workbench.action.terminal.focus": "Fokus ke Terminal",
 			"workbench.action.terminal.focusHover": "Fokuskan Hover",
 			"workbench.action.terminal.moveToTerminalPanel": "Pindahkan Terminal ke Panel",
 			"workbench.action.terminal.newWithCwd": "Buat Terminal Baru Dimulai dari Direktori Kerja Kustom",
@@ -7036,30 +7036,30 @@
 			"workbench.action.terminal.focusFind": "Fokuskan Temukan",
 			"workbench.action.terminal.hideFind": "Sembunyikan Temukan",
 			"workbench.action.terminal.searchWorkspace": "Cari di Ruang Kerja",
-			"workbench.action.terminal.toggleFindCaseSensitive": "Alihkan pencarian menggunakan huruf besar/kecil",
-			"workbench.action.terminal.toggleFindRegex": "Alihkan pencarian menggunakan regex",
-			"workbench.action.terminal.toggleFindWholeWord": "Alihkan pencarian menggunakan kata utuh"
+			"workbench.action.terminal.toggleFindCaseSensitive": "Alihkan Pencarian Menggunakan Huruf Besar/Kecil",
+			"workbench.action.terminal.toggleFindRegex": "Alihkan Pencarian Menggunakan Regex",
+			"workbench.action.terminal.toggleFindWholeWord": "Alihkan Pencarian Menggunakan Kata Utuh"
 		},
 		"vs/workbench/contrib/terminalContrib/history/browser/terminal.history.contribution": {
 			"goToRecentDirectory.metadata": "Menuju ke folder terbaru.",
-			"workbench.action.terminal.clearPreviousSessionHistory": "Hapus riwayat sesi sebelumnya",
-			"workbench.action.terminal.goToRecentDirectory": "Pergi ke direktori terbaru...",
-			"workbench.action.terminal.runRecentCommand": "Jalankan perintah terbaru..."
+			"workbench.action.terminal.clearPreviousSessionHistory": "Hapus Riwayat Sesi Sebelumnya",
+			"workbench.action.terminal.goToRecentDirectory": "Pergi ke Direktori Terbaru...",
+			"workbench.action.terminal.runRecentCommand": "Jalankan Perintah Terbaru..."
 		},
 		"vs/workbench/contrib/terminalContrib/history/browser/terminalRunRecentQuickPick": {
 			"fuzzySearch": "Pencarian fuzzy",
-			"openShellHistoryFile": "Buka berkas",
-			"removeCommand": "Hapus dari riwayat perintah",
+			"openShellHistoryFile": "Buka Berkas",
+			"removeCommand": "Hapus dari Riwayat Perintah",
 			"selectRecentCommandMac": "Pilih perintah yang akan dijalankan (tahan tombol Option untuk mengedit perintah).",
 			"selectRecentDirectoryMac": "Pilih direktori yang akan dituju (tahan tombol Option untuk mengedit perintah).",
 			"shellFileHistoryCategory": "Riwayat {0}",
-			"viewCommandOutput": "Lihat keluaran perintah"
+			"viewCommandOutput": "Lihat Keluaran Perintah"
 		},
 		"vs/workbench/contrib/terminalContrib/history/common/terminal.history": {
 			"terminal.integrated.shellIntegration.history": "Mengontrol jumlah perintah terakhir yang disimpan dalam riwayat perintah terminal. Atur ke 0 untuk menonaktifkan riwayat perintah terminal."
 		},
 		"vs/workbench/contrib/terminalContrib/inlineHint/browser/terminal.initialHint.contribution": {
-			"disableInitialHint": "Nonaktifkan petunjuk awal",
+			"disableInitialHint": "Nonaktifkan Petunjuk Awal",
 			"hintTextDismiss": "[[jangan tampilkan]] lagi.",
 			"hintTextDismissCompact": "[[Jangan tampilkan lagi]]",
 			"hintTextDismissProse": " Mulai mengetik untuk menutup atau ",
@@ -7069,9 +7069,9 @@
 			"terminal.integrated.initialHint": "Mengontrol apakah terminal pertama tanpa input akan menampilkan petunjuk tentang tindakan yang tersedia saat difokuskan. Ini hanya akan ditampilkan saat {0} dinonaktifkan."
 		},
 		"vs/workbench/contrib/terminalContrib/links/browser/terminal.links.contribution": {
-			"workbench.action.terminal.openDetectedLink": "Buka tautan yang terdeteksi...",
-			"workbench.action.terminal.openLastLocalFileLink": "Buka tautan file lokal terakhir",
-			"workbench.action.terminal.openLastUrlLink": "Buka tautan URL terakhir",
+			"workbench.action.terminal.openDetectedLink": "Buka Tautan yang Terdeteksi...",
+			"workbench.action.terminal.openLastLocalFileLink": "Buka Tautan File Lokal Terakhir",
+			"workbench.action.terminal.openLastUrlLink": "Buka Tautan URL Terakhir",
 			"workbench.action.terminal.openLastUrlLink.description": "Membuka tautan URL/URI terakhir yang terdeteksi di terminal."
 		},
 		"vs/workbench/contrib/terminalContrib/links/browser/terminalLinkManager": {
@@ -7081,7 +7081,7 @@
 			"terminalLinkHandler.followLinkCmd": "cmd + klik"
 		},
 		"vs/workbench/contrib/terminalContrib/notification/browser/terminalNotificationHandler": {
-			"terminalNotificationDisable": "Nonaktifkan notifikasi terminal",
+			"terminalNotificationDisable": "Nonaktifkan Notifikasi Terminal",
 			"terminalNotificationDismiss": "Tutup",
 			"terminalNotificationSource": "Terminal"
 		},
@@ -7089,14 +7089,14 @@
 			"terminal.integrated.enableNotifications": "Mengontrol apakah notifikasi yang dikirim dari terminal melalui OSC 99 ditampilkan. Ini menggunakan notifikasi di dalam produk alih-alih notifikasi desktop. Suara, ikon, dan pemfilteran tidak didukung."
 		},
 		"vs/workbench/contrib/terminalContrib/quickAccess/browser/terminal.quickAccess.contribution": {
-			"quickAccessTerminal": "Alihkan terminal aktif",
-			"tasksQuickAccessHelp": "Tampilkan semua terminal yang terbuka",
+			"quickAccessTerminal": "Alihkan Terminal Aktif",
+			"tasksQuickAccessHelp": "Tampilkan Semua Terminal yang Terbuka",
 			"tasksQuickAccessPlaceholder": "Ketik nama terminal yang akan dibuka."
 		},
 		"vs/workbench/contrib/terminalContrib/quickAccess/browser/terminalQuickAccess": {
-			"renameTerminal": "Ganti nama terminal",
-			"workbench.action.terminal.newWithProfilePlus": "Buat terminal baru dengan profil...",
-			"workbench.action.terminal.newplus": "Buat terminal baru"
+			"renameTerminal": "Ganti Nama Terminal",
+			"workbench.action.terminal.newWithProfilePlus": "Buat Terminal Baru dengan Profil...",
+			"workbench.action.terminal.newplus": "Buat Terminal Baru"
 		},
 		"vs/workbench/contrib/terminalContrib/quickFix/browser/quickFixAddon": {
 			"codeAction.widget.id.quickfix": "Perbaikan Cepat",
@@ -7104,7 +7104,7 @@
 			"quickFix.opener": "Buka: {0}"
 		},
 		"vs/workbench/contrib/terminalContrib/quickFix/browser/terminal.quickFix.contribution": {
-			"workbench.action.terminal.showQuickFixes": "Tampilkan perbaikan cepat terminal"
+			"workbench.action.terminal.showQuickFixes": "Tampilkan Perbaikan Cepat Terminal"
 		},
 		"vs/workbench/contrib/terminalContrib/quickFix/browser/terminalQuickFixBuiltinActions": {
 			"terminal.freePort": "Bebaskan port {0}"
@@ -7146,7 +7146,7 @@
 			"workbench.action.terminal.changeSelectionMode.partial": "Mode Pemilihan: Sebagian (Tab)",
 			"workbench.action.terminal.configureSuggestSettings": "Konfigurasikan",
 			"workbench.action.terminal.doNotShowSuggestOnType": "Jangan tampilkan IntelliSense kecuali dipicu secara eksplisit. Ini menonaktifkan pengaturan saran cepat dan saran pada karakter pemicu.",
-			"workbench.action.terminal.learnMore": "Pelajari selengkapnya",
+			"workbench.action.terminal.learnMore": "Pelajari Selengkapnya",
 			"workbench.action.terminal.resetSuggestWidgetSize": "Atur Ulang Ukuran Widget Saran",
 			"workbench.action.terminal.showSuggestOnType": "Tampilkan IntelliSense saat mengetik. Ini mengaktifkan pengaturan saran cepat untuk perintah dan argumen, serta saran pada karakter pemicu."
 		},
@@ -7175,7 +7175,7 @@
 			"terminal.integrated.selectionMode.always": "Selalu pilih sebuah saran saat IntelliSense dipicu secara otomatis. `Enter` atau `Tab` dapat digunakan untuk menerima saran pertama.",
 			"terminal.integrated.selectionMode.never": "Jangan pernah memilih saran saat IntelliSense dipicu secara otomatis. Daftar harus dinavigasi terlebih dahulu dengan `Down` sebelum `Enter` atau `Tab` dapat digunakan untuk menerima saran yang aktif.",
 			"terminal.integrated.selectionMode.partial": "Memilih sebagian saran saat IntelliSense dipicu secara otomatis. `Tab` dapat digunakan untuk menerima saran pertama, dan `Enter` baru akan menerima saran yang aktif setelah saran dinavigasi dengan `Down`.",
-			"terminalSuggestProvidersConfigurationTitle": "Penyedia saran terminal",
+			"terminalSuggestProvidersConfigurationTitle": "Penyedia Saran Terminal",
 			"terminalWindowsExecutableSuggestionSetting": "Sekumpulan ekstensi executable perintah Windows yang akan disertakan sebagai saran di terminal.\n\nBanyak executable sudah disertakan secara bawaan, tercantum di bawah ini:\n\n{0}.\n\nUntuk mengecualikan sebuah ekstensi, atur ke `false`\n\n. Untuk menyertakan yang tidak ada dalam daftar, tambahkan dan atur ke `true`."
 		},
 		"vs/workbench/contrib/terminalContrib/typeAhead/common/terminalTypeAheadConfiguration": {
@@ -7189,13 +7189,13 @@
 		},
 		"vs/workbench/contrib/terminalContrib/voice/browser/terminalVoiceActions": {
 			"voiceCategory": "Suara",
-			"workbench.action.terminal.startDictation": "Mulai dikte di Terminal",
-			"workbench.action.terminal.stopDictation": "Hentikan dikte di Terminal"
+			"workbench.action.terminal.startDictation": "Mulai Dikte di Terminal",
+			"workbench.action.terminal.stopDictation": "Hentikan Dikte di Terminal"
 		},
 		"vs/workbench/contrib/terminalContrib/zoom/browser/terminal.zoom.contribution": {
-			"fontZoomIn": "Perbesar ukuran font",
-			"fontZoomOut": "Perkecil ukuran font",
-			"fontZoomReset": "Atur ulang ukuran font"
+			"fontZoomIn": "Perbesar Ukuran Font",
+			"fontZoomOut": "Perkecil Ukuran Font",
+			"fontZoomReset": "Atur Ulang Ukuran Font"
 		},
 		"vs/workbench/contrib/terminalContrib/zoom/common/terminal.zoom": {
 			"terminal.integrated.mouseWheelZoom.mac": "Zoom font terminal saat menggunakan roda mouse sambil menahan `Cmd`."
@@ -7232,7 +7232,7 @@
 		},
 		"vs/workbench/contrib/testing/browser/testCoverageView": {
 			"filteredToTest": "Menampilkan cakupan untuk \"{0}\"",
-			"testing.changeCoverageFilter": "Filter Cakupan menurut Pengujian",
+			"testing.changeCoverageFilter": "Filter Cakupan Menurut Pengujian",
 			"testing.coverageSortByCoverage": "Urutkan menurut Cakupan",
 			"testing.coverageSortByCoverageDescription": "Berkas dan deklarasi diurutkan menurut total cakupan.",
 			"testing.coverageSortByLocation": "Urutkan menurut Lokasi",
@@ -7250,43 +7250,43 @@
 			"run test": "Jalankan Pengujian",
 			"run with cover test": "Jalankan Pengujian dengan Cakupan",
 			"runAllTests": "Jalankan Semua Pengujian",
-			"runAllWithCoverage": "Jalankan semua pengujian dengan coverage",
-			"testing.cancelRun": "Batalkan run pengujian",
-			"testing.cancelTestRefresh": "Batalkan penyegaran pengujian",
-			"testing.clearCoverage": "Hapus coverage",
-			"testing.clearResults": "Hapus semua hasil",
-			"testing.collapseAll": "Ciutkan semua pengujian",
-			"testing.configureProfile": "Konfigurasi profil pengujian",
+			"runAllWithCoverage": "Jalankan Semua Pengujian dengan Coverage",
+			"testing.cancelRun": "Batalkan Run Pengujian",
+			"testing.cancelTestRefresh": "Batalkan Penyegaran Pengujian",
+			"testing.clearCoverage": "Hapus Coverage",
+			"testing.clearResults": "Hapus Semua Hasil",
+			"testing.collapseAll": "Ciutkan Semua Pengujian",
+			"testing.configureProfile": "Konfigurasi Profil Pengujian",
 			"testing.coverageAtCursor": "Jalankan pengujian di kursor dengan coverage",
 			"testing.coverageCurrentFile": "Jalankan pengujian dengan coverage di berkas saat ini",
-			"testing.coverageLastRun": "Jalankan ulang run terakhir dengan coverage",
-			"testing.debugAtCursor": "Debug pengujian di kursor",
-			"testing.debugCurrentFile": "Debug pengujian di berkas saat ini",
-			"testing.debugFailTests": "Debug pengujian gagal",
-			"testing.debugFailedFromLastRun": "Debug pengujian gagal dari run terakhir",
-			"testing.debugLastRun": "Debug run terakhir",
+			"testing.coverageLastRun": "Jalankan Ulang Run Terakhir dengan Coverage",
+			"testing.debugAtCursor": "Debug Pengujian di Kursor",
+			"testing.debugCurrentFile": "Debug Pengujian di Berkas Saat ini",
+			"testing.debugFailTests": "Debug Pengujian Gagal",
+			"testing.debugFailedFromLastRun": "Debug Pengujian Gagal dari Run Terakhir",
+			"testing.debugLastRun": "Debug Run Terakhir",
 			"testing.editFocusedTest": "Buka pengujian",
-			"testing.goToRelatedCode": "Buka kode terkait",
-			"testing.goToRelatedTest": "Buka pengujian terkait",
+			"testing.goToRelatedCode": "Buka Kode Terkait",
+			"testing.goToRelatedTest": "Buka Pengujian Terkait",
 			"testing.noCoverage": "Tidak ada informasi coverage pada run pengujian terakhir.",
 			"testing.noProfiles": "Tidak ditemukan profil pengujian yang mengaktifkan run berkelanjutan.",
-			"testing.openCoverage": "Buka coverage",
-			"testing.openOutputPeek": "Intip keluaran",
-			"testing.peekToRelatedCode": "Intip kode terkait",
-			"testing.peekToRelatedTest": "Intip pengujian terkait",
-			"testing.reRunFailTests": "Jalankan ulang pengujian gagal",
-			"testing.reRunFailedFromLastRun": "Jalankan ulang pengujian gagal dari run terakhir",
-			"testing.reRunLastRun": "Jalankan ulang run terakhir",
-			"testing.refreshTests": "Segarkan pengujian",
-			"testing.runAtCursor": "Jalankan pengujian di kursor",
-			"testing.runCurrentFile": "Jalankan pengujian di berkas saat ini",
-			"testing.runUsing": "Jalankan menggunakan profil...",
+			"testing.openCoverage": "Buka Coverage",
+			"testing.openOutputPeek": "Intip Keluaran",
+			"testing.peekToRelatedCode": "Intip Kode Terkait",
+			"testing.peekToRelatedTest": "Intip Pengujian Terkait",
+			"testing.reRunFailTests": "Jalankan Ulang Pengujian Gagal",
+			"testing.reRunFailedFromLastRun": "Jalankan Ulang Pengujian Gagal dari Run Terakhir",
+			"testing.reRunLastRun": "Jalankan Ulang Run Terakhir",
+			"testing.refreshTests": "Segarkan Pengujian",
+			"testing.runAtCursor": "Jalankan Pengujian di Kursor",
+			"testing.runCurrentFile": "Jalankan Pengujian di Berkas Saat ini",
+			"testing.runUsing": "Jalankan Menggunakan Profil...",
 			"testing.selectContinuousProfiles": "Pilih profil yang akan dijalankan saat berkas berubah:",
 			"testing.showMostRecentOutput": "Tampilkan Keluaran",
 			"testing.sortByDuration": "Urutkan berdasarkan durasi",
 			"testing.sortByLocation": "Urutkan menurut Lokasi",
 			"testing.sortByStatus": "Urutkan berdasarkan status",
-			"testing.startContinuous": "Mulai run berkelanjutan",
+			"testing.startContinuous": "Mulai Run Berkelanjutan",
 			"testing.startContinuousRunUsing": "Mulai Jalankan Berkelanjutan Menggunakan...",
 			"testing.stopContinuous": "Hentikan Jalankan Berkelanjutan",
 			"testing.toggleContinuousRunOff": "Matikan Jalankan Berkelanjutan",
@@ -7309,13 +7309,13 @@
 			"oneOlderResult": "1 hasil sebelumnya",
 			"openTestCoverage": "Lihat Cakupan Pengujian",
 			"run test": "Jalankan Pengujian",
-			"testing.cancelRun": "Batalkan run pengujian",
-			"testing.debugFailedFromLastRun": "Debug pengujian gagal",
-			"testing.debugLastRun": "Debug run terakhir",
+			"testing.cancelRun": "Batalkan Run Pengujian",
+			"testing.debugFailedFromLastRun": "Debug Pengujian Gagal",
+			"testing.debugLastRun": "Debug Run Terakhir",
 			"testing.goToError": "Buka Kesalahan",
 			"testing.goToTest": "Buka pengujian",
-			"testing.reRunFailedFromLastRun": "Jalankan ulang pengujian gagal",
-			"testing.reRunLastRun": "Jalankan ulang run terakhir",
+			"testing.reRunFailedFromLastRun": "Jalankan Ulang Pengujian Gagal",
+			"testing.reRunLastRun": "Jalankan Ulang Run Terakhir",
 			"testing.reRunTest": "Jalankan Ulang Pengujian",
 			"testing.revealInExplorer": "Tampilkan di Penjelajah Pengujian",
 			"testing.showResultOutput": "Tampilkan Keluaran Hasil"
@@ -7345,28 +7345,28 @@
 			"peek failure": "Intip Kesalahan",
 			"reveal test": "Tampilkan di Penjelajah Pengujian",
 			"run all test": "Jalankan Semua Pengujian",
-			"run all test with coverage": "Jalankan semua pengujian dengan coverage",
+			"run all test with coverage": "Jalankan Semua Pengujian dengan Coverage",
 			"run test": "Jalankan Pengujian",
 			"selectTestToRun": "Pilih pengujian untuk dijalankan",
 			"testOverflowItems": "{0} pengujian lagi...",
-			"testing.cancelRun": "Batalkan run pengujian",
-			"testing.runUsing": "Jalankan menggunakan profil..."
+			"testing.cancelRun": "Batalkan Run Pengujian",
+			"testing.runUsing": "Jalankan Menggunakan Profil..."
 		},
 		"vs/workbench/contrib/testing/browser/testingExplorerFilter": {
 			"testExplorerFilter": "Filter (mis. teks, !exclude, @tag)",
 			"testing.filters.currentFile": "Tampilkan Hanya di Berkas Aktif",
 			"testing.filters.fuzzyMatch": "Cocokkan Fuzzy",
 			"testing.filters.openedFiles": "Tampilkan Hanya di Berkas yang Terbuka",
-			"testing.filters.removeTestExclusions": "Tampilkan kembali semua tes",
-			"testing.filters.showExcludedTests": "Tampilkan tes yang disembunyikan",
-			"testing.filters.showOnlyExecuted": "Tampilkan hanya tes yang dijalankan",
-			"testing.filters.showOnlyFailed": "Tampilkan hanya tes yang gagal"
+			"testing.filters.removeTestExclusions": "Tampilkan Kembali Semua Tes",
+			"testing.filters.showExcludedTests": "Tampilkan Tes yang Disembunyikan",
+			"testing.filters.showOnlyExecuted": "Tampilkan Hanya Tes yang Dijalankan",
+			"testing.filters.showOnlyFailed": "Tampilkan Hanya Tes yang Gagal"
 		},
 		"vs/workbench/contrib/testing/browser/testingExplorerView": {
-			"configureTestProfiles": "Konfigurasi profil pengujian",
+			"configureTestProfiles": "Konfigurasi Profil Pengujian",
 			"defaultTestProfile": "{0} (Bawaan)",
 			"noResults": "Belum ada hasil pengujian.",
-			"selectDefaultConfigs": "Pilih profil bawaan",
+			"selectDefaultConfigs": "Pilih Profil Bawaan",
 			"testingContinuousBadge": "Perubahan pada tes sedang dipantau.",
 			"testingCountBadgeFailed": "{0} tes gagal",
 			"testingCountBadgePassed": "{0} tes lulus",
@@ -7375,11 +7375,11 @@
 		},
 		"vs/workbench/contrib/testing/browser/testingOutputPeek": {
 			"close": "Tutup",
-			"testing.goToNextMessage": "Buka kegagalan tes berikutnya",
+			"testing.goToNextMessage": "Buka Kegagalan Tes Berikutnya",
 			"testing.goToNextMessage.description": "Menampilkan pesan kegagalan berikutnya di berkas Anda.",
-			"testing.goToPreviousMessage": "Buka kegagalan tes sebelumnya",
+			"testing.goToPreviousMessage": "Buka Kegagalan Tes Sebelumnya",
 			"testing.goToPreviousMessage.description": "Menampilkan pesan kegagalan sebelumnya di berkas Anda.",
-			"testing.toggleTestingPeekHistory": "Alihkan riwayat pengujian di Peek",
+			"testing.toggleTestingPeekHistory": "Alihkan Riwayat Pengujian di Peek",
 			"testing.toggleTestingPeekHistory.description": "Menampilkan atau menyembunyikan riwayat eksekusi tes di tampilan Peek."
 		},
 		"vs/workbench/contrib/testing/common/configuration": {
@@ -7431,29 +7431,29 @@
 			"testTrust": "Menjalankan pengujian dapat mengeksekusi kode di ruang kerja Anda."
 		},
 		"vs/workbench/contrib/themes/browser/themes.contribution": {
-			"browseColorThemeInMarketPlace.label": "Jelajahi tema warna di Marketplace",
+			"browseColorThemeInMarketPlace.label": "Jelajahi Tema Warna di Marketplace",
 			"defaultDark": "Default Dark",
 			"defaultLight": "Default Light",
 			"defaultProductIconThemeLabel": "Bawaan",
 			"fileIconThemeCategory": "tema ikon berkas",
-			"generateColorTheme.label": "Buat tema warna dari pengaturan saat ini",
+			"generateColorTheme.label": "Buat Tema Warna dari Pengaturan Saat ini",
 			"manage extension": "Kelola Ekstensi",
 			"miSelectTheme": "&&Tema",
 			"noIconThemeDesc": "Nonaktifkan Ikon Berkas",
 			"noIconThemeLabel": "Tidak Ada",
 			"productIconThemeCategory": "tema ikon produk",
-			"selectIconTheme.label": "Tema ikon berkas",
-			"selectProductIconTheme.label": "Tema ikon produk",
-			"selectTheme.label": "Tema warna",
+			"selectIconTheme.label": "Tema Ikon Berkas",
+			"selectProductIconTheme.label": "Tema Ikon Produk",
+			"selectTheme.label": "Tema Warna",
 			"themes": "Tema",
 			"themes.category.dark": "tema gelap",
 			"themes.category.hc": "tema kontras tinggi",
 			"themes.category.light": "tema terang",
 			"themes.configure.switchingDisabled": "Deteksi mode warna sistem dinonaktifkan. Klik untuk mengonfigurasi.",
 			"themes.selectIconTheme": "Pilih Tema Ikon Berkas (Tombol Atas/Bawah untuk Pratinjau)",
-			"themes.selectIconTheme.label": "Tema ikon berkas",
+			"themes.selectIconTheme.label": "Tema Ikon Berkas",
 			"themes.selectProductIconTheme": "Pilih Tema Ikon Produk (Tombol Atas/Bawah untuk Pratinjau)",
-			"themes.selectProductIconTheme.label": "Tema ikon produk",
+			"themes.selectProductIconTheme.label": "Tema Ikon Produk",
 			"themes.selectTheme.default": "Pilih Tema Warna (deteksi mode warna sistem dinonaktifkan)",
 			"toggleLightDarkThemes.label": "Beralih antara Tema Terang/Gelap",
 			"tryNewDefaultThemes": "Coba Tema Bawaan Baru"
@@ -7481,8 +7481,8 @@
 			"timeline.noTimelineInfoFromEnabledSources": "Tidak ada informasi lini masa terfilter yang diberikan.",
 			"timeline.noTimelineSourcesEnabled": "Semua sumber lini masa telah difilter.",
 			"timeline.showWorkspaceTimeline": "Sematkan Lini Masa Ruang Kerja",
-			"timeline.toggleFollowActiveEditorCommand.follow": "Sematkan Lini Masa Saat Ini",
-			"timeline.toggleFollowActiveEditorCommand.unfollow": "Lepas Sematan Lini Masa Saat Ini",
+			"timeline.toggleFollowActiveEditorCommand.follow": "Sematkan Lini Masa Saat ini",
+			"timeline.toggleFollowActiveEditorCommand.unfollow": "Lepas Sematan Lini Masa Saat ini",
 			"timeline.workspace": "Ruang Kerja"
 		},
 		"vs/workbench/contrib/typeHierarchy/browser/typeHierarchy.contribution": {
@@ -7500,7 +7500,7 @@
 			"title.loading": "Memuat..."
 		},
 		"vs/workbench/contrib/update/browser/update": {
-			"DownloadingUpdate": "Mengunduh pembaruan...",
+			"DownloadingUpdate": "Mengunduh Pembaruan...",
 			"checkForUpdates": "Periksa Pembaruan...",
 			"checkingForUpdates": "Memeriksa pembaruan {0}...",
 			"checkingForUpdates2": "Memeriksa pembaruan...",
@@ -7615,7 +7615,7 @@
 			"pick profile": "Pilih Profil",
 			"pick profile to delete": "Pilih Profil yang Akan Dihapus",
 			"profiles": "Profil ({0})",
-			"save profile as": "Simpan Profil Saat Ini Sebagai...",
+			"save profile as": "Simpan Profil Saat Ini sebagai...",
 			"selectProfile": "Pilih Profil",
 			"switchProfile": "Ganti Profil..."
 		},
@@ -7668,8 +7668,8 @@
 			"settings": "Pengaturan",
 			"snippets": "Snippet",
 			"tasks": "Tugas",
-			"use for curren window": "Gunakan untuk Jendela Saat Ini",
-			"use for new windows": "Gunakan untuk jendela baru",
+			"use for curren window": "Gunakan untuk Jendela Saat ini",
+			"use for new windows": "Gunakan untuk Jendela Baru",
 			"userDataProfiles": "Profil"
 		},
 		"vs/workbench/contrib/userDataProfile/browser/userDataProfilesEditorModel": {
@@ -7688,7 +7688,7 @@
 			"untitled": "Tanpa judul"
 		},
 		"vs/workbench/contrib/userDataSync/electron-browser/userDataSync.contribution": {
-			"Open Backup folder": "Buka folder cadangan lokal"
+			"Open Backup folder": "Buka Folder Cadangan Lokal"
 		},
 		"vs/workbench/contrib/webview/browser/webview.contribution": {
 			"copy": "Salin",
@@ -7700,10 +7700,10 @@
 			"openToolsLabel": "Buka Developer Tools Webview"
 		},
 		"vs/workbench/contrib/webviewPanel/browser/webviewCommands": {
-			"refreshWebviewLabel": "Muat ulang webview"
+			"refreshWebviewLabel": "Muat Ulang Webview"
 		},
 		"vs/workbench/contrib/welcomeGettingStarted/browser/gettingStarted": {
-			"allDone": "Tandai selesai",
+			"allDone": "Tandai Selesai",
 			"closeAriaLabel": "Sembunyikan",
 			"gettingStarted.allStepsComplete": "Semua {0} langkah selesai!",
 			"gettingStarted.editingEvolved": "Pengeditan berevolusi",
@@ -7713,10 +7713,10 @@
 			"imageShowing": "Gambar yang menampilkan {0}",
 			"new": "Baru",
 			"newItems": "Diperbarui",
-			"nextOne": "Bagian berikutnya",
+			"nextOne": "Bagian Berikutnya",
 			"noRecents": "Anda belum memiliki folder terbaru,",
 			"openFolder": "buka folder",
-			"pickWalkthroughs": "Buka panduan...",
+			"pickWalkthroughs": "Buka Panduan...",
 			"recent": "Terbaru",
 			"show more recents": "Tampilkan semua folder terbaru {0}",
 			"showAll": "Lainnya...",
@@ -7738,7 +7738,7 @@
 			"pickWalkthroughs": "Pilih walkthrough untuk dibuka",
 			"welcome": "Selamat datang",
 			"welcome.goBack": "Kembali",
-			"welcome.showAllWalkthroughs": "Buka panduan...",
+			"welcome.showAllWalkthroughs": "Buka Panduan...",
 			"workbench.startupEditor": "Mengontrol editor mana yang ditampilkan saat memulai, jika tidak ada yang dipulihkan dari sesi sebelumnya.",
 			"workbench.startupEditor.newUntitledFile": "Buka berkas teks tanpa judul baru (hanya berlaku saat membuka jendela kosong).",
 			"workbench.startupEditor.none": "Mulai tanpa editor.",
@@ -7757,11 +7757,11 @@
 			"builtin": "Bawaan",
 			"developer": "Pengembang",
 			"resetGettingStartedProgressDescription": "Atur ulang progres semua langkah Walkthrough di Halaman Selamat Datang agar tampak seperti dilihat untuk pertama kalinya, memberikan awal yang segar pada pengalaman memulai.",
-			"resetWelcomePageWalkthroughProgress": "Atur ulang progres Walkthrough Halaman Selamat Datang"
+			"resetWelcomePageWalkthroughProgress": "Atur Ulang Progres Walkthrough Halaman Selamat Datang"
 		},
 		"vs/workbench/contrib/welcomeGettingStarted/common/gettingStartedContent": {
-			"browsePopular": "Jelajahi ekstensi populer",
-			"cloneRepo": "Kloning repositori",
+			"browsePopular": "Jelajahi Ekstensi Populer",
+			"cloneRepo": "Kloning Repositori",
 			"commandPalette": "Buka Palet Perintah",
 			"enableTrust": "aktifkan kepercayaan",
 			"gettingStarted.accessibilityHelp.description.interpolated": "Dialog bantuan aksesibilitas menyediakan informasi tentang apa yang dapat diharapkan dari sebuah fitur serta perintah/pengikatan tombol untuk mengoperasikannya.\n Saat fokus berada di editor, terminal, notebook, respons chat, komentar, atau konsol debug, dialog terkait dapat dibuka dengan perintah Buka Bantuan Aksesibilitas.\n{0}",
@@ -7774,7 +7774,7 @@
 			"gettingStarted.accessibleView.title": "Pengguna pembaca layar dapat memeriksa konten baris demi baris, karakter demi karakter di tampilan aksesibel.",
 			"gettingStarted.beginner.description": "Dapatkan gambaran umum tentang fitur-fitur paling esensial",
 			"gettingStarted.beginner.title": "Pelajari dasar-dasarnya",
-			"gettingStarted.beginner.walkthroughPageTitle": "Fitur esensial",
+			"gettingStarted.beginner.walkthroughPageTitle": "Fitur Esensial",
 			"gettingStarted.codeFolding.description.interpolated": "Lipat atau buka lipatan bagian kode dengan perintah Alihkan Lipatan.\n{0}\n Lipat atau buka lipatan secara rekursif dengan perintah Alihkan Lipatan Secara Rekursif\n{1}\n",
 			"gettingStarted.codeFolding.title": "Gunakan pelipatan kode untuk melipat blok kode dan fokus pada kode yang Anda minati.",
 			"gettingStarted.commandPaletteAccessibility.description.interpolated": "Jalankan perintah tanpa harus menggunakan mouse untuk menyelesaikan tugas apa pun di VS Code.\n{0}",
@@ -7802,9 +7802,9 @@
 			"gettingStarted.notebookProfile.description": "Jadikan notebook terasa persis seperti yang Anda inginkan",
 			"gettingStarted.notebookProfile.title": "Pilih tata letak untuk notebook Anda",
 			"gettingStarted.openFile.description": "Buka berkas untuk mulai bekerja",
-			"gettingStarted.openFile.title": "Buka berkas...",
+			"gettingStarted.openFile.title": "Buka Berkas...",
 			"gettingStarted.openFolder.description": "Buka folder untuk mulai bekerja",
-			"gettingStarted.openFolder.title": "Buka folder...",
+			"gettingStarted.openFolder.title": "Buka Folder...",
 			"gettingStarted.openMac.description": "Buka berkas atau folder untuk mulai bekerja",
 			"gettingStarted.openMac.title": "Buka...",
 			"gettingStarted.pickColor.description.interpolated": "Tema yang tepat membantu Anda fokus pada kode, nyaman untuk mata, dan tentu saja lebih menyenangkan untuk digunakan.\n{0}",
@@ -7818,7 +7818,7 @@
 			"gettingStarted.setup.walkthroughPageTitle": "Siapkan VS Code",
 			"gettingStarted.setupAccessibility.description": "Pelajari alat dan pintasan yang membuat VS Code mudah diakses. Perhatikan bahwa beberapa tindakan tidak dapat dilakukan dari dalam konteks panduan ini.",
 			"gettingStarted.setupAccessibility.title": "Mulai Menggunakan Fitur Aksesibilitas",
-			"gettingStarted.setupAccessibility.walkthroughPageTitle": "Siapkan aksesibilitas VS Code",
+			"gettingStarted.setupAccessibility.walkthroughPageTitle": "Siapkan Aksesibilitas VS Code",
 			"gettingStarted.shortcuts.description.interpolated": "Setelah Anda menemukan perintah favorit, buat pintasan papan ketik kustom untuk akses instan.\n{0}",
 			"gettingStarted.shortcuts.title": "Sesuaikan pintasan Anda",
 			"gettingStarted.tasks.description.interpolated": "Buat tugas untuk alur kerja umum Anda dan nikmati pengalaman terintegrasi dalam menjalankan skrip serta memeriksa hasil secara otomatis.\n{0}",
@@ -7833,30 +7833,30 @@
 			"gettingStarted.videoTutorial.title": "Tonton tutorial video",
 			"gettingStarted.workspaceTrust.description.interpolated": "{0} memungkinkan Anda menentukan apakah folder proyek Anda harus **mengizinkan atau membatasi** eksekusi kode otomatis __(diperlukan untuk ekstensi, debugging, dll)__.\nSaat membuka berkas/folder, Anda akan diminta untuk memberikan kepercayaan. Anda selalu dapat {1} nanti.",
 			"gettingStarted.workspaceTrust.title": "Jelajahi dan edit kode dengan aman",
-			"initRepo": "Inisialisasi repositori Git",
+			"initRepo": "Inisialisasi Repositori Git",
 			"installGit": "Pasang Git",
 			"keyboardShortcuts": "Pintasan Papan Ketik",
-			"listSignalAnnouncements": "Daftar pengumuman sinyal",
-			"listSignalSounds": "Daftar suara sinyal",
+			"listSignalAnnouncements": "Daftar Pengumuman Sinyal",
+			"listSignalSounds": "Daftar Suara Sinyal",
 			"openAccessibilityHelp": "Buka Bantuan Aksesibilitas",
-			"openAccessibilitySettings": "Buka pengaturan aksesibilitas",
+			"openAccessibilitySettings": "Buka Pengaturan Aksesibilitas",
 			"openAccessibleView": "Buka Tampilan Aksesibel",
 			"openGoToSymbol": "Buka simbol",
 			"openSCM": "Buka Kontrol Sumber",
-			"openVerbositySettings": "Buka pengaturan aksesibilitas",
+			"openVerbositySettings": "Buka Pengaturan Aksesibilitas",
 			"runProject": "Jalankan proyek Anda",
-			"runTasks": "Jalankan tugas yang terdeteksi otomatis",
-			"showOrFocusHover": "Tampilkan atau fokuskan hover",
+			"runTasks": "Jalankan Tugas yang Terdeteksi Otomatis",
+			"showOrFocusHover": "Tampilkan atau Fokuskan Hover",
 			"showTerminal": "Buka Terminal",
-			"terminalStartDictation": "Terminal: Mulai dikte di Terminal",
-			"terminalStopDictation": "Terminal: Hentikan dikte di Terminal",
-			"titleID": "Jelajahi tema warna",
-			"toggleDictation": "Suara: Mulai dikte di Editor",
+			"terminalStartDictation": "Terminal: Mulai Dikte di Terminal",
+			"terminalStopDictation": "Terminal: Hentikan Dikte di Terminal",
+			"titleID": "Jelajahi Tema Warna",
+			"toggleDictation": "Suara: Mulai Dikte di Editor",
 			"toggleFold": "Alihkan Lipatan",
 			"toggleFoldRecursively": "Alihkan Lipatan Secara Rekursif",
-			"triggerInlineSuggestion": "Picu saran sebaris",
+			"triggerInlineSuggestion": "Picu Saran Sebaris",
 			"triggerIntellisense": "Picu Intellisense",
-			"watch": "Tonton tutorial",
+			"watch": "Tonton Tutorial",
 			"workspaceTrust": "Kepercayaan Ruang Kerja"
 		},
 		"vs/workbench/contrib/welcomeOnboarding/browser/welcomeOnboarding.contribution": {
@@ -7865,9 +7865,9 @@
 		"vs/workbench/contrib/welcomeViews/common/newFile.contribution": {
 			"Built-In": "Bawaan",
 			"Create": "Buat",
-			"change keybinding": "Konfigurasikan pengikatan tombol",
+			"change keybinding": "Konfigurasikan Pengikatan Tombol",
 			"file": "Berkas",
-			"miNewFile2": "Berkas teks",
+			"miNewFile2": "Berkas Teks",
 			"miNewFileWithName": "Buat berkas baru ({0})",
 			"newFilePlaceholder": "Pilih Jenis Berkas atau Masukkan Nama Berkas...",
 			"newFileTitle": "Berkas Baru...",
@@ -7895,9 +7895,9 @@
 			"grantWorkspaceTrustButton": "&&Percayai Ruang Kerja & Lanjutkan",
 			"immediateTrustRequestLearnMore": "Jika Anda tidak percaya pada penulis berkas ini, kami tidak menyarankan untuk melanjutkan karena berkas tersebut mungkin berbahaya. Lihat [dokumentasi kami](https://aka.ms/vscode-workspace-trust) untuk mempelajari lebih lanjut.",
 			"immediateTrustRequestMessage": "Fitur yang sedang Anda coba gunakan mungkin menjadi risiko keamanan jika Anda tidak percaya pada sumber berkas atau folder yang sedang Anda buka.",
-			"manageWorkspaceTrust": "Kelola kepercayaan ruang kerja",
+			"manageWorkspaceTrust": "Kelola Kepercayaan Ruang Kerja",
 			"manageWorkspaceTrustButton": "&&Kelola",
-			"restrictedModeBannerLearnMore": "Pelajari selengkapnya",
+			"restrictedModeBannerLearnMore": "Pelajari Selengkapnya",
 			"restrictedModeBannerManage": "Kelola",
 			"restrictedModeBannerMessageFolder": "Mode Terbatas dimaksudkan untuk menjelajahi kode dengan aman. Percayai folder ini untuk mengaktifkan semua fitur.",
 			"restrictedModeBannerMessageWindow": "Mode Terbatas dimaksudkan untuk menjelajahi kode dengan aman. Percayai jendela ini untuk mengaktifkan semua fitur.",
@@ -7931,35 +7931,35 @@
 		},
 		"vs/workbench/contrib/workspace/browser/workspaceTrustEditor": {
 			"addButton": "Tambahkan Folder",
-			"deleteTrustedUri": "Hapus jalur",
-			"dontTrustButton": "Jangan percaya",
-			"editTrustedUri": "Edit jalur",
+			"deleteTrustedUri": "Hapus Jalur",
+			"dontTrustButton": "Jangan Percaya",
+			"editTrustedUri": "Edit Jalur",
 			"hostColumnLabel": "Host",
 			"localAuthority": "Lokal",
 			"no untrustedSettings": "Pengaturan ruang kerja yang memerlukan kepercayaan tidak diterapkan",
 			"noTrustedFoldersDescriptions": "Anda belum memercayai folder atau berkas ruang kerja apa pun.",
 			"pathColumnLabel": "Jalur",
-			"pickerTrustedUri": "Buka pemilih berkas",
-			"selectTrustedUri": "Pilih folder untuk dipercaya",
-			"selectTrustedUris": "Pilih folder untuk dipercaya",
+			"pickerTrustedUri": "Buka Pemilih Berkas",
+			"selectTrustedUri": "Pilih Folder untuk Dipercaya",
+			"selectTrustedUris": "Pilih Folder untuk Dipercaya",
 			"trustButton": "Percaya",
-			"trustUri": "Percayai folder",
-			"trustUris": "Percayai folder",
+			"trustUri": "Percayai Folder",
+			"trustUris": "Percayai Folder",
 			"trustedDebugging": "Debug diaktifkan",
 			"trustedDescription": "Semua fitur diaktifkan karena kepercayaan telah diberikan kepada ruang kerja.",
 			"trustedExtensions": "Semua ekstensi yang diaktifkan telah aktif",
-			"trustedFolder": "Di folder yang dipercaya",
+			"trustedFolder": "Di Folder yang Dipercaya",
 			"trustedFolderSubtitle": "Anda memercayai penulis berkas di folder saat ini. Semua fitur diaktifkan:",
-			"trustedFoldersAndWorkspaces": "Folder & ruang kerja yang dipercaya",
+			"trustedFoldersAndWorkspaces": "Folder & Ruang Kerja yang Dipercaya",
 			"trustedFoldersDescription": "Anda memercayai folder berikut, subfoldernya, dan berkas ruang kerja.",
 			"trustedHeaderFolder": "Anda memercayai folder ini",
 			"trustedHeaderWindow": "Anda memercayai jendela ini",
 			"trustedHeaderWorkspace": "Anda memercayai ruang kerja ini",
 			"trustedSettings": "Semua pengaturan ruang kerja diterapkan",
 			"trustedTasks": "Tugas diizinkan berjalan",
-			"trustedWindow": "Di jendela yang dipercaya",
+			"trustedWindow": "Di Jendela yang Dipercaya",
 			"trustedWindowSubtitle": "Anda memercayai penulis berkas di jendela saat ini. Semua fitur diaktifkan:",
-			"trustedWorkspace": "Di ruang kerja yang dipercaya",
+			"trustedWorkspace": "Di Ruang Kerja yang Dipercaya",
 			"trustedWorkspaceSubtitle": "Anda memercayai penulis berkas di ruang kerja saat ini. Semua fitur diaktifkan:",
 			"untrustedDebugging": "Debugging dinonaktifkan",
 			"untrustedDescription": "{0} berada dalam mode terbatas yang ditujukan untuk menjelajahi kode dengan aman.",
@@ -7974,40 +7974,40 @@
 			"workspaceTrustEditorHeaderActions": "[Konfigurasikan pengaturan Anda]({0}) atau [pelajari selengkapnya](https://aka.ms/vscode-workspace-trust)."
 		},
 		"vs/workbench/electron-browser/actions/developerActions": {
-			"configureRuntimeArguments": "Konfigurasikan argumen runtime",
-			"reloadWindowWithExtensionsDisabled": "Muat ulang dengan ekstensi dinonaktifkan",
-			"revealUserDataFolder": "Tampilkan folder data pengguna",
-			"showContentTracing": "Tampilkan pelacakan konten",
-			"showGPUInfo": "Tampilkan info GPU",
-			"startHeapTracing": "Mulai pelacakan heap",
-			"startTracing": "Mulai pelacakan",
-			"stopTracing": "Hentikan pelacakan",
-			"toggleDevTools": "Alihkan alat pengembang"
+			"configureRuntimeArguments": "Konfigurasikan Argumen Runtime",
+			"reloadWindowWithExtensionsDisabled": "Muat Ulang dengan Ekstensi Dinonaktifkan",
+			"revealUserDataFolder": "Tampilkan Folder Data Pengguna",
+			"showContentTracing": "Tampilkan Pelacakan Konten",
+			"showGPUInfo": "Tampilkan Info GPU",
+			"startHeapTracing": "Mulai Pelacakan Heap",
+			"startTracing": "Mulai Pelacakan",
+			"stopTracing": "Hentikan Pelacakan",
+			"toggleDevTools": "Alihkan Alat Pengembang"
 		},
 		"vs/workbench/electron-browser/actions/installActions": {
 			"install": "Pasang perintah '{0}' di PATH",
-			"shellCommand": "Perintah shell",
+			"shellCommand": "Perintah Shell",
 			"successFrom": "Perintah shell '{0}' berhasil dilepas dari PATH.",
 			"successIn": "Perintah shell '{0}' berhasil dipasang di PATH.",
 			"uninstall": "Lepas perintah '{0}' dari PATH"
 		},
 		"vs/workbench/electron-browser/actions/windowActions": {
-			"close": "Tutup jendela",
-			"closeActive": "Tutup jendela aktif",
-			"closeOtherWindows": "Tutup jendela lain",
-			"closeWindow": "Tutup jendela",
-			"current": "Jendela saat ini",
-			"disableWindowAlwaysOnTop": "Matikan selalu di atas",
-			"enableWindowAlwaysOnTop": "Nyalakan selalu di atas",
-			"focusWindow": "Fokuskan jendela",
-			"miCloseWindow": "T&&utup jendela",
+			"close": "Tutup Jendela",
+			"closeActive": "Tutup Jendela Aktif",
+			"closeOtherWindows": "Tutup Jendela Lain",
+			"closeWindow": "Tutup Jendela",
+			"current": "Jendela Saat ini",
+			"disableWindowAlwaysOnTop": "Matikan Selalu di Atas",
+			"enableWindowAlwaysOnTop": "Nyalakan Selalu di Atas",
+			"focusWindow": "Fokuskan Jendela",
+			"miCloseWindow": "T&&utup Jendela",
 			"miZoomIn": "&&Perbesar",
 			"miZoomOut": "&&Perkecil",
 			"miZoomReset": "&&Reset Zoom",
-			"switchToMainWindow": "Beralih ke jendela utama",
-			"switchWindow": "Beralih jendela...",
+			"switchToMainWindow": "Beralih ke Jendela Utama",
+			"switchWindow": "Beralih Jendela...",
 			"switchWindowPlaceHolder": "Pilih jendela yang akan dituju",
-			"toggleWindowAlwaysOnTop": "Alihkan jendela selalu di atas",
+			"toggleWindowAlwaysOnTop": "Alihkan Jendela Selalu di Atas",
 			"zoomIn": "Perbesar",
 			"zoomOut": "Perkecil",
 			"zoomReset": "Atur Ulang Zoom"
@@ -8018,21 +8018,21 @@
 			"confirmSaveUntitledWorkspace": "Mengatur apakah dialog konfirmasi ditampilkan untuk menanyakan apakah ruang kerja tanpa judul yang terbuka di jendela harus disimpan atau dibuang saat beralih ke ruang kerja lain. Menonaktifkan dialog konfirmasi akan selalu membuang ruang kerja tanpa judul.",
 			"dialogStyle": "Sesuaikan tampilan dialog agar native oleh OS atau kustom.",
 			"enableCrashReporterDeprecated": "Jika pengaturan ini false, tidak ada telemetri yang dikirim terlepas dari nilai pengaturan baru. Tidak digunakan lagi karena digabungkan ke pengaturan {0}.",
-			"mergeAllWindowTabs": "Gabungkan semua jendela",
+			"mergeAllWindowTabs": "Gabungkan Semua Jendela",
 			"miExit": "K&&eluar",
-			"moveWindowTabToNewWindow": "Pindahkan tab jendela ke jendela baru",
-			"newTab": "Tab jendela baru",
+			"moveWindowTabToNewWindow": "Pindahkan Tab Jendela ke Jendela Baru",
+			"newTab": "Tab Jendela Baru",
 			"newWindowDimensions": "Mengatur dimensi pembukaan jendela baru ketika sudah ada setidaknya satu jendela yang terbuka. Perhatikan bahwa pengaturan ini tidak berpengaruh pada jendela pertama yang dibuka. Jendela pertama akan selalu mengembalikan ukuran dan lokasi seperti yang Anda tinggalkan sebelum ditutup.",
 			"openWithoutArgumentsInNewWindow": "Mengatur apakah jendela kosong baru harus dibuka saat memulai instans kedua tanpa argumen atau apakah instans yang terakhir berjalan harus mendapatkan fokus.\nPerhatikan bahwa masih ada kasus di mana pengaturan ini diabaikan (misalnya saat menggunakan opsi baris perintah `--new-window` atau `--reuse-window`).",
 			"restoreFullscreen": "Mengatur apakah jendela harus dipulihkan ke mode layar penuh jika sebelumnya ditutup dalam mode layar penuh.",
 			"restoreWindows": "Mengatur bagaimana jendela dan editor di dalamnya dipulihkan saat dibuka.",
 			"security.promptForLocalFileProtocolHandling": "Jika diaktifkan, dialog akan meminta konfirmasi setiap kali berkas atau ruang kerja lokal akan dibuka melalui penangan protokol.",
 			"security.promptForRemoteFileProtocolHandling": "Jika diaktifkan, dialog akan meminta konfirmasi setiap kali berkas atau ruang kerja jarak jauh akan dibuka melalui penangan protokol.",
-			"showNextWindowTab": "Tampilkan tab jendela berikutnya",
-			"showPreviousTab": "Tampilkan tab jendela sebelumnya",
+			"showNextWindowTab": "Tampilkan Tab Jendela Berikutnya",
+			"showPreviousTab": "Tampilkan Tab Jendela Sebelumnya",
 			"telemetry.enableCrashReporting": "Aktifkan pengumpulan laporan kerusakan. Ini membantu kami meningkatkan stabilitas. \nOpsi ini memerlukan mulai ulang agar berlaku.",
 			"titleBarStyle": "Sesuaikan tampilan bilah judul jendela agar native oleh OS atau kustom. Perubahan memerlukan mulai ulang penuh agar diterapkan.",
-			"toggleWindowTabsBar": "Alihkan bilah tab jendela",
+			"toggleWindowTabsBar": "Alihkan Bilah Tab Jendela",
 			"touchbar.enabled": "Mengaktifkan tombol touchbar macOS pada keyboard jika tersedia.",
 			"touchbar.ignored": "Sekumpulan pengenal untuk entri di touchbar yang tidak boleh muncul (misalnya `workbench.action.navigateBack`).",
 			"window.clickThroughInactive": "Jika diaktifkan, mengklik jendela yang tidak aktif akan mengaktifkan jendela sekaligus memicu elemen di bawah kursor jika dapat diklik. Jika dinonaktifkan, mengklik di mana saja pada jendela yang tidak aktif hanya akan mengaktifkannya dan diperlukan klik kedua pada elemen.",
@@ -8063,10 +8063,10 @@
 		"vs/workbench/electron-browser/window": {
 			"appRootWarning.banner": "Berkas yang Anda simpan di dalam folder instalasi ('{0}') dapat DITIMPA atau DIHAPUS SECARA PERMANEN tanpa peringatan saat pembaruan.",
 			"configure": "Konfigurasikan",
-			"learnMore": "Pelajari selengkapnya",
+			"learnMore": "Pelajari Selengkapnya",
 			"loginButton": "&&Masuk",
 			"password": "Kata sandi",
-			"proxyAuthRequired": "Autentikasi proksi diperlukan",
+			"proxyAuthRequired": "Autentikasi Proksi Diperlukan",
 			"proxyDetail": "Proksi {0} memerlukan nama pengguna dan kata sandi.",
 			"rememberCredentials": "Ingat kredensial saya",
 			"restart": "Mulai ulang",
@@ -8130,16 +8130,16 @@
 		},
 		"vs/workbench/services/dialogs/browser/abstractFileDialogService": {
 			"allFiles": "Semua Berkas",
-			"dontSave": "JaNgan simpan",
+			"dontSave": "JaNgan Simpan",
 			"filterName.workspace": "Ruang Kerja",
 			"noExt": "Tanpa Ekstensi",
-			"openFile.title": "Buka berkas",
+			"openFile.title": "Buka Berkas",
 			"openFileOrFolder.title": "Buka Berkas atau Folder",
-			"openFolder.title": "Buka folder",
-			"openWorkspace.title": "Buka ruang kerja dari berkas",
+			"openFolder.title": "Buka Folder",
+			"openWorkspace.title": "Buka Ruang Kerja dari Berkas",
 			"save": "&&Simpan",
 			"saveAll": "&&Simpan Semua",
-			"saveAsTitle": "Simpan Sebagai",
+			"saveAsTitle": "Simpan sebagai",
 			"saveChangesDetail": "Perubahan Anda akan hilang jika tidak disimpan.",
 			"saveChangesMessage": "Apakah Anda ingin menyimpan perubahan yang Anda lakukan pada {0}?",
 			"saveChangesMessages": "Apakah Anda ingin menyimpan perubahan pada {0} berkas berikut?"
@@ -8218,7 +8218,7 @@
 			"checkTwoTrustedPublishersTitle": "Apakah Anda memercayai penerbit \"{0}\" dan \"{1}\"?",
 			"extension published by message": "Ekstensi {0} diterbitkan oleh {1}.",
 			"firstTimeInstallingMessage": "Ini adalah pertama kalinya Anda memasang ekstensi dari penerbit-penerbit ini.",
-			"learnMore": "&&Pelajari selengkapnya",
+			"learnMore": "&&Pelajari Selengkapnya",
 			"message1": "Ekstensi {0} diterbitkan oleh {1}. Ini adalah ekstensi pertama yang Anda pasang dari penerbit ini.",
 			"message2": "{0} tidak memiliki kendali atas perilaku ekstensi pihak ketiga, termasuk cara mereka mengelola data pribadi Anda. Lanjutkan hanya jika Anda memercayai penerbitnya.",
 			"message3": "Memasang ekstensi ini juga akan memasang [ekstensi]({0}) yang diterbitkan oleh {1} dan {2}.",
@@ -8299,7 +8299,7 @@
 			"window": "Jendela"
 		},
 		"vs/workbench/services/notification/common/notificationService": {
-			"neverShowAgain": "Jangan tampilkan lagi"
+			"neverShowAgain": "Jangan Tampilkan Lagi"
 		},
 		"vs/workbench/services/preferences/browser/keybindingsEditorInput": {
 			"keybindingsInputName": "Pintasan Papan Ketik"
@@ -8350,7 +8350,7 @@
 			"progress.text2": "{0}: {1}",
 			"progress.title2": "[{0}]: {1}",
 			"progress.title3": "[{0}] {1}: {2}",
-			"status.progress": "Pesan progres"
+			"status.progress": "Pesan Progres"
 		},
 		"vs/workbench/services/suggest/browser/simpleSuggestWidget": {
 			"suggestWidget.loading": "Memuat...",
@@ -8366,9 +8366,9 @@
 		},
 		"vs/workbench/services/themes/common/colorExtensionPoint": {
 			"colors": "Warna",
-			"defaultDark": "Gelap bawaan",
-			"defaultHC": "Kontras tinggi bawaan",
-			"defaultLight": "Terang bawaan",
+			"defaultDark": "Gelap Bawaan",
+			"defaultHC": "Kontras Tinggi Bawaan",
+			"defaultLight": "Terang Bawaan",
 			"description": "Deskripsi",
 			"id": "ID",
 			"invalid.colorConfiguration": "'configuration.colors' harus berupa array",
@@ -8406,9 +8406,9 @@
 			"workbenchColors": "Mengesampingkan warna dari tema warna yang sedang dipilih."
 		},
 		"vs/workbench/services/themes/common/themeExtensionPoints": {
-			"color themes": "Tema warna",
-			"file icon themes": "Tema ikon berkas",
-			"product icon themes": "Tema ikon produk",
+			"color themes": "Tema Warna",
+			"file icon themes": "Tema Ikon Berkas",
+			"product icon themes": "Tema Ikon Produk",
 			"themes": "Tema"
 		},
 		"vs/workbench/services/themes/common/tokenClassificationExtensionPoint": {
@@ -8450,9 +8450,9 @@
 			"snippets": "Snippet"
 		},
 		"vs/workbench/services/userDataProfile/browser/userDataProfileImportExportService": {
-			"export profile dialog": "Simpan profil",
+			"export profile dialog": "Simpan Profil",
 			"export success": "Profil '{0}' berhasil diekspor.",
-			"installing extensions": "Memasang ekstensi...",
+			"installing extensions": "Memasang Ekstensi...",
 			"profile already exists": "Profil dengan nama '{0}' sudah ada. Apakah Anda ingin mengganti isinya?"
 		},
 		"vs/workbench/services/userDataProfile/browser/userDataProfileManagement": {
@@ -8463,7 +8463,7 @@
 			"profiles": "Profil"
 		},
 		"vs/workbench/services/userDataSync/common/userDataSync": {
-			"download sync activity title": "Unduh aktivitas Sinkronisasi Pengaturan",
+			"download sync activity title": "Unduh Aktivitas Sinkronisasi Pengaturan",
 			"sync category": "Sinkronisasi Pengaturan"
 		},
 		"vs/workbench/services/views/browser/viewsService": {
@@ -8472,9 +8472,9 @@
 			"toggle view": "Alihkan {0}"
 		},
 		"vs/workbench/services/workingCopy/common/workingCopyHistoryService": {
-			"default.source": "Berkas disimpan",
-			"moved.source": "Berkas dipindahkan",
-			"renamed.source": "Berkas diganti nama"
+			"default.source": "Berkas Disimpan",
+			"moved.source": "Berkas Dipindahkan",
+			"renamed.source": "Berkas Diganti Nama"
 		},
 		"vs/workbench/services/workingCopy/common/workingCopyHistoryTracker": {
 			"undoRedo.source": "Urungkan / Ulangi"
@@ -8483,9 +8483,9 @@
 			"backupErrorDetails": "Coba simpan atau urungkan editor dengan perubahan yang belum disimpan terlebih dahulu, lalu coba lagi.",
 			"backupTrackerBackupFailed": "Editor berikut dengan perubahan yang belum disimpan tidak dapat disimpan ke lokasi cadangan.",
 			"ok": "&&OK",
-			"shutdownForceClose": "Tetap tutup",
-			"shutdownForceQuit": "Tetap keluar",
-			"shutdownForceReload": "Tetap muat ulang"
+			"shutdownForceClose": "Tetap Tutup",
+			"shutdownForceQuit": "Tetap Keluar",
+			"shutdownForceReload": "Tetap Muat Ulang"
 		},
 		"vs/workbench/services/workspaces/browser/abstractWorkspaceEditingService": {
 			"confirmRemoveFolder": "Hapus folder '{0}'?",
@@ -8493,7 +8493,7 @@
 			"confirmRemoveFoldersDetail": "{0}\n\nMenghapusnya akan menghentikannya.",
 			"errorInvalidTaskConfiguration": "Tidak dapat menulis ke berkas konfigurasi ruang kerja. Buka berkas untuk memperbaiki galat/peringatan di dalamnya, lalu coba lagi.",
 			"save": "Simpan",
-			"saveWorkspace": "Simpan ruang kerja",
+			"saveWorkspace": "Simpan Ruang Kerja",
 			"stopAndRemove": "&&Hentikan dan hapus"
 		},
 		"vs/workbench/services/workspaces/browser/workspaceTrustEditorInput": {
@@ -8504,7 +8504,7 @@
 		},
 		"vs/workbench/services/workspaces/electron-browser/workspaceEditingService": {
 			"doNotAskAgain": "Selalu buang ruang kerja tanpa judul tanpa bertanya",
-			"doNotSave": "JaNgan simpan",
+			"doNotSave": "JaNgan Simpan",
 			"restartExtensionHost.reason": "Membuka ruang kerja multi-root",
 			"save": "&&Simpan",
 			"saveWorkspaceDetail": "Simpan ruang kerja Anda jika berencana membukanya lagi.",
